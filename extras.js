@@ -308,7 +308,7 @@ const FLAWS = [
  ["To study the impact of divorce on children, a researcher did a one-off questionnaire with 8-year-olds about their feelings.","Young children may not understand the questions and it only gives a snapshot",["The sample is too old","It produces too much data","It is a longitudinal study"],"Use a longitudinal study with age-appropriate interviews and parental consent",["Use longer words","Only ask the parents' lawyers","Survey adults about their childhood only"],"The effects of divorce change over time, and a single questionnaire can't capture this or be sure the children understood."],
  ["A survey on attitudes to the police was carried out online using a link shared on one social media page.","A voluntary sample from one page is biased and unrepresentative",["It is too expensive","It uses unstructured interviews","It is covert"],"Use a stratified random sample drawn from the electoral roll",["Share it on the same page again","Only accept the first 10 replies","Ask people who already like the police"],"People who follow one page and choose to reply may have strong or similar views."],
  ["A study claimed 'working-class parents don't care about education' after counting how few attended parents' evening.","It assumes a reason without evidence: attendance may reflect work shifts, cost or confidence",["The sample is too representative","The data is qualitative","It is unethical"],"Use interviews to find out parents' reasons and attitudes",["Count attendance for another year","Only study middle-class parents","Use content analysis of school menus"],"Quantitative counts alone can't explain meanings, so the conclusion lacks validity."],
- ["A researcher asked men in a busy pub 'You don't think women should be paid less, do you?'","It is a leading question, and the setting encourages social desirability",["The sample is random","It is a closed question that is too open","It is secondary data"],"Use neutral wording in a private, anonymous questionnaire",["Ask louder","Only ask the bar staff","Ask the same question to women only"],"Wording pushes respondents towards an answer, so responses don't reflect true views."],
+ ["A researcher asked men in a busy pub 'You don't think women should be paid less, do you?'","It is a leading question, and the setting encourages social desirability",["The sample is random","It is an open question","It is secondary data"],"Use neutral wording in a private, anonymous questionnaire",["Ask louder","Only ask the bar staff","Ask the same question to women only"],"Wording pushes respondents towards an answer, so responses don't reflect true views."],
  ["A study of Year 11 achievement used results from one private girls' school to make claims about all UK pupils.","The sample is unrepresentative: one private, single-sex school",["It uses too much data","It is a longitudinal study","It lacks reliability because it can't be repeated"],"Use a stratified sample of state and private, mixed and single-sex schools",["Use two years from the same school","Only include high achievers","Ask the head teacher"],"Pupils at one private girls' school differ in class and gender from the national population."],
  ["A researcher published interview transcripts from a small village using the real names of the women who described their family lives.","It breaks confidentiality and anonymity",["The sample is too big","The data is quantitative","There is no aim"],"Use pseudonyms and remove identifying details",["Add their addresses","Only use first names","Interview fewer women"],"Participants could be identified and harmed, which breaks ethical guidelines."],
  ["To find how much crime young people commit, a researcher asked teenagers to name their crimes face to face in front of their teachers.","Teenagers are unlikely to admit crimes in front of authority figures, so data lacks validity",["The sample is random","It is a victim survey","It uses official statistics"],"Use an anonymous self-report questionnaire completed privately",["Have the head teacher ask instead","Make it a group discussion","Use a smaller sample"],"Fear of punishment leads to under-reporting, so the true level of offending is hidden."],
@@ -321,18 +321,18 @@ const ORDERS = [
  ["Key changes in UK divorce law",["Before 1857: divorce needs an Act of Parliament","1923: grounds equalised for men and women","1949: legal aid makes divorce affordable","1969: Divorce Reform Act ('irretrievable breakdown')","1984: can divorce after one year of marriage","2022: no-fault divorce comes into effect"]],
  ["The history of UK schooling",["1870 Forster Act: state elementary schools","1944 Butler Act: free secondary education and the 11+","1965: comprehensive schools introduced","1988 Education Reform Act: marketisation and league tables","2000s: academies introduced","2010s: free schools set up"]],
  ["How labelling leads to a deviant career",["A person commits an act","Others notice and publicly label it deviant","The label becomes a master status","The person is excluded and treated differently","They join a deviant subculture","The self-fulfilling prophecy: further deviance"]],
- ["Marx's view of how capitalism will end",["The bourgeoisie exploit the proletariat","The petty bourgeoisie sink into the proletariat","The proletariat grow larger and poorer","The proletariat become aware of their exploitation","Revolution overthrows the bourgeoisie","A classless, communist society"]],
- ["Writing a 12-mark answer",["Introduction: define key terms and set out the argument","Paragraph for the statement (PEEL)","Evaluate that paragraph","Paragraph against the statement (PEEL)","Evaluate that paragraph","Conclusion: how far sociologists agree"]],
+ ["Marx's view of how capitalism will end",["The bourgeoisie exploit the proletariat","The petty bourgeoisie sink into a growing, poorer proletariat","The proletariat become aware of their exploitation","Revolution overthrows the bourgeoisie","A classless, communist society"]],
+ ["Writing a 12-mark answer",["Introduction: define key terms and set out the argument","Paragraph for the statement (PEEL)","Evaluate the 'for' paragraph","Paragraph against the statement (PEEL)","Evaluate the 'against' paragraph","Conclusion: how far sociologists agree"]],
  ["A PEEL paragraph",["Point","Evidence or example","Explanation","Link back to the question"]],
  ["Deviancy amplification",["Media exaggerate an event","A group is defined as folk devils","Moral panic and public concern","Police and courts crack down","More deviance is detected and reported","The media report even more"]],
  ["Stanley Cohen's mods and rockers",["Minor scuffles in Brighton on a bank holiday","Newspapers report riots and violence","Mods and rockers labelled as folk devils","Moral panic and calls for action","More police at seaside resorts","More arrests, 'proving' the problem"]],
  ["Hall's 'Policing the Crisis'",["Capitalism faces an economic crisis","Media report a rise in muggings","Black youths are scapegoated","More police target Black communities","More arrests confirm the stereotype","Attention is diverted from the crisis"]],
- ["Carlen: how women's deals break down",["Women are promised rewards for conforming","The class deal: goods in return for wages","The gender deal: family life with a male breadwinner","Poverty, care or addiction block the rewards","Crime becomes worth the risk"]],
+ ["Carlen: how women's deals break down",["Women are promised the class deal and the gender deal for conforming","Poverty, time in care or addiction mean the rewards never come","They feel they have nothing to lose","Crime becomes a rational choice"]],
  ["Feudalism, from top to bottom",["The king","Nobles","Knights","Peasants (serfs)"]],
  ["The caste system, from highest to lowest",["Brahmins (priests, teachers)","Kshatriyas (soldiers, landowners)","Vaishyas (merchants, traders)","Shudras (servants, manual workers)","Dalits (outcasts)"]],
- ["Townsend's poverty research",["Questionnaires to over 2,000 households","Create a deprivation index (diet, fuel, housing, activities)","Score each household on the index","Compare with the state's measure of poverty","Conclude over 22% were in relative poverty"]],
- ["The tripartite system",["Pupil finishes primary school","Takes the 11+ exam","Pass: grammar school","Fail: secondary modern or technical school"]],
- ["Merton's responses, from accepting most to rejecting most",["Conformity: accept goals and means","Innovation: accept goals, reject means","Ritualism: reject goals, keep means","Retreatism: reject goals and means","Rebellion: replace goals and means"]],
+ ["Townsend's poverty research",["Choose indicators of deprivation (diet, fuel, housing, activities)","Questionnaires to over 2,000 households","Score each household on the deprivation index","Compare with the state's measure of poverty","Conclude over 22% were in relative poverty"]],
+ ["The tripartite system",["1944: the Butler Act creates three types of secondary school","Pupils take the 11+ at the end of primary school","Results decide the school: grammar, technical or secondary modern","1965: councils are asked to switch to comprehensives"]],
+ ["Merton's strain theory",["Society sets a shared goal: material success (the American Dream)","Legitimate means, like good jobs, are blocked for some people","The gap between goals and means creates strain (anomie)","People adapt: some turn to innovation, such as theft"]],
 ];
 
 const gm = {kind:null, items:[], i:0, step:0, score:0, max:0, picked:[], wrongs:0, xp:0, log:[], locked:false};
@@ -604,7 +604,7 @@ function swMenu(){
   arc.phase="swipe";
   $("#arcArea").innerHTML=`<div class="arc-top"><span class="big">👉 Swipe Sort</span><span class="spacer"></span><button class="btn ghost" id="arcMenu" style="padding:7px 14px">Back</button></div>
     <p class="muted">Sort each statement left or right as fast as you can: swipe, tap the buttons or use the ← → keys. 45 seconds. Wrong answers cost a point.</p>
-    <div class="modes">${SWIPE.map((d,i)=>d[3].length<SWIPE_MIN?"":`<button class="mode" style="--c:#9A6324" data-sw="${i}"><span class="mi">${["🧠","⚖️","🧬","✍️","🔬","👁️","🧪","🌍","🧩","📈"][i]||"👉"}</span><h3>${esc(d[0])}</h3><p>${esc(d[1])} ← → ${esc(d[2])}</p><span class="best">${(G.st.swipe||{})[i]?`Best: ${G.st.swipe[i]}`:"No score yet"}</span></button>`).join("")}</div>`;
+    <div class="modes">${SWIPE.map((d,i)=>d[3].length<SWIPE_MIN?"":`<button class="mode" style="--c:#9A6324" data-sw="${i}"><span class="mi">${["⚖️","🔢","📂","🏫","👮","🏠","💷","🌍","🧩","📈"][i]||"👉"}</span><h3>${esc(d[0])}</h3><p>${esc(d[1])} ← → ${esc(d[2])}</p><span class="best">${(G.st.swipe||{})[i]?`Best: ${G.st.swipe[i]}`:"No score yet"}</span></button>`).join("")}</div>`;
   $("#arcMenu").onclick=()=>{ arc.phase="menu"; renderArcade(); };
   document.querySelectorAll("[data-sw]").forEach(b=>b.onclick=()=>swStart(+b.dataset.sw));
 }
@@ -667,7 +667,7 @@ const CLUESETS = [
  ["Heidensohn",["She was a feminist.","She focused on female conformity.","She described control at home.","Women fear male violence in public.","Women commit less crime because they are controlled more."]],
  ["Townsend",["He studied poverty.","He used questionnaires with over 2,000 households.","He created a deprivation index.","He found over 22% were poor.","Relative deprivation."]],
  ["Devine",["She revisited an earlier study.","It took place in Luton.","She interviewed 62 people.","Many worked at Vauxhall.","No 'new working class'."]],
- ["Walby",["She is a feminist.","She wrote in 1990.","She said patriarchy moved from private to public.","She identified six structures.","The six pillars of patriarchy."]],
+ ["Walby",["She is a feminist.","She wrote in 1990.","She said patriarchy moved from private to public.","She identified six structures.","Paid work, the household, the state, violence, sexuality and culture."]],
 ];
 const ws = {items:[], i:0, clue:0, score:0, xp:0, locked:false, opts:[], log:[]};
 function wsStart(){ anPlay("which-study");
@@ -743,16 +743,22 @@ const EXAMINER = [
  ["Families","Delphy and Leonard: the family is patriarchal","Crime","Heidensohn: women are controlled at home","Both see the family as a place where men control women, which feminists link to wider inequality."],
 ];
 const nxPick1 = a => a[Math.floor(Math.random()*a.length)];
+// studies that share a perspective or topic: a 'lie' borrowed from one of these could be true of the other
+const STUDY_GROUP = {"Murdock":"func","Parsons":"func","Willmott and Young":"func","Rapoport and Rapoport":"diversity","Zaretsky":"func","Bowles and Gintis":"marx","Willis":"marx","Delphy and Leonard":"fem","Oakley":"fem","Heidensohn":"fem","Carlen":"fem","Walby":"fem","Ball (Beachside)":"label","Ball, Bowe and Gewirtz":"label","Rosenthal and Jacobson":"label","Becker":"label","Halsey":"class","Townsend":"class","Devine":"class","Merton":"func","Cohen (Albert)":"func","Davis and Moore":"func"};
 const NX_ROUNDS = {truths:6, odd:8, examiner:5, tdee:5, synoptic:6};
 const nx = {kind:null, items:[], i:0, score:0, max:0, xp:0, log:[], locked:false, picked:[], wrongs:0, pool:[]};
 // a key term only counts as 'belonging' to its topic if no other topic's cards use it (so 'cognitive psychology' isn't the odd one out among Perception terms)
+const ODD_CLUSTER = t => t==="Family roles" ? "Families" : t==="Theories" ? "Key concepts" : t;
+const ODD_NAME = {"Families":"Families", "Key concepts":"Key concepts and theories", "RM":"Research methods", "Education":"Education", "Crime":"Crime and deviance", "Stratification":"Social stratification"};
+const ODD_KW = {"Families":/famil|marri|divorc|conjugal|household|parent|kinship|child/i, "Education":/school|educat|pupil|teacher|curricul|exam|academ/i, "Crime":/crim|devian|police|prison|court|offen|delinquen|polic/i, "RM":/sampl|interview|observ|questionnaire|data|survey|research|method|valid|reliab/i, "Stratification":/class|poverty|poor|wealth|income|mobility|stratif|caste|inequal|elite|power|welfare|benefit/i, "Key concepts":/socialis|norm|value|culture|perspective|theor|ism\b|ist\b/i};
+const oddHint = (term, other) => !!(ODD_KW[other] && ODD_KW[other].test(term));   // wording that points to the other topic
 const NX_OWN={}; function nxOwnTerm(x){ if(x.id in NX_OWN) return NX_OWN[x.id]; const t=x.term.toLowerCase(); return NX_OWN[x.id]=!DATA.some(d=>d.t!==x.t && d.t!=="Exam skills" && (d.q+" "+d.a).toLowerCase().includes(t)); }
 const NX_BUILD = {
   truths(){
     const F=["Aim","Method","Finding","Conclusion"];
     return shuffle(STUDY_FACTS).slice(0,NX_ROUNDS.truths).map(s=>{
-      const others=STUDY_FACTS.filter(x=>x!==s); if(!others.length) return null;
-      const lf=nxPick1([3,3,2,1]), o=nxPick1(others), keep=shuffle([1,2,3,4].filter(f=>f!==lf)).slice(0,2);
+      const others=STUDY_FACTS.filter(x=>x!==s && STUDY_GROUP[x[0]]!==STUDY_GROUP[s[0]]); if(!others.length) return null;
+      let lf=nxPick1([3,3,2,1]), o=nxPick1(others); if(lf===2 && /analysis/i.test(o[2]) && /analysis/i.test(s[2])) lf=nxPick1([1,3]); const keep=shuffle([1,2,3,4].filter(f=>f!==lf)).slice(0,2);
       const st=shuffle([...keep.map(f=>({label:F[f-1], text:s[f], lie:false})), {label:F[lf-1], text:o[lf], lie:true}]);
       return {s:s[0], st, why:`The lie was from ${o[0]}. ${s[0]}'s real ${F[lf-1].toLowerCase()}: ${s[lf]}.`, topic:nameTopic(s[0])||"Exam skills"};
     }).filter(Boolean);
@@ -760,7 +766,7 @@ const NX_BUILD = {
   odd(){
     const out=[];
     const decks=SWIPE.filter(d=>{ const a=d[3].filter(x=>x[1]===0).length, b=d[3].filter(x=>x[1]===1).length; return (a>=3&&b>=1)||(b>=3&&a>=1); });
-    const tops=[...new Set(TERMS.filter(x=>taught(x.t) && x.t!=="Exam skills" && !heldItem(x.t, x.term+" "+x.def)).map(x=>x.t))];
+    const tops=[...new Set(TERMS.filter(x=>taught(x.t) && x.t!=="Exam skills" && !heldItem(x.t, x.term+" "+x.def)).map(x=>ODD_CLUSTER(x.t)))];
     for(let n=0; n<NX_ROUNDS.odd*3 && out.length<NX_ROUNDS.odd; n++){
       if(decks.length && (n%2===0 || tops.length<2)){
         const d=nxPick1(decks), side=[0,1].filter(s=>d[3].filter(x=>x[1]===s).length>=3 && d[3].some(x=>x[1]!==s)); if(!side.length) continue;
@@ -769,11 +775,11 @@ const NX_BUILD = {
         if(out.some(o=>o.opts.includes(odd[0]))) continue;
         out.push({prompt:`${d[0].replace(/\?$/,"")}: which is the odd one out?`, opts, correct:opts.indexOf(odd[0]), why:`"${odd[0]}" is ${(s?d[1]:d[2]).toLowerCase()}: ${odd[2]} The others are all ${(s?d[2]:d[1]).toLowerCase()}.`, topic:"Exam skills"});
       } else if(tops.length>=2){
-        const [a,b]=shuffle(tops), A=shuffle(TERMS.filter(x=>x.t===a && nxOwnTerm(x))).slice(0,3), Bt=nxPick1(TERMS.filter(x=>x.t===b && nxOwnTerm(x)));
+        const [a,b]=shuffle(tops), A=shuffle(TERMS.filter(x=>ODD_CLUSTER(x.t)===a && nxOwnTerm(x) && !oddHint(x.term,b))).slice(0,3), Bt=nxPick1(TERMS.filter(x=>ODD_CLUSTER(x.t)===b && nxOwnTerm(x) && !oddHint(x.term,a)));
         if(A.length<3 || !Bt) continue;
         const names=[...A.map(x=>x.term), Bt.term]; if(new Set(names.map(x=>x.toLowerCase())).size<4) continue;
         const opts=shuffle(names);
-        out.push({prompt:"Key terms: which one belongs to a different topic?", opts, correct:opts.indexOf(Bt.term), why:`${Bt.term} is from ${TMAP[b].name}. ${A.map(x=>x.term).join(", ")} are all ${TMAP[a].name} terms.`, topic:a});
+        out.push({prompt:"Key terms: which one belongs to a different topic?", opts, correct:opts.indexOf(Bt.term), why:`${Bt.term} is from ${ODD_NAME[b]}. ${A.map(x=>x.term).join(", ")} are all ${ODD_NAME[a]} terms.`, topic:A[0].t});
       }
     }
     return out;
@@ -782,7 +788,9 @@ const NX_BUILD = {
   tdee(){ return shuffle(TDEE.filter(e=>taught(e[0]))).slice(0,NX_ROUNDS.tdee).map(e=>({e, pool:shuffle([...e[2].map((s,i)=>({s,i})), ...e[3].map((s,j)=>({s,i:-1-j}))])})); },
   synoptic(){
     const ok=SYNOPTIC.filter(l=>taught(l[0]) && taught(l[2]));
-    return shuffle(ok).slice(0,NX_ROUNDS.synoptic).map(l=>{ const dist=ok.filter(x=>x[3]!==l[3] && x[2]!==l[0] && x[2]!==l[2]); const opts=shuffle([l[3], ...shuffle(dist.length>=3?dist:ok.filter(x=>x[3]!==l[3] && x[2]!==l[0])).slice(0,3).map(x=>x[3])]); return {l, opts, correct:opts.indexOf(l[3])}; });
+    const persp = l => (l[4].match(/\b(functionalis|Marxis|Marxist|feminis|interactionis|New Right|Durkheim|socialisation|subculture|label)/i)||[""])[0].toLowerCase().slice(0,6);
+    const fam = t => t==="Family roles" ? "Families" : t;
+    return shuffle(ok).slice(0,NX_ROUNDS.synoptic).map(l=>{ const dist=ok.filter(x=>x[3]!==l[3] && fam(x[2])!==fam(l[0]) && fam(x[2])!==fam(l[2]) && (!persp(l) || persp(x)!==persp(l))); const opts=shuffle([l[3], ...shuffle(dist.length>=3?dist:ok.filter(x=>x[3]!==l[3] && x[2]!==l[0])).slice(0,3).map(x=>x[3])]); return {l, opts, correct:opts.indexOf(l[3])}; });
   },
 };
 const NX_PTS = {truths:1, odd:1, examiner:3, tdee:3, synoptic:2};
@@ -984,7 +992,7 @@ function labBruner(){
 }
 
 /* ================= SOCIODLE (daily key term) ================= */
-const PSY_WORDS = (()=>{ const seen=new Set(); return TERMS.filter(x=>taught(x.t) && !heldItem(x.t, x.term+" "+x.def) && /^[a-z]{5,8}$/i.test(x.term) && !seen.has(x.term.toLowerCase()) && seen.add(x.term.toLowerCase())); })();
+const PSY_WORDS = (()=>{ const seen=new Set(); return TERMS.filter(x=>taught(x.t) && !heldItem(x.t, x.term+" "+x.def) && /^[a-z]{5,8}$/i.test(x.term) && !/[A-Z].*[A-Z]/.test(x.term) && !seen.has(x.term.toLowerCase()) && seen.add(x.term.toLowerCase())); })();
 const psyNo = () => dayNum(today())-dayNum("2026-11-01")+1;
 const PSY_ORDER = shuffleR(PSY_WORDS, rngFrom("sociodle-order-v1"));
 function psyToday(){ const n=psyNo(); return PSY_ORDER[((n%PSY_ORDER.length)+PSY_ORDER.length)%PSY_ORDER.length]; }
@@ -1003,12 +1011,12 @@ const RARE = [
   {t:"Key concepts", q:"Name a source of social inequality in the UK", a:["social class|class","gender","ethnicity|race","age","disability","sexuality","religion"]},
   {t:"Key concepts", q:"Name one of the three main social classes", a:["upper class|upper","middle class|middle","working class|working"]},
   {t:"Key concepts", q:"Name something that is part of culture", a:["norms","values","customs","beliefs","language","knowledge","skills","food","dress|clothes"]},
-  {t:"Key concepts", q:"Name a founder of sociology", a:["Marx|karl marx","Durkheim|emile durkheim","Weber|max weber","Martineau|harriet martineau"]},
+  {t:"Key concepts", q:"Name a founder of sociology", a:["Marx|karl marx","Durkheim|emile durkheim","Weber|max weber","Martineau|harriet martineau","Comte|auguste comte"]},
   {t:"Key concepts", q:"Name a life chance that can differ between social classes", a:["health","life expectancy","education","housing","income","employment|jobs","wealth"]},
   // Theories
   {t:"Theories", q:"Name a sociological perspective", a:["functionalism|functionalist","marxism|marxist","feminism|feminist","interactionism|interactionist","new right","postmodernism|postmodernist","weberian"]},
   {t:"Theories", q:"Name a type of feminism", a:["liberal|liberal feminism","radical|radical feminism","marxist|marxist feminism","intersectional|intersectional feminism"]},
-  {t:"Theories", q:"Name one of Walby's six structures of patriarchy", a:["paid employment|paid work|employment","household|the household","culture","sexuality","male violence|violence","the state|state"]},
+  {t:"Theories", q:"Name one of Walby's six structures of patriarchy", a:["paid employment|paid work|employment","household|the household|household production","culture","sexuality","male violence|violence","the state|state"]},
   {t:"Theories", q:"Name one of Weber's types of authority", a:["traditional","charismatic","rational-legal|rational legal|legal"]},
   {t:"Theories", q:"Name a conflict perspective", a:["marxism|marxist","feminism|feminist","weberian|weber"]},
   {t:"Theories", q:"Name a key idea of the New Right", a:["culture of dependency|dependency","underclass","traditional family|nuclear family","free market|market capitalism","less welfare|reduced welfare|cut benefits","competition|choice","individual responsibility|self-reliance"]},
@@ -1016,7 +1024,7 @@ const RARE = [
   {t:"RM", q:"Name a research method", a:["questionnaire|survey","structured interview|interview","unstructured interview","semi-structured interview","participant observation|observation","non-participant observation","covert observation","overt observation","content analysis","official statistics","longitudinal study","case study","focus group|group interview"]},
   {t:"RM", q:"Name a sampling method", a:["random","systematic","stratified","snowball","quota","voluntary|volunteer|self-selecting","opportunity","multi-stage"]},
   {t:"RM", q:"Name an ethical issue in research", a:["informed consent|consent","confidentiality","anonymity","deception","harm|harm to participants|protection from harm","right to withdraw|withdrawal","safety"]},
-  {t:"RM", q:"Name a practical issue in research", a:["time","cost|money","funding","access"]},
+  {t:"RM", q:"Name a practical issue in research", a:["time","cost|money","funding","access|gaining access","response rate|low response rate","sample size|getting a big enough sample"]},
   {t:"RM", q:"Name a source of secondary data", a:["official statistics|statistics","census","newspapers|media|mass media","diaries","letters","autobiographies|biographies","other sociologists' studies|previous research","photographs","websites|internet|blogs"]},
   {t:"RM", q:"Name a way of evaluating research", a:["reliability","validity","representativeness|representative","generalisability|generalisable","ethics|ethical issues"]},
   // Families
@@ -1551,10 +1559,10 @@ function renderSkills(){
   const area=$("#skillArea");
   if(!sk.cur){
     const all=SKILLS.flatMap(s=>s.items), done=all.filter(it=>G.skills.done[it.id]).length;
-    area.innerHTML=`<div class="ext-intro"><div><h3>🧩 Exam skills <span class="sticky" aria-label="Double XP">2× XP<small>every question!</small></span></h3><p class="muted">One section for every type of exam question, from the skills strand workbook. Learn the method, try the practice questions, then mark yourself against the mark scheme. ${done}/${all.length} questions done.</p></div>
+    area.innerHTML=`<div class="ext-intro"><div><h3>🧩 Exam skills <span class="sticky" aria-label="Double XP">2× XP<small>every question!</small></span></h3><p class="muted">One section for each type of question, in the order they come in every 50-mark section of the exam (Q01–02 up to the two 12-markers). Learn the method, try the practice questions, then mark yourself against the mark scheme. ${done}/${all.length} questions done.</p></div>
       <button class="btn" id="skDrill">📋 Drill exam-skills cards</button></div>
       <div class="sk-grid">${SKILLS.map(s=>{ const p=skProgress(s);
-        return `<button class="sk-card" data-sk="${s.n}"><span class="sk-ic" aria-hidden="true">${s.icon}</span><span class="sk-tx"><span class="muted sk-no">Skill ${s.n}</span><b>${esc(s.title)}</b><span class="sk-tag">${esc(s.tag)}</span>
+        return `<button class="sk-card" data-sk="${s.n}"><span class="sk-ic" aria-hidden="true">${s.icon}</span><span class="sk-tx"><span class="muted sk-no">Skill ${s.n}${s.qs?` · ${s.qs}`:""}</span><b>${esc(s.title)}</b><span class="sk-tag">${esc(s.tag)}</span>
           <span class="sk-pr"><span class="bar"><i style="width:${p.n/p.tot*100}%"></i></span><span>${p.n}/${p.tot}${p.pct!==null?` · ${p.pct}%`:""}</span></span></span></button>`; }).join("")}</div>`;
     area.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{ sk.cur=SKILLS.find(s=>s.n===+b.dataset.sk); const f=sk.cur.items.findIndex(it=>!G.skills.done[it.id]); sk.idx=f<0?0:f; renderSkills(); $("#skillArea").scrollIntoView({behavior:reduced()?"auto":"smooth"}); });
     $("#skDrill").onclick=()=>{ $("#tab-arcade").click(); setTimeout(()=>startArc("exam"),0); };
@@ -1562,10 +1570,10 @@ function renderSkills(){
   }
   const s=sk.cur;
   area.innerHTML=`<div class="card-actions" style="justify-content:flex-start;margin:0 0 10px"><button class="btn ghost" id="skBack">← All exam skills</button></div>
-    <div class="box sk-method"><div class="muted sk-no">Skill ${s.n} · the method</div><h3>${s.icon} ${esc(s.title)}</h3><p class="sk-lead">${esc(s.tag)}</p>
+    <div class="box sk-method"><div class="muted sk-no">Skill ${s.n}${s.qs?` · ${s.qs}`:""} · the method</div><h3>${s.icon} ${esc(s.title)}</h3><p class="sk-lead">${esc(s.tag)}</p>
       <ol class="sk-steps">${s.steps.map(([l,t])=>`<li><b>${esc(l)}</b><span>${esc(t)}</span></li>`).join("")}</ol>
       <p class="sk-watch"><b>⚠️ Watch out:</b> ${esc(s.watch)}</p>
-      ${s.n===9?`<button class="btn" id="sk9">✍️ Go to 12-mark practice</button>`:""}</div>
+      ${s.n===8?`<button class="btn" id="sk9">✍️ Go to 12-mark practice</button>`:""}</div>
     <h3 class="sk-h">Practice questions <span class="muted">write → reveal the mark scheme → mark yourself</span></h3>
     <div class="sk-nav"><button class="btn ghost" id="skPrev" ${sk.idx?"":"disabled"} aria-label="Previous question">◀</button>
       <div class="sk-dots">${s.items.map((it,ii)=>`<button class="sk-dot ${G.skills.done[it.id]?"done":""}" aria-current="${ii===sk.idx}" data-skgo="${ii}" aria-label="Question ${ii+1}${G.skills.done[it.id]?", done":""}">${ii+1}</button>`).join("")}</div>
@@ -1584,7 +1592,9 @@ function skRerender(id){ const s=sk.cur, ii=s.items.findIndex(it=>it.id===id), e
 function renderSkillsBind(id){ // re-bind handlers inside one item
   const el=document.querySelector(`[data-ski="${id}"]`);
   el.querySelectorAll("textarea[data-skp]").forEach(ta=>{ let st; ta.oninput=()=>{ clearTimeout(st); st=setTimeout(()=>{ const no=ta.dataset.skp.split("|")[1]; const d=G.skills.drafts[id]=G.skills.drafts[id]||{}; if(ta.value.trim()) d[no]=ta.value; else delete d[no]; if(!Object.keys(d).length) delete G.skills.drafts[id]; save(); },400); }; });
-  el.querySelectorAll("[data-skrev]").forEach(b=>b.onclick=()=>{ sk.rev[id]=true; sk.marks[id]={}; skRerender(id); });
+  el.querySelectorAll("[data-skrev]").forEach(b=>b.onclick=()=>{ const it=sk.cur.items.find(x=>x.id===id); sk.rev[id]=true; sk.marks[id]={};
+    if(it.mc){ const ch=(G.skills.drafts[id]||{})[""]; sk.marks[id][""]= ch!==undefined && +ch===it.mc.a ? 1 : 0; } skRerender(id); });
+  el.querySelectorAll("[data-skmc]").forEach(b=>b.onclick=()=>{ (G.skills.drafts[id]=G.skills.drafts[id]||{})[""]=b.dataset.skmc; save(); el.querySelectorAll("[data-skmc]").forEach(z=>z.setAttribute("aria-pressed", z===b)); });
   el.querySelectorAll("[data-skm]").forEach(b=>b.onclick=()=>{ const [,no,v]=b.dataset.skm.split("|"); sk.marks[id][no]=+v; skRerender(id); });
   el.querySelectorAll("[data-skdone]").forEach(b=>b.onclick=()=>skClaim(id, b));
   el.querySelectorAll("[data-sknext]").forEach(b=>b.onclick=()=>{ sk.idx++; renderSkills(); document.querySelector(".sk-nav").scrollIntoView({behavior:reduced()?"auto":"smooth", block:"start"}); });
@@ -1592,9 +1602,11 @@ function renderSkillsBind(id){ // re-bind handlers inside one item
 function skItemHTML(it, ii){
   const max=skItemMax(it), d=G.skills.done[it.id], rev=sk.rev[it.id], mk=sk.marks[it.id]||{}, dr=G.skills.drafts[it.id]||{};
   const allMarked=it.parts.every(p=>mk[p.no]!==undefined), got=it.parts.reduce((a,p)=>a+(mk[p.no]||0),0);
+  const mcHTML=()=>{ const ch=dr[""]; return `<div class="mock-opts">${it.mc.opts.map((o,i)=>`<button class="opt ${rev?(i===it.mc.a?"right":String(i)===ch?"wrong":"dim"):""}" ${rev?"disabled":""} aria-pressed="${String(i)===ch}" data-skmc="${i}"><span class="k">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>`; };
   return `<div class="box sk-item" data-ski="${it.id}"><div class="sk-ih"><b>Question ${ii+1}</b><span class="muted">${max} mark${max===1?"":"s"}${it.src?` · ${esc(it.src)}`:""}</span>${d?`<span class="sk-done">✅ Best: ${d.m}/${d.of}</span>`:""}</div>
     ${it.stim&&it.stim.length?`<div class="sc sk-stim">${skStimHTML(it.stim)}</div>`:""}
-    ${it.parts.map(p=>`<div class="sk-part"><p class="sk-q"><b>${esc(p.no)}</b> ${esc(p.q)} <span class="sk-m">[${p.m} mark${p.m===1?"":"s"}]</span></p>
+    ${it.mc?`<div class="sk-part"><p class="sk-q">${esc(it.parts[0].q)} <span class="sk-m">[1 mark]</span></p>${mcHTML()}${rev?`<div class="sk-ms"><b>Mark scheme</b><ul>${it.parts[0].ms[0].b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><p class="muted">${mk[""]?"✅ 1 mark":"❌ 0 marks"}</p>`:""}</div>`:
+    it.parts.map(p=>`<div class="sk-part"><p class="sk-q"><b>${esc(p.no)}</b> ${esc(p.q)} <span class="sk-m">[${p.m} mark${p.m===1?"":"s"}]</span></p>
       ${rev?`<div class="sk-mine">${dr[p.no]?esc(dr[p.no]).replace(/\n/g,"<br>"):'<span class="muted">No answer written.</span>'}</div>
         ${p.ms.length?`<div class="sk-ms"><b>Mark scheme</b>${p.ms.map(m=>`<ul>${m.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</div>`:""}
         <div class="sk-give"><span>Your mark:</span>${Array.from({length:p.m+1},(_,v)=>`<button class="sk-mb" aria-pressed="${mk[p.no]===v}" data-skm="${it.id}|${p.no}|${v}">${v}</button>`).join("")}</div>`
@@ -1605,57 +1617,55 @@ function skItemHTML(it, ii){
 }
 function skClaim(id, btn){
   const it=sk.cur.items.find(x=>x.id===id), mk=sk.marks[id], max=skItemMax(it), got=it.parts.reduce((a,p)=>a+(mk[p.no]||0),0);
-  const prev=G.skills.done[id], first=!prev, wrote=Object.values(G.skills.drafts[id]||{}).some(v=>String(v).trim().split(/\s+/).filter(Boolean).length>=2);
+  const prev=G.skills.done[id], first=!prev, wrote=it.mc ? (G.skills.drafts[id]||{})[""]!==undefined : Object.values(G.skills.drafts[id]||{}).some(v=>String(v).trim().split(/\s+/).filter(Boolean).length>=2);
   const xp = !wrote ? 0 : (first ? 10+3*got : prev.d===today() ? 0 : 4) * 2;   // exam skills earn double XP; needs a written answer, repeats pay once a day
   if(!prev || got>=prev.m) G.skills.done[id]={m:got, of:max, d:today()};
   delete G.skills.drafts[id]; delete sk.rev[id]; delete sk.marks[id];
   G.st.skillsQ=(G.st.skillsQ||0)+1; G.hist[today()]=(G.hist[today()]||0)+1;
   if(xp) addXP(xp, btn, `+${xp} XP`); sfx(got===max?"badge":"ok"); if(got===max && max>=4) confetti(80);
-  toast("🧩", `${got}/${max}${xp?` · +${xp} XP`:""}`, !wrote ? "Write your answer before revealing the mark scheme to earn XP." : !xp ? "You've already had XP for this one today." : first? (got===max?"Full marks! Examiner-proof.":"Check the mark scheme for what you missed, then try again later.") : "Repeat answers earn a smaller bonus.");
+  toast("🧩", `${got}/${max}${xp?` · +${xp} XP`:""}`, !wrote ? (it.mc ? "Pick an answer before revealing the mark scheme to earn XP." : "Write your answer before revealing the mark scheme to earn XP.") : !xp ? "You've already had XP for this one today." : first? (got===max?"Full marks! Examiner-proof.":"Check the mark scheme for what you missed, then try again later.") : "Repeat answers earn a smaller bonus.");
   checkBadges(); save(); renderSkills();
 }
 
 
 /* ================= MOCK PAPERS ================= */
-// each section: [topic, short-answer item ids (from SKILLS), 9-marker (EXT id or SKILLS id) or null]
+// each section (50 marks, in exam order): [topic, item ids for Q01-09 (from SKILLS), two 12-markers (EXT or SKILLS ids)]
 const MOCKS = [
  {id:"p1a", paper:1, name:"Paper 1 · Mock A", sub:"Families and education", secs:[
-   ["Families",["s1-4","s2-1","s4-1"],"f1"], ["Education",["s1-5","s4-2","s6-2"],"e1"],
-   ["RM",["s3-1","s5-1","s5-4","s7-1","s8-1"],null], ["Theories",["s1-2","s2-5"],"t1"]]},
+   ["Families",["q1-f1","q1-f2","q2-f1","s2-1","q4-f1","s5-1","s6-1","q7-f1"],["f1","f2"]],
+   ["Education",["q1-e1","q1-e2","s1-5","s2-8","q4-e1","s5-6","s6-2","s7-1"],["e1","e2"]]]},
  {id:"p1b", paper:1, name:"Paper 1 · Mock B", sub:"Families and education", secs:[
-   ["Families",["s2-2","s2-3","s6-1"],"f3"], ["Education",["s2-8","s4-3","s7-4"],"e2"],
-   ["RM",["s3-3","s5-6","s7-2","s7-5","s8-2"],null], ["Key concepts",["s1-1","s1-3"],"k1"]]},
+   ["Families",["q1-f3","q1-f4","q2-f2","s2-2","q4-f2","s5-4","s6-3","q7-f2"],["s9-1","q8-f1"]],
+   ["Education",["q1-e3","q1-e4","q2-e2","q3-e2","q4-e2","q5-e2","q6-e2","s7-5"],["e3","q8-e1"]]]},
  {id:"p2a", paper:2, name:"Paper 2 · Mock A", sub:"Crime and deviance, social stratification", secs:[
-   ["Crime",["s1-6","s2-6","s6-4"],"c1"], ["Stratification",["s1-7","s4-5","s6-6"],"s1"],
-   ["RM",["s3-2","s5-2","s5-3","s7-3","s8-4"],null], ["Theories",["s1-8","s2-7"],"t2"]]},
+   ["Crime",["q1-c1","q1-c2","q2-c1","s2-4","q4-c1","s5-3","s6-4","s7-3"],["c1","c2"]],
+   ["Stratification",["q1-s1","q1-s2","s1-9","s2-5","q4-s1","s5-7","s6-6","s7-6"],["s1","s2"]]]},
  {id:"p2b", paper:2, name:"Paper 2 · Mock B", sub:"Crime and deviance, social stratification", secs:[
-   ["Crime",["s2-4","s4-4","s4-6"],"c2"], ["Stratification",["s1-9","s6-5"],"s2"],
-   ["RM",["s3-4","s3-5","s5-5","s5-7","s5-8","s8-3"],null], ["Stratification",["s7-6"],"s3"]]},
+   ["Crime",["q1-c3","q1-c4","q2-c2","s2-6","q4-c2","s5-2","q6-c2","q7-c1"],["c3","s9-2"]],
+   ["Stratification",["q1-s3","q1-s4","q2-s2","s2-7","q4-s2","s5-8","s6-5","q7-s1"],["s3","q8-s1"]]]},
 ];
-const SEC_MARKS=25, MOCK_MIN=105;
+const MOCK_MIN=105;   // per paper (two sections)
 const SK_ITEM = Object.fromEntries(SKILLS.flatMap(s=>s.items.map(it=>[it.id,{...it, skill:s.n}])));
 // approximate AO split by question type (skill number)
-const SKILL_AO = {1:{AO1:1},2:{AO1:.67,AO2:.33},3:{AO3:1},4:{AO1:.25,AO2:.75},5:{AO2:.5,AO3:.5},6:{AO1:.75,AO3:.25},7:{AO2:1},8:{AO2:1},9:{AO1:1/3,AO2:1/3,AO3:1/3}};
+const SKILL_AO = {1:{AO1:1},2:{AO1:1},3:{AO1:1},4:{AO1:1/6,AO2:1/2,AO3:1/3},5:{AO1:.25,AO2:.75},6:{AO1:.25,AO2:.75},7:{AO1:.25,AO3:.75},8:{AO1:1/3,AO2:1/3,AO3:1/3}};
 function mockBuild(m){
-  return m.secs.map(([topic, shorts, nine], si)=>{
-    const qs=[];
-    const shortItems=shorts.map(id=>SK_ITEM[id]).filter(Boolean);
-    const shortM=shortItems.reduce((a,it)=>a+it.parts.reduce((b,p)=>b+p.m,0),0);
-    const nineObj = nine ? (EXT.find(x=>x.id===nine) ? {ext:EXT.find(x=>x.id===nine)} : SK_ITEM[nine] ? {item:SK_ITEM[nine]} : null) : null;
-    const nMcq=Math.max(2, SEC_MARKS-shortM-(nineObj?12:0));
-    const rng=rngFrom(`mock-${m.id}-${si}`);
-    const pool=shuffleR(DATA.filter(d=>d.t===topic && d.id<5000 && d.a.length<120), rng).slice(0,nMcq);
-    pool.forEach((d,k)=>{ const mc=mcFor(d, rngFrom(`mockq-${m.id}-${d.id}`)); qs.push({key:`${si}-m${k}`, type:"mcq", d, opts:mc.opts, correct:mc.correct, m:1, ao:{AO1:1}}); });
-    shortItems.forEach((it,k)=>qs.push({key:`${si}-s${k}`, type:"item", it, m:it.parts.reduce((b,p)=>b+p.m,0), ao:SKILL_AO[it.skill]||{AO1:1}}));
-    if(nineObj){ const x=nineObj.ext;
-      qs.push(x ? {key:`${si}-9`, type:"ext", x, m:12, ao:{AO1:1/3,AO2:1/3,AO3:1/3}}
-               : {key:`${si}-9`, type:"item", it:nineObj.item, m:12, ao:SKILL_AO[9]}); }
+  return m.secs.map(([topic, ids, essays], si)=>{
+    const qs=[]; let no=si*11+1;
+    const pad=n=>String(n).padStart(2,"0");
+    ids.map(id=>SK_ITEM[id]).filter(Boolean).forEach((it,k)=>{
+      if(it.mc){ qs.push({key:`${si}-q${k}`, type:"mcq", q:it.parts[0].q, opts:it.mc.opts, correct:it.mc.a, m:1, ao:{AO1:1}, no:pad(no++)}); return; }
+      qs.push({key:`${si}-s${k}`, type:"item", it, m:it.parts.reduce((b,p)=>b+p.m,0), ao:SKILL_AO[it.skill]||{AO1:1}, nos:it.parts.map(()=>pad(no++))});
+    });
+    essays.forEach((id,k)=>{ const x=EXT.find(e=>e.id===id), it=SK_ITEM[id];
+      if(x) qs.push({key:`${si}-e${k}`, type:"ext", x, m:12, ao:{AO1:1/3,AO2:1/3,AO3:1/3}, no:pad(no++)});
+      else if(it) qs.push({key:`${si}-e${k}`, type:"item", it, m:12, ao:SKILL_AO[8], nos:[pad(no++)]}); });
     return {topic, qs, of:qs.reduce((a,q)=>a+q.m,0)};
   });
 }
 G.mocks = G.mocks || {done:{}, cur:null};
 const mkp = {phase:"list", built:null, sec:0, timer:null};
-function mockCur(){ return G.mocks.cur; }
+function mockCur(){ if(G.mocks.cur && G.mocks.cur.v!==2) G.mocks.cur=null;   // papers in progress from the old four-section layout can't be resumed
+  return G.mocks.cur; }
 function mockDef(id){ return MOCKS.find(m=>m.id===id); }
 function renderMocks(){
   const area=$("#mockArea"); clearInterval(mkp.timer);
@@ -1664,7 +1674,7 @@ function renderMocks(){
   if(!cur && (mkp.phase==="write"||mkp.phase==="mark")) mkp.phase="list";
   if(mkp.phase==="list"){
     const rm=cur&&mockDef(cur.id);
-    area.innerHTML=`<div class="ext-intro"><div><h3>📝 Mock papers <span class="sticky" aria-label="Double XP">2× XP<small>full paper bonus</small></span></h3><p class="muted">Practice papers in the shape of the real exams: four sections of 25 marks, each with multiple choice, short answers and (except research methods) a 12-marker. Multiple choice is marked for you; you mark the rest against the mark scheme. Results break down by topic and AO.</p></div></div>
+    area.innerHTML=`<div class="ext-intro"><div><h3>📝 Mock papers <span class="sticky" aria-label="Double XP">2× XP<small>full paper bonus</small></span></h3><p class="muted">Practice papers in the shape of the real exams: two sections of 50 marks, each running from two multiple-choice questions, through short answers and Item A and B questions, to two 12-markers. Questions are numbered as on the real paper. Multiple choice is marked for you; you mark the rest against the mark scheme. Results break down by topic and AO.</p></div></div>
       ${rm?`<div class="box mock-resume"><b>✏️ ${esc(rm.name)} in progress</b> <span class="muted">${cur.phase==="mark"?"Marking":"Answers saved"}</span><span class="spacer"></span><button class="btn" id="mResume">Resume</button><button class="btn ghost" id="mAbandon">Abandon</button></div>`:""}
       <div class="mock-list">${MOCKS.map(m=>{ const d=G.mocks.done[m.id];
         return `<button class="ext-item mock-item" data-mock="${m.id}" style="--c:${m.paper===1?"#2C6BE0":"#C2410C"}"><span class="tag">Paper ${m.paper} · ${esc(m.sub)}</span><b>${esc(m.name)}</b>
@@ -1677,14 +1687,14 @@ function renderMocks(){
   }
   if(mkp.phase==="setup"){
     const m=mockDef(mkp.setup), skip=k=>mockPeriod() && !MOCK_TOPICS.includes(k);
-    area.innerHTML=`<div class="box"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="muted">Choose the sections to sit. Each one is 25 marks (about 26 minutes).</p>
-      ${m.secs.map((s,i)=>`<label class="ext-pt"><input type="checkbox" data-msec="${i}" ${skip(s[0])?"":"checked"}><span><b>Section ${"ABCD"[i]}:</b> ${esc(TMAP[s[0]]?TMAP[s[0]].name:s[0])}${skip(s[0])?' <span class="muted">(not in your December mock)</span>':""}</span></label>`).join("")}
-      <label class="ext-pt"><input type="checkbox" id="mTimed" checked><span>⏱️ Timed (26 minutes per section)</span></label>
+    area.innerHTML=`<div class="box"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="muted">Choose the sections to sit. Each one is 50 marks (about 52 minutes).</p>
+      ${m.secs.map((s,i)=>`<label class="ext-pt"><input type="checkbox" data-msec="${i}" ${skip(s[0])?"":"checked"}><span><b>Section ${"AB"[i]}:</b> ${esc(TMAP[s[0]]?TMAP[s[0]].name:s[0])}${skip(s[0])?' <span class="muted">(not in your December mock)</span>':""}</span></label>`).join("")}
+      <label class="ext-pt"><input type="checkbox" id="mTimed" checked><span>⏱️ Timed (52 minutes per section, 1 hour 45 minutes for both)</span></label>
       <div class="card-actions"><button class="btn ghost" id="mBack">← Back</button><button class="btn" id="mGo">Start the paper</button></div></div>`;
     $("#mBack").onclick=()=>{ mkp.phase="list"; renderMocks(); };
     $("#mGo").onclick=()=>{ if(mockCur() && !confirm("You have another paper in progress. Start this one instead? The other one's answers will be deleted.")) return; const secs=[...area.querySelectorAll("[data-msec]")].filter(c=>c.checked).map(c=>+c.dataset.msec); if(!secs.length) return toast("📝","Pick at least one section","",true);
-      const mins=Math.round(MOCK_MIN*secs.length/4);
-      G.mocks.cur={id:m.id, secs, ans:{}, marks:{}, phase:"write", end: $("#mTimed").checked ? Date.now()+mins*60000 : 0, mins}; save(); mkp.sec=0; mkp.phase="write"; renderMocks(); $("#mockArea").scrollIntoView({behavior:reduced()?"auto":"smooth"}); };
+      const mins=Math.round(MOCK_MIN*secs.length/m.secs.length);
+      G.mocks.cur={v:2, id:m.id, secs, ans:{}, marks:{}, phase:"write", end: $("#mTimed").checked ? Date.now()+mins*60000 : 0, mins}; save(); mkp.sec=0; mkp.phase="write"; renderMocks(); $("#mockArea").scrollIntoView({behavior:reduced()?"auto":"smooth"}); };
     return;
   }
   const m=mockDef(cur.id), built=mockBuild(m), secs=cur.secs; mkp.built=built;
@@ -1692,8 +1702,8 @@ function renderMocks(){
     if(!secs.includes(mkp.sec)) mkp.sec=secs[0];
     const S=built[mkp.sec];
     area.innerHTML=`<div class="mock-bar"><b>${esc(m.name)}</b><span class="spacer"></span><span class="ext-time" id="mTime"></span></div>
-      <div class="seg mock-tabs" role="group" aria-label="Sections">${secs.map(i=>`<button aria-pressed="${i===mkp.sec}" data-mtab="${i}">${"ABCD"[i]}: ${esc(shortName(built[i].topic))}</button>`).join("")}</div>
-      <h3 class="sk-h">Section ${"ABCD"[mkp.sec]}: ${esc(TMAP[S.topic]?TMAP[S.topic].name:S.topic)} <span class="muted">${S.of} marks</span></h3>
+      <div class="seg mock-tabs" role="group" aria-label="Sections">${secs.map(i=>`<button aria-pressed="${i===mkp.sec}" data-mtab="${i}">${"AB"[i]}: ${esc(shortName(built[i].topic))}</button>`).join("")}</div>
+      <h3 class="sk-h">Section ${"AB"[mkp.sec]}: ${esc(TMAP[S.topic]?TMAP[S.topic].name:S.topic)} <span class="muted">${S.of} marks</span></h3>
       ${S.qs.map((q,qi)=>mockQHTML(q,qi,"write")).join("")}
       <div class="card-actions"><button class="btn ghost" id="mQuit">Save and leave</button>${secs.indexOf(mkp.sec)<secs.length-1?`<button class="btn ghost" id="mNextSec">Next section ▶</button>`:""}<button class="btn good" id="mFinish">Finish and mark</button></div>`;
     area.querySelectorAll("[data-mtab]").forEach(b=>b.onclick=()=>{ mkp.sec=+b.dataset.mtab; renderMocks(); $("#mockArea").scrollIntoView(); });
@@ -1713,8 +1723,8 @@ function renderMocks(){
     const need=all.filter(q=>q.type!=="mcq").flatMap(q=>q.type==="item"?q.it.parts.map(p=>q.key+"|"+p.no):[q.key]);
     const left=need.filter(k=>cur.marks[k]===undefined).length;
     area.innerHTML=`<div class="mock-bar"><b>Marking: ${esc(m.name)}</b><span class="spacer"></span><span class="muted">${left?`${left} part${left===1?"":"s"} left to mark`:"All marked ✓"}</span></div>
-      <div class="seg mock-tabs" role="group" aria-label="Sections">${secs.map(i=>`<button aria-pressed="${i===mkp.sec}" data-mtab="${i}">${"ABCD"[i]}: ${esc(shortName(built[i].topic))}</button>`).join("")}</div>
-      <h3 class="sk-h">Section ${"ABCD"[mkp.sec]}: ${esc(TMAP[S.topic]?TMAP[S.topic].name:S.topic)}</h3>
+      <div class="seg mock-tabs" role="group" aria-label="Sections">${secs.map(i=>`<button aria-pressed="${i===mkp.sec}" data-mtab="${i}">${"AB"[i]}: ${esc(shortName(built[i].topic))}</button>`).join("")}</div>
+      <h3 class="sk-h">Section ${"AB"[mkp.sec]}: ${esc(TMAP[S.topic]?TMAP[S.topic].name:S.topic)}</h3>
       ${S.qs.map((q,qi)=>mockQHTML(q,qi,"mark")).join("")}
       <div class="card-actions">${secs.indexOf(mkp.sec)<secs.length-1?`<button class="btn ghost" id="mNextSec">Next section ▶</button>`:""}<button class="btn good" id="mResults" ${left?"disabled":""}>See my results</button></div>`;
     area.querySelectorAll("[data-mtab]").forEach(b=>b.onclick=()=>{ mkp.sec=+b.dataset.mtab; renderMocks(); $("#mockArea").scrollIntoView(); });
@@ -1728,20 +1738,20 @@ function mockTick(){ const el=$("#mTime"), cur=mockCur(); if(!el||!cur){ clearIn
   if(left<=0){ el.textContent="⏰ Time's up! Finish your answer, then mark it."; el.classList.add("low"); clearInterval(mkp.timer); return; }
   const s=Math.ceil(left/1000); el.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} left`; el.classList.toggle("low", left<300000); }
 function mockQHTML(q, qi, mode){
-  const cur=mockCur(), no=qi+1;
+  const cur=mockCur(), no=q.no||(q.nos&&q.nos[0])||qi+1;
   const markBtns=(key,max)=>`<div class="sk-give"><span>Your mark:</span>${Array.from({length:max+1},(_,v)=>`<button class="sk-mb" aria-pressed="${cur.marks[key]===v}" data-mm="${key}=${v}">${v}</button>`).join("")}</div>`;
   if(q.type==="mcq"){
     const a=cur.ans[q.key];
-    return `<div class="box sk-item"><p class="sk-q"><b>${no}</b> ${esc(q.d.q)} <span class="sk-m">[1 mark]</span></p><div class="mock-opts">${q.opts.map((o,i)=>{
+    return `<div class="box sk-item"><p class="sk-q"><b>${no}</b> ${esc(q.q)} <span class="sk-m">[1 mark]</span></p><div class="mock-opts">${q.opts.map((o,i)=>{
       const cls = mode==="mark" ? (i===q.correct?"right":i===a?"wrong":"dim") : "";
       return `<button class="opt ${cls}" ${mode==="mark"?"disabled":""} aria-pressed="${a===i}" data-mopt="${q.key}|${i}"><span class="k">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`; }).join("")}</div>
       ${mode==="mark"?`<p class="muted" style="margin:6px 0 0">${a===q.correct?"✅ Correct: 1 mark":a===undefined?"Not answered: 0":"❌ 0 marks"}</p>`:""}</div>`;
   }
   if(q.type==="item"){
     const it=q.it;
-    return `<div class="box sk-item"><div class="sk-ih"><b>Question ${no}</b><span class="muted">${q.m} marks</span></div>${it.stim&&it.stim.length?`<div class="sc sk-stim">${skStimHTML(it.stim)}</div>`:""}
-      ${it.parts.map(p=>{ const key=q.key+"|"+p.no, mine=cur.ans[key]||"";
-        return `<div class="sk-part"><p class="sk-q"><b>${esc(p.no)}</b> ${esc(p.q)} <span class="sk-m">[${p.m} mark${p.m===1?"":"s"}]</span></p>${mode==="write"
+    return `<div class="box sk-item"><div class="sk-ih"><b>Question${q.nos.length>1?"s "+q.nos.join(" and "):" "+no}</b><span class="muted">${q.m} marks</span></div>${it.stim&&it.stim.length?`<div class="sc sk-stim">${skStimHTML(it.stim)}</div>`:""}
+      ${it.parts.map((p,pi)=>{ const key=q.key+"|"+p.no, mine=cur.ans[key]||"";
+        return `<div class="sk-part"><p class="sk-q"><b>${q.nos.length>1?q.nos[pi]:""}</b> ${esc(p.q)} <span class="sk-m">[${p.m} mark${p.m===1?"":"s"}]</span></p>${mode==="write"
           ? `<textarea class="sk-ans" rows="${p.m>=6?10:p.m>=4?6:p.m>=2?3:2}" data-mans="${key}" aria-label="Your answer">${esc(mine)}</textarea>`
           : `<div class="sk-mine">${mine.trim()?esc(mine).replace(/\n/g,"<br>"):'<span class="muted">No answer written.</span>'}</div><div class="sk-ms"><b>Mark scheme</b>${p.ms.map(s=>`<ul>${s.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</div>${markBtns(key,p.m)}`}</div>`; }).join("")}</div>`;
   }
@@ -1766,9 +1776,9 @@ function mockScore(){
   return res;
 }
 function mockResults(){
-  const cur=mockCur(), r=mockScore(), prev=G.mocks.done[cur.id], full=cur.secs.length===4;
+  const cur=mockCur(), r=mockScore(), prev=G.mocks.done[cur.id], full=cur.secs.length===mockDef(cur.id).secs.length;
   const xp=((r.score>0?(prev?20:40):0)+r.score)*(full?2:1);   // no base XP for a blank paper
-  r.d=today(); r.secsDone=cur.secs.length;
+  r.d=today(); r.secsDone=cur.secs.length; r.secsTot=mockDef(cur.id).secs.length;
   if(!prev || r.score/r.of >= prev.score/prev.of) G.mocks.done[cur.id]={score:r.score, of:r.of, d:r.d};
   G.mocks.topic=G.mocks.topic||{}; Object.entries(r.secs).forEach(([t,x])=>G.mocks.topic[t]=x);
   G.mocks.last={...r, id:cur.id, xp}; G.mocks.cur=null; G.st.mocks=(G.st.mocks||0)+1; G.hist[today()]=(G.hist[today()]||0)+1;
@@ -1779,7 +1789,7 @@ function mockResultsHTML(){
   const r=G.mocks.last, m=mockDef(r.id), pct=x=>x[1]?Math.round(x[0]/x[1]*100):0;
   const bar=(label,x,c)=>`<div class="mock-row"><span>${label}</span><span class="bar"><i style="width:${pct(x)}%;background:${c||"#9A6324"}"></i></span><b>${Math.round(x[0]*10)/10}/${Math.round(x[1]*10)/10}</b></div>`;
   const worst=Object.entries(r.secs).sort((a,b)=>pct(a[1])-pct(b[1]))[0];
-  $("#mockArea").innerHTML=`<div class="empty"><h3>📝 ${esc(m.name)}: results</h3><p class="score">${r.score}/${r.of}</p><p class="muted">${pct([r.score,r.of])}%${r.secsDone<4?` · ${r.secsDone} of 4 sections`:""} · +${r.xp} XP${r.secsDone===4?" (2× for a full paper)":""}</p></div>
+  $("#mockArea").innerHTML=`<div class="empty"><h3>📝 ${esc(m.name)}: results</h3><p class="score">${r.score}/${r.of}</p><p class="muted">${pct([r.score,r.of])}%${r.secsDone<(r.secsTot||2)?` · ${r.secsDone} of ${r.secsTot||2} sections`:""} · +${r.xp} XP${r.secsDone===(r.secsTot||2)?" (2× for a full paper)":""}</p></div>
     <div class="box"><h4 style="margin-top:0">By topic</h4>${Object.entries(r.secs).map(([t,x])=>bar(esc(TMAP[t]?TMAP[t].name:t),x,TMAP[t]&&TMAP[t].c)).join("")}
       <h4>By assessment objective <span class="muted" style="font-weight:400;font-size:14px">(approximate)</span></h4>
       ${bar("AO1 Knowledge",r.ao.AO1,"#2C6BE0")}${r.ao.AO2[1]?bar("AO2 Application",r.ao.AO2,"#1C8A5E"):""}${bar("AO3 Evaluation",r.ao.AO3,"#C2410C")}

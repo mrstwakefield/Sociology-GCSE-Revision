@@ -740,6 +740,7 @@ body[data-starter="2"] #tab-pet{animation:stPulse 1.4s ease-in-out infinite;bord
 .sl-stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 30% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 52% 22%,#fff,transparent),radial-gradient(1px 1px at 70% 10%,#fff,transparent),radial-gradient(1.5px 1.5px at 88% 26%,#fff,transparent),radial-gradient(1px 1px at 8% 40%,#fff,transparent),radial-gradient(1px 1px at 94% 44%,#fff,transparent);opacity:.8}
 .sl-sleigh{position:absolute;top:10px;left:-30%;font-size:30px;white-space:nowrap;animation:slFly 7s linear infinite}
 @keyframes slFly{to{left:110%}}
+.sl-sc{position:relative;z-index:1;margin:0 auto 6px;max-width:560px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.14);color:#fff;font-size:15px;line-height:1.35;text-align:center}
 .sl-q{position:relative;text-align:center;font:700 clamp(17px,2.4vw,22px)/1.3 var(--display);max-width:760px;margin:0 auto 18px}
 .sl-houses{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,4vw,40px);align-items:end;max-width:760px;margin:0 auto}
 .sl-house{position:relative;display:flex;flex-direction:column;align-items:center;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:#2A1E14}
@@ -1284,9 +1285,10 @@ mark.hit{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--i
 .fx-quiet .kro-tick,.fx-quiet .wm-stamp{opacity:0!important;visibility:hidden;transition:opacity .6s,visibility 0s .6s}
 .fx-quiet body.fx-tickpad{padding-bottom:0}
 .kro-tick{transition:opacity .8s,visibility 0s}
-.hub-link{position:absolute;top:calc(6px + env(safe-area-inset-top,0px));left:max(10px,env(safe-area-inset-left,0px));z-index:5;font:600 13px var(--body,system-ui);color:var(--muted);text-decoration:none;opacity:.75;padding:3px 5px}
-.hub-link:hover,.hub-link:focus-visible{opacity:1;text-decoration:underline}
-@media (max-width:1240px){.hub-link{position:relative;top:auto;left:auto;display:inline-block;margin:calc(4px + env(safe-area-inset-top,0px)) 0 -6px max(10px,env(safe-area-inset-left,0px))}}
+.hub-link{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:calc(10px + env(safe-area-inset-left,0px));z-index:40;display:inline-flex;align-items:center;gap:6px;font:700 14px var(--body,system-ui);color:var(--ink,#1F2430);background:var(--card,#fff);border:2px solid var(--line,#E2DCCD);border-radius:999px;padding:7px 14px 7px 11px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s,box-shadow .15s}
+.hub-link:hover,.hub-link:focus-visible{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.2);outline:none}
+.hub-link:focus-visible{outline:3px solid var(--accent,#2C6BE0);outline-offset:2px}
+@media (max-width:1240px){.hub-link{position:relative;top:auto;left:auto;margin:calc(8px + env(safe-area-inset-top,0px)) 0 0 max(12px,env(safe-area-inset-left,0px));font-size:13px;padding:6px 12px 6px 9px}}
 #themeMark{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));z-index:41;pointer-events:none;font-size:30px;line-height:1;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25));opacity:0;transform:translateY(-8px) scale(.8);transition:opacity .35s,transform .35s}
 #themeMark.on{opacity:1;transform:none}
 .pf-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45}
@@ -1703,7 +1705,7 @@ body.fx-tickpad{padding-bottom:32px}
 </style>
 </head>
 <body>
-<a class="hub-link" href="https://arodker.github.io/history-revision/">← Revision hub</a>
+<a class="hub-link" href="https://arodker.github.io/history-revision/" aria-label="Back to the revision hub"><span aria-hidden="true">🏠</span> Revision hub</a>
 <div class="wrap">
   <div class="demobar" id="demobar" hidden></div>
   <header class="top">
@@ -1822,14 +1824,14 @@ const pickR = (a,rng) => a[Math.floor(rng()*a.length)];
 
 /* Exam skills: q, opt (correct MC option), wrong (3 distractors), a (full answer) */
 const EXAM = [
- ["Which command word needs you to choose the correct answer from a list, for 1 mark?","Select",["Discuss","Explain","Examine"],"Questions 1 and 2 are multiple choice: select the correct definition or term."],
+ ["What are questions 01 and 02 in each section of the paper?","Multiple choice: pick the term sociologists use (1 mark each)",["4-mark 'Identify and explain' questions","Short definitions you write yourself","12-mark essays"],"Each section opens with two 1-mark multiple-choice questions asking which term sociologists use to describe something."],
  ["How many marks is a 'Describe one…' question worth?","3 marks",["1 mark","4 marks","12 marks"],"'Describe one…' is 3 marks: a short, clear paragraph with a developed point."],
- ["In an 'Identify and describe one…' (3 mark) question, how are the marks split?","1 for identifying, 2 for describing it in detail",["3 for identifying","2 for identifying, 1 for describing","All 3 for using a key study"],"One mark for identifying, two for the description, backed up with an example, evidence or a sociologist."],
- ["How many marks is 'Examine one strength/weakness of the research in Item A' worth?","2 marks",["1 mark","3 marks","4 marks"],"2 marks: one for identifying the strength or weakness, one for evidence from the item."],
+ ["How is an 'Identify and describe one…' (3 mark) question marked?","As a whole: a clear, accurate, developed description of one point gets all 3",["1 mark for each point you list","All 3 marks for naming a key study","3 marks just for identifying the point"],"It's marked in levels: a coherent, accurate description gets 3, a partial one 2, and fragments 1. Develop one point; don't list three."],
+ ["How many marks is 'From Item A, examine one strength/weakness…' worth?","2 marks",["1 mark","3 marks","4 marks"],"2 marks: one for using the item to point out a strength or weakness, and one for explaining why it is a strength or weakness."],
  ["For 'Examine one weakness of the research in Item A', where is the answer found?","You use the item for evidence, but the strength or weakness itself comes from your own knowledge",["Copy a sentence straight from the item","It is always the sample size","You don't need the item at all"],"Use your research methods knowledge to name it, then use the item for the second mark."],
  ["How are the marks split in a 4-mark 'Identify and explain one…' question?","1 for identifying, 3 for explaining",["2 and 2","4 for identifying","3 for identifying, 1 for explaining"],"One mark for the point, three for a developed explanation with evidence or a sociologist."],
  ["In a 4-mark research methods question, what do you need for full marks?","Apply the advantage or disadvantage to the specific topic in the question",["Name as many methods as possible","Write a general definition of the method","Include a 12-mark conclusion"],"Answers that stay general can't get full marks. Link the method to the exact topic, e.g. domestic violence."],
- ["What does the 'named studies' question (from Item…) ask you to do?","Identify an aspect of a named AQA study, such as its method, and explain it",["Design your own study","Discuss two perspectives","Calculate a percentage"],"You need to know the named studies: who, method, findings and evaluation."],
+ ["What does 'From Item B, identify and describe one way in which [a sociologist]…' ask for?","One idea from that sociologist's work, described accurately, with what you know of their perspective",["A research design of your own","Two perspectives compared","A calculation from the item"],"1 mark for the relevant point, 3 for a detailed description of the sociologist's work and perspective, applied to the question."],
  ["What does 'Identify one… and explain how you would investigate this' require?","Pick a factor, then explain a research method you'd use, applied to that topic",["Describe a theory in detail","Give a definition only","List ethical issues only"],"Say which method, who you'd study (sample), and why it suits that topic."],
  ["How do 12-mark questions always begin?","'Discuss how far sociologists would agree…'",["'Describe one…'","'Examine one…'","'Identify and explain…'"],"12-markers are mini essays weighing up both sides of a statement."],
  ["How long should you spend on a 12-mark answer?","At least 12 minutes, ideally 15",["5 minutes","30 minutes","2 minutes"],"Roughly a minute a mark, plus planning."],
@@ -1851,7 +1853,13 @@ const EXAM = [
  ["Which is a 2-mark answer to 'Examine one weakness of the research in Item A' where 40 women in one town were interviewed?","The sample is small and from one town (only 40 women), so the findings can't be generalised",["It is unethical","Interviews are qualitative","It was a good study"],"Name the weakness (generalisability) and use evidence from the item (40 women, one town)."],
  ["What does 'Discuss' mean in a 12-mark question?","Look at different sides of the argument and come to a judgement",["Define a key term","Name one thing","Draw a diagram"],"Discuss = for and against, with evaluation and a conclusion."],
  ["Which introduction is strongest for a 12-marker?","One that defines key terms and sets out the line of argument",["'I am going to answer this question'","A copy of the question","A conclusion"],"A short introduction clarifies terms and shows where your argument is going."],
- ["What is the best way to use a statistic in an answer?","Quote it and explain what it shows about the question",["Just write the number","Make one up if you can't remember","Avoid statistics entirely"],"Data plus explanation turns a fact into evidence."],
+ ["What is the best way to use a statistic in an answer?","Quote it and explain what it shows about the question",["Just write the number","Make one up if you can't remember","Avoid statistics entirely"],"Data plus explanation turns a fact into evidence."],,
+ ["How many marks is each section of a GCSE Sociology paper worth?","50 marks",["25 marks","100 marks","12 marks"],"Each paper has two 50-mark sections: Paper 1 is Families then Education; Paper 2 is Crime and deviance then Social stratification."],
+ ["How many 12-mark questions are in each section?","Two, and you answer both",["One","Three","Two, but you choose one"],"Each section ends with two 'Discuss how far sociologists would agree…' questions, both compulsory."],
+ ["'Describe the type of statistical data shown in Item A.' Which answer earns the mark?","Official statistics collected by the government",["Quantitative data","A bar chart","Numbers"],"Name the kind of data, e.g. official statistics or social survey data. 'Quantitative' or describing the chart earns nothing."],
+ ["In the 4-mark data question (describe the data, identify the trend, explain one factor), what gets the top level?","Describing the data, naming the trend and fully explaining one factor in context",["Copying out every number in the table","Explaining three factors briefly","Describing the chart's colours and labels"],"1 mark (AO1) for describing the data, then up to 3 (AO2) for the trend plus a well-developed explanation of one factor."],
+ ["What does 'Identify one practical issue… and explain how you would deal with it' need?","A practical issue (e.g. time, cost, access, response rate) and a realistic way round it, applied to the topic",["A list of ethical guidelines","A definition of the method","A conclusion about which perspective is best"],"1 mark for a relevant practical issue, up to 3 for explaining how you would deal with it in that investigation."],
+ ["How many marks is 'Identify and explain one disadvantage of using [a method] to investigate [a topic]' worth?","4 marks",["2 marks","3 marks","12 marks"],"1 mark (AO1) for a relevant disadvantage, up to 3 (AO2) for explaining it and applying it to that topic."]
 ];
 
 /* Unseen-scenario bank for research methods (sociology) */
@@ -1866,6 +1874,8 @@ const SCEN = [
  {c:"how much time families spend eating together", A:"two-parent", B:"lone-parent", unit:"meals together per week", lo:2, hi:14, who:"families"},
  {c:"exclusions from school among boys and girls", A:"boys", B:"girls", unit:"exclusions per 1,000 pupils", lo:1, hi:20, who:"secondary schools"},
  {c:"how many hours a week young people work in part-time jobs", A:"16-year-old", B:"18-year-old", unit:"hours of paid work per week", lo:2, hi:20, who:"young people"},
+ {c:"how young people are portrayed in newspapers", A:"tabloid", B:"broadsheet", unit:"negative stories per 100 articles", lo:5, hi:60, who:"newspapers", media:1},
+ {c:"how women and men are shown in TV adverts", A:"women", B:"men", unit:"adverts showing them doing housework (%)", lo:5, hi:60, who:"TV adverts", media:1},
 ];
 const METHODS = [
  {n:"Structured interview", txt:"asked 200 people the same list of pre-written questions face to face, in the same order",
@@ -1874,9 +1884,9 @@ const METHODS = [
   s:"Rapport and follow-up questions give rich, detailed and valid qualitative data", w:"It is time-consuming and hard to repeat, so it is low in reliability"},
  {n:"Questionnaire", txt:"sent a set of written, mostly closed questions to 1,000 households to fill in themselves",
   s:"It is cheap and quick and can reach a large, representative sample", w:"Response rates may be low and the researcher can't explain confusing questions"},
- {n:"Covert participant observation", txt:"secretly joined the group for six months without revealing they were a researcher",
+ {n:"Covert participant observation", txt:"secretly joined a group of the people being studied for six months without revealing they were a researcher",
   s:"People act naturally because they don't know they are being studied, so it is high in validity", w:"There is no informed consent and it involves deception, so it is unethical"},
- {n:"Overt non-participant observation", txt:"sat at the back of classrooms, with permission, watching and recording behaviour without joining in",
+ {n:"Overt non-participant observation", txt:"watched and recorded people's behaviour openly, with their permission, without joining in",
   s:"It is ethical because participants have given informed consent", w:"People may change their behaviour because they know they are being watched (Hawthorne effect)"},
  {n:"Content analysis", txt:"counted how often certain themes appeared in 200 newspaper articles",
   s:"It is cheap and the coding categories can be reused, so it is reliable", w:"Deciding what each piece of content means can be subjective"},
@@ -1886,11 +1896,11 @@ const METHODS = [
   s:"It shows how things change over time and can help show cause and effect", w:"People drop out over time, so the sample may become unrepresentative"},
 ];
 const SAMPLES = [
- {n:"Random sample", txt:"put the names of all 800 pupils in the school into a computer and selected 80 at random", why:"everyone had an equal chance of being picked"},
- {n:"Systematic sample", txt:"picked every 10th name from an alphabetical list of the 800 pupils", why:"they picked every nth person from a list"},
- {n:"Stratified sample", txt:"chose pupils so the proportion of boys and girls and each year group matched the whole school", why:"subgroups were represented in the same proportions as the population"},
+ {n:"Random sample", txt:"put the names of everyone on a list of {who} into a computer and let it pick 80 at random", why:"everyone had an equal chance of being picked"},
+ {n:"Systematic sample", txt:"picked every 10th name from an alphabetical list of {who}", why:"they picked every nth person from a list"},
+ {n:"Stratified sample", txt:"chose {who} so the proportions of men and women and each age group matched the population being studied", why:"subgroups were represented in the same proportions as the population"},
  {n:"Snowball sample", txt:"interviewed one person, then asked them to introduce others like them, and so on", why:"each participant led the researcher to more participants"},
- {n:"Quota sample", txt:"stood in a shopping centre until they had interviewed 20 men and 20 women over 60", why:"they filled set numbers (quotas) from certain categories"},
+ {n:"Quota sample", txt:"kept recruiting {who} until they had exactly 20 men and 20 women, choosing whoever was easiest to find", why:"they filled set numbers (quotas) from certain categories"},
  {n:"Voluntary sample", txt:"put an advert online asking people to take part and used everyone who replied", why:"participants chose to put themselves forward"},
 ];
 const DTYPES = [
@@ -1900,11 +1910,11 @@ const DTYPES = [
  {txt:"collected the information themselves through their own interviews", n:"Primary data", why:"the researcher collected it first-hand"},
 ];
 const ETHICS = [
- {txt:"told participants the study was about shopping habits when it was really about crime", n:"Deception"},
+ {txt:"told participants the study was about something else entirely, hiding its real aim", n:"Deception"},
  {txt:"did not ask participants whether they agreed to take part before starting", n:"Informed consent"},
  {txt:"published participants' real names and addresses in the report", n:"Confidentiality and anonymity"},
  {txt:"told participants they could not leave until the study was finished", n:"Right to withdraw"},
- {txt:"asked victims of domestic violence to describe their experiences in detail, leaving several very distressed", n:"Harm to participants"},
+ {txt:"asked participants to describe painful personal experiences in detail, leaving several very distressed", n:"Harm to participants"},
 ];
 const CORR = [["family income","GCSE results"],["hours spent on social media","hours of sleep"],["age","fear of crime"],["level of education","income"],["unemployment in an area","recorded crime"],["number of police officers","recorded crime"]];
 
@@ -1920,13 +1930,17 @@ function mk(sc,q,opt,cands,a,kind){
   return {t:"RM", sc, q, opt, wrong:wrong.slice(0,3), a:a||opt, kind};
 }
 const intro = s => `A sociologist investigated ${s.c}.`;
+// which methods make sense for a topic: content analysis only for media topics; secret joining isn't used on schools or children's records
+const rmFits = (s,m) => s.media ? m.n==="Content analysis" : m.n!=="Content analysis" && !(m.n==="Covert participant observation" && /school|GCSE|exclusions|homework|fear of crime|stopped/.test(s.c));
+const rmMethod = (s,rng) => pickR(METHODS.filter(m=>rmFits(s,m)), rng);
+const rmPeople = rng => pickR(SCEN.filter(s=>!s.media), rng);
 const RMGEN = {
-  method:rng=>{ const s=pickR(SCEN,rng), m=pickR(METHODS,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which research method was used?",m.n,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.n),`${m.n}.`,"rm"); },
-  strength:rng=>{ const s=pickR(SCEN,rng), m=pickR(METHODS,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which is a strength of the method used?",m.s,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.s),`${m.s}. (${m.n})`,"rm"); },
-  weak:rng=>{ const s=pickR(SCEN,rng), m=pickR(METHODS,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which is a weakness of the method used?",m.w,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.w),`${m.w}. (${m.n})`,"rm"); },
-  sample:rng=>{ const s=pickR(SCEN,rng), sp=pickR(SAMPLES,rng); return mk(`For a study into ${s.c}, a researcher ${sp.txt}.`,"Which sampling method was used?",sp.n,shuffleR(SAMPLES.filter(x=>x!==sp),rng).map(x=>x.n),`${sp.n}, because ${sp.why}.`,"rm"); },
-  dtype:rng=>{ const s=pickR(SCEN,rng), dt=pickR(DTYPES,rng); return mk(`In a study into ${s.c}, the researcher ${dt.txt}.`,"What type of data is this?",dt.n,DTYPES.filter(x=>x!==dt).map(x=>x.n),`${dt.n}, because ${dt.why}.`,"rm"); },
-  ethics:rng=>{ const s=pickR(SCEN,rng), e=pickR(ETHICS,rng); return mk(`In a study into ${s.c}, the researcher ${e.txt}.`,"Which ethical issue has been broken?",e.n,shuffleR(ETHICS.filter(x=>x!==e),rng).map(x=>x.n),`${e.n}.`,"rm"); },
+  method:rng=>{ const s=pickR(SCEN,rng), m=rmMethod(s,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which research method was used?",m.n,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.n),`${m.n}.`,"rm"); },
+  strength:rng=>{ const s=pickR(SCEN,rng), m=rmMethod(s,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which is a strength of the method used?",m.s,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.s),`${m.s}. (${m.n})`,"rm"); },
+  weak:rng=>{ const s=pickR(SCEN,rng), m=rmMethod(s,rng); return mk(`To investigate ${s.c}, a sociologist ${m.txt}.`,"Which is a weakness of the method used?",m.w,shuffleR(METHODS.filter(x=>x!==m),rng).map(x=>x.w),`${m.w}. (${m.n})`,"rm"); },
+  sample:rng=>{ const s=rmPeople(rng), sp=pickR(SAMPLES,rng); return mk(`For a study into ${s.c}, a researcher ${sp.txt.replace("{who}", s.who)}.`,"Which sampling method was used?",sp.n,shuffleR(SAMPLES.filter(x=>x!==sp),rng).map(x=>x.n),`${sp.n}, because ${sp.why}.`,"rm"); },
+  dtype:rng=>{ const s=rmPeople(rng), dt=pickR(DTYPES,rng); return mk(`In a study into ${s.c}, the researcher ${dt.txt}.`,"What type of data is this?",dt.n,DTYPES.filter(x=>x!==dt).map(x=>x.n),`${dt.n}, because ${dt.why}.`,"rm"); },
+  ethics:rng=>{ const s=rmPeople(rng), e=pickR(ETHICS,rng); return mk(`In a study into ${s.c}, the researcher ${e.txt}.`,"Which ethical issue has been broken?",e.n,shuffleR(ETHICS.filter(x=>x!==e),rng).map(x=>x.n),`${e.n}.`,"rm"); },
 };
 const RM_W = {method:3,strength:2,weak:2,sample:3,dtype:2,ethics:2};
 const RM_BAG = Object.entries(RM_W).flatMap(([k,w])=>Array(w).fill(k));
@@ -1940,7 +1954,7 @@ EXAM.forEach(([q,opt,wrong,a],i)=>DATA.push({q, a, opt, wrong, t:"Exam skills", 
 const WHY = {};
 DATA.forEach(d=>{ if(WHY[d.id]) d.why=WHY[d.id]; });
 // hand-written wrong options for cards where the automatic ones were too easy
-const MC_FIX = {};
+const MC_FIX = {188:["Treating people unfairly because of their ethnicity","When minority groups give up their own culture and adopt the majority culture","A shared culture, language and traditions that make a group distinctive"], 1119:["A count of every crime recorded by the police in England and Wales","A self-report study asking young people which crimes they have committed","A survey of police officers about the crimes they deal with"], 1569:["About 33% in 2022, compared to about 82% for non-disabled people","About 73% in 2022, compared to about 82% for non-disabled people","About 82% in 2022, the same as for non-disabled people"]};
 DATA.forEach(d=>{ if(MC_FIX[d.id] && !d.wrong) d.wrong=MC_FIX[d.id]; });
 const MC_REWRITE = {};
 
@@ -2230,7 +2244,7 @@ function wordHit(w, typedWords){ const a=stemW(w); return typedWords.some(t=>{ c
 const NEG = new Set(["not","no","never","without","isn","aren","don","doesn","didn","won","can't","cannot","nor"]);
 function negatedSet(text){ const t=String(text).toLowerCase().replace(/[^a-z0-9' ]/g," ").split(/\s+/).filter(Boolean), out=new Set();
   t.forEach((w,i)=>{ if(i>0 && (NEG.has(t[i-1].replace(/'.*$/,"")) || (i>1 && NEG.has(t[i-2].replace(/'.*$/,""))))) out.add(stemW(w)); }); return out; }
-const OPPOSITES=[["same","different"],["increase","decrease"],["old","new"],["positive","negative"],["first","last"],["innate","learned"],["nature","nurture"],["primary","secondary"],["qualitative","quantitative"],["internal","external"],["high","low"],["before","after"],["front","back"],["left","right"],["short","long"],["open","closed"],["sympathetic","parasympathetic"],["excitatory","inhibitory"],["proactive","retroactive"],["episodic","semantic"],["assimilation","accommodation"],["independent","repeated"],["monocular","binocular"],["top","bottom"],["situational","dispositional"],["normative","informational"],["autonomous","agentic"],["fixed","growth"],["unipolar","bipolar"],["sensory","motor"],["abuse","misuse"],["tolerance","withdrawal"],["strong","weak"],["valid","reliable"],["directional","non"]];
+const OPPOSITES=[["increase","decrease"],["increased","decreased"],["increases","decreases"],["rise","fall"],["rising","falling"],["positive","negative"],["positively","negatively"],["primary","secondary"],["qualitative","quantitative"],["internal","external"],["high","low"],["higher","lower"],["before","after"],["open","closed"],["upward","downward"],["absolute","relative"],["formal","informal"],["overt","covert"],["structured","unstructured"],["manual","non-manual"],["segregated","joint"],["consensus","conflict"],["ascribed","achieved"],["micro","macro"],["nuclear","extended"],["intragenerational","intergenerational"],["bourgeoisie","proletariat"],["positivist","interpretivist"],["positivists","interpretivists"],["material","cultural"],["representative","unrepresentative"],["reliability","validity"],["reliable","valid"],["strong","weak"],["first","last"]];
 let COMMON_W=null;   // words found in lots of answers (e.g. "system", "memory") aren't treated as key words
 function commonWords(){ if(COMMON_W) return COMMON_W; const df={}; DATA.forEach(x=>keyWords(x.a).forEach(w=>{ df[w]=(df[w]||0)+1; })); const keep=new Set(OPPOSITES.flat().map(w=>w.toLowerCase())); COMMON_W=new Set(Object.keys(df).filter(w=>df[w]>=20 && !keep.has(w) && !keep.has(stemW(w)))); return COMMON_W; }
 function checkTyped(typed, d){
@@ -2569,7 +2583,7 @@ function renderQuiz(){
     ${score===n&&quiz.flawless?'<div class="newbest">💯 FLAWLESS · +50 XP</div>':""}
     <p class="score">${score}/${n}</p>
     <p style="margin-top:10px">${score===n?(quiz.flawless?"Full marks. Everything here is now marked as known.":"You marked them all right, but some written answers didn't match the model answers, so no flawless bonus this time."):score>=n*0.7?"Solid. The ones you missed are saved as still learning.":"The ones you missed are saved as still learning, so you can drill them in Flashcards."}</p>
-    <ul class="results">${quiz.items.map((id,i)=>{const d=BY_ID[id];return `<li class="${quiz.marks[i]?"ok":"no"}"><b>${esc(d.q)}</b>${quiz.marks[i]?"":`<div class="ans">${esc(d.a)}</div>${whyHTML(d)}`}</li>`}).join("")}</ul>
+    <ul class="results">${quiz.items.map((id,i)=>{const d=BY_ID[id];return `<li class="${quiz.marks[i]?"ok":"no"}">${d.sc?`<div class="muted" style="font-size:14px">${esc(d.sc)}</div>`:""}<b>${esc(d.q)}</b>${quiz.marks[i]?"":`<div class="ans">${esc(d.a)}</div>${whyHTML(d)}`}</li>`}).join("")}</ul>
     <button class="btn" id="qAgain">New quiz</button>
   </div>`;
   $("#qAgain").onclick=()=>{quiz.phase="setup";renderQuiz();};
@@ -3000,7 +3014,7 @@ const BADGES = [
   ["flaw14","🔍","Flaw finder","Score 14+ in Spot the Flaw",()=>(G.st.flawBest||0)>=14],
   ["order15","🔢","Sequence master","Score 15+ in Put it in Order",()=>(G.st.orderBest||0)>=15],
   ["ext10","✍️","Extended expert","Complete 10 twelve-mark answers",()=>(G.st.ext||0)>=10],
-  ["skills19","🧩","Skill collector","Do a practice question in all 19 exam skills",()=>{ try{ return SKILLS.every(s=>s.items.some(it=>G.skills.done[it.id])); }catch(e){ return false; } }],
+  ["skills19","🧩","Skill collector","Do a practice question in every exam skill",()=>{ try{ return SKILLS.every(s=>s.items.some(it=>G.skills.done[it.id])); }catch(e){ return false; } }],
   ["fix50","🩹","Fixer upper","Fix 50 mistakes",()=>(G.st.fixed||0)>=50],
   ["plan7","🗒️","Planner","Complete Today's plan on 7 days",()=>(G.st.plans||0)>=7],
   ["l5","⭐","Rising star","Reach level 5",()=>lvlFor(G.xp)>=5],
@@ -3016,7 +3030,7 @@ const BADGES = [
   ["gold10","🪙","Treasure hunter","Get 10 golden cards right",()=>G.st.gold>=10, "…and some people collect them"],
   ["weekend","🛋️","Weekend warrior","Revise on a Saturday or Sunday",()=>[0,6].includes(new Date().getDay()) && G.st.cards>0, "Saturday? Sunday? Still here."],
   ["lark","🐦","Early bird","Revise before 7am",()=>new Date().getHours()<7 && G.st.cards>0, "The early bird catches the… mark scheme"],
-  ["miller","🧠","Lucky seven","End a run of correct answers at exactly 7",()=>!!G.flags.miller, "Seven is a magic number"],
+  ["miller","🧠","Lucky seven","End a run of correct answers at exactly 7",()=>!!G.flags.miller, "Lucky number seven"],
   ["shock450","⚡","Precisely 450","Score exactly 450 in a Blitz game",()=>!!G.flags.shock450, "Four hundred and fifty, exactly"],
   ["comeback","💪","Comeback kid","Defeat a boss with only 1 life left",()=>!!G.flags.comeback, "Down to your last life"],
   ["ouch","🙈","Ouch","Lose all 3 lives in a boss's first 3 questions",()=>!!G.flags.ouch, "That escalated quickly"],
@@ -3520,13 +3534,24 @@ const mcWords = s => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\
 const mcPol = q => /\b(strength|advantage|positive)/i.test(q) ? 1 : /\b(weakness|limitation|disadvantage|criticis|problem with)/i.test(q) ? -1 : 0;
 const mcNameLike = a => /\(\d{4}\)/.test(a) || /^[A-Z][a-z']+(?: (?:and|&) [A-Z][a-z']+| et al\.?)$/.test(a.trim()) || /^(?:[A-Z][a-z']+ )?(?:von |van |de )?[A-Z][a-z']+$/.test(a.trim()) && /^(Karl|Elizabeth|Julian|Sigmund|Jean|Carol|Donald|Stanley|Solomon|Jane|Ivan)\b|von |van /.test(a.trim());
 // near-miss swaps for short answers ("Individualist" -> "Collectivist")
-const MC_SWAP = OPPOSITES.filter(p=>!["non","repeated","growth"].includes(p[1])).concat([["fixed mindset","growth mindset"],["fixed","growth","mindset"],["independent groups","repeated measures"],["individualist","collectivist"],["primacy","recency"],["overt","covert"],["structured","unstructured"],["laboratory","field","experiment|study|setting"],["lab","field","experiment|study|setting"],["broca's","wernicke's"],["mz","dz"],["identical","non-identical"],["stm","ltm"],["short-term","long-term"],["levelling","sharpening"],["conformity","obedience"],["gregory","gibson"],["top-down","bottom-up"],["concrete","formal","operational"],["more","fewer"],["increases","decreases"],["higher","lower"],["frontal","temporal"],["occipital","parietal"],["occipital","temporal"],["frontal","parietal"],["james-lange","cannon-bard"],["opportunity","volunteer"],["random","systematic"],["mean","median"],["acoustic","visual"],["semantic","acoustic","encod|meaning|sound"],["semantic","visual","encod|meaning|picture"],["ecological","population"],["agentic state","autonomous state"],["helped","ignored"],["male","female"],["men","women"],["adults","children"]]);
+const MC_SWAP = OPPOSITES.filter(p=>!/^(material|first|reliab)/.test(p[0])).concat([["more","less"],["men","women"],["boys","girls"],["male","female"],["husbands","wives"],["husband","wife"],["fathers","mothers"],["working class","middle class"],["working-class","middle-class"],["functionalists","Marxists"],["functionalist","Marxist"],["Marxists","feminists"],["Marxist","feminist"],["participant observation","questionnaires"],["victim surveys","self-report studies"],["victim survey","self-report study"],["comprehensive","grammar"],["private","state"],["wealth","income"]]);
+// near-miss wrong answer: swap one sociology word for its partner; if both words are in the answer, swap them round
 function mcSwap(a, ctx, skip){
-  for(const [x,y,need] of MC_SWAP){ if(need && !new RegExp(need,"i").test(ctx||a)) continue; if(skip && skip.has(x)) continue; for(const [from,to] of [[x,y],[y,x]]){
-    const re=new RegExp("(^|[^a-z'-])("+from.replace(/[-']/g,m=>"\\"+m)+")(?=$|[^a-z'-])","i"), m=a.match(re);
-    if(m){ const w=m[2], rep2=w[0]===w[0].toUpperCase() ? (w===w.toUpperCase()&&w.length>1 ? to.toUpperCase() : to[0].toUpperCase()+to.slice(1)) : to; if(skip) skip.add(x); return a.replace(re, m[1]+rep2); } } }
+  const pat = w => "(^|[^a-z'-])("+w.replace(/[-']/g,m=>"\\"+m)+")(?=$|[^a-z'-])";
+  const keepCase = (w,to) => w[0]===w[0].toUpperCase() ? (w===w.toUpperCase()&&w.length>1 ? to.toUpperCase() : to[0].toUpperCase()+to.slice(1)) : to;
+  for(const [x,y,need] of MC_SWAP){ if(need && !new RegExp(need,"i").test(ctx||a)) continue; if(skip && skip.has(x)) continue;
+    if(/^(wealth|income|comprehensive|private|state|working class|middle class)$/i.test(x) && (a.match(/,/g)||[]).length>=1) continue;   // in a list, another item may also be right
+    const hx=new RegExp(pat(x),"i").test(a), hy=new RegExp(pat(y),"i").test(a); if(!hx && !hy) continue;
+    let out;
+    if(hx && hy) out=a.replace(new RegExp("(^|[^a-z'-])("+[x,y].map(w=>w.replace(/[-']/g,m=>"\\"+m)).join("|")+")(?=$|[^a-z'-])","gi"), (m0,pre,w)=>pre+keepCase(w, w.toLowerCase()===x.toLowerCase()?y:x));
+    else { const [from,to]=hx?[x,y]:[y,x], re=new RegExp(pat(from),"i"), m=a.match(re); out=a.replace(re, m[1]+keepCase(m[2],to)); }
+    out=out.replace(/\b([Aa])n? (?=(informal|formal|overt|covert|unstructured|structured|external|internal|extended|nuclear|achieved|ascribed|interpretivist|positivist|unrepresentative|representative|upward|downward|absolute|relative|open|closed|increase|decrease)\b)/g, (m,art,w)=>art+(/^[aeiou]/i.test(w)?"n ":" "));
+    if(out.toLowerCase()===a.toLowerCase()) continue;
+    { const bag=t=>(t.toLowerCase().match(/[a-z'-]+/g)||[]).sort().join(" "); if(bag(out)===bag(a)) continue; }   // just a reordering ("values and norms"): still right
+    if(skip) skip.add(x); return out; }
   return null;
 }
+
 // what shape is an answer? (name, list, yes/no, number, short term, phrase, sentence)
 function mcShape(a){ const s=a.trim(), n=s.split(/\s+/).filter(Boolean).length;
   if(/^(true|false)\b/i.test(s)) return "truefalse";
@@ -3549,15 +3574,17 @@ function mcFeat(d){
 }
 // near-miss numbers for number answers: "65%" -> "35%", "80%" …
 function mcNumbers(a, rng){
+  const cen=a.match(/\b(\d{1,2})(st|nd|rd|th) century\b/i); if(cen){ const ord=n=>n+(n%10===1&&n!==11?"st":n%10===2&&n!==12?"nd":n%10===3&&n!==13?"rd":"th"); return [-2,-1,1].map(k=>+cen[1]+k).filter(n=>n>0).map(n=>a.replace(cen[0], ord(n)+" century")); }
   const dec=a.match(/\b(1[89]|20)(\d)0s\b/); if(dec){ const base=+(dec[1]+dec[2])*10; return [-20,-10,10,20].sort(()=>rng()-.5).slice(0,3).map(k=>a.replace(/\b(1[89]|20)\d0s\b/, (base+k)+"s").replace(/\((1[89]|20)\d\d\)/, m=>"("+((base+k)+ (+m.slice(4,5)))+")")); }
   const nums=[...a.matchAll(/\d[\d,]*(?:\.\d+)?/g)]; if(!nums.length) return [];
-  const out=new Set(), factors=[.5,.6,.75,1.25,1.4,1.5,2,3];
+  const out=new Set(), factors=[.5,.6,.75,1.25,1.4,1.5,2,3], ratio=/\d[\d,]*(?:\.\d+)?\s+(?:in|out of)\s+(?:about |around )?\d/i.test(a);
   for(let tries=0; tries<40 && out.size<3; tries++){
-    const f=factors[Math.floor(rng()*factors.length)];
-    const v=a.replace(/\d[\d,]*(?:\.\d+)?/g, m=>{ const n=parseFloat(m.replace(/,/g,"")); const pct=/%/.test(a);
+    const f=factors[Math.floor(rng()*factors.length)]; let idx=0;
+    const v=a.replace(/\d[\d,]*(?:\.\d+)?/g, m=>{ if(ratio && idx++>0) return m; const n=parseFloat(m.replace(/,/g,"")); const pct=/%/.test(a);
       if(n>=1900 && n<=2030) return String(n + (rng()<.5?-1:1)*(5+Math.floor(rng()*15)));
       let x = n*f; x = n>=10 ? Math.round(x/(n>=100?10:1))*(n>=100?10:1) : Math.max(1, Math.round(x));
-      if(pct) x=Math.min(99,Math.max(1,x)); if(x===n) x=n+(n>=10?5:1);
+      if(pct) x=Math.min(95,Math.max(1,x)); if(x===n) x=n+(n>=10?5:1);
+      if(ratio){ const den=parseFloat((a.match(/(?:in|out of)\s+(?:about |around )?(\d[\d,]*)/i)||[0,"0"])[1].replace(/,/g,"")); if(den && x>=den) return m; }   // never '12 in 10'
       return m.includes(",")||x>=10000 ? x.toLocaleString("en-GB") : String(x); });
     if(v!==a) out.add(v);
   }
@@ -3581,6 +3608,7 @@ function mcFor(d, rng=Math.random){
       if(C.tmpl===F.tmpl && [...C.names].some(n=>F.names.has(n)) && /^(eval|find|eg|apply)$/.test(F.kind)) continue;
       let cu=0, fu=0; C.words.forEach(w=>{ if(!F.words.has(w)) cu++; }); F.words.forEach(w=>{ if(!C.words.has(w)) fu++; });
       if(F.words.size && cu<=1 && fu<=1) continue;   // a paraphrase of the right answer (could also be right)
+      { const [S,L]=C.words.size<=F.words.size?[C.words,F.words]:[F.words,C.words]; if(S.size>=3 && [...S].every(w=>L.has(w))) continue; }   // one answer inside the other: both may be right
       let s=rng()*25;
       if(C.kind!==F.kind) s+=350;
       if(C.tmpl===F.tmpl) s-=250; else if(C.t4===F.t4) s-=120;
@@ -3643,7 +3671,8 @@ const TERMS = (()=>{
     if(d.id>=5000) return;
     let term=null; for(const r of res){ const m=d.q.match(r); if(m){ term=m[1]; break; } }
     if(!term) return;
-    term=term.replace(/^['"]|['"]$/g,"").trim();
+    term=term.replace(/(^|\s)['‘"]|['’"](?=\s|$)/g,"$1").trim();
+    if(/\b(based on|linked to|according to|main idea|problems? with|two main|shape|own words|made up of|caused by|measured by|typical feature)\b|['"‘’](?!s\b)/i.test(term)) return;
     if(term.split(/\s+/).length>4 || /\d|^(one|two|three|four|five|the difference|formula|capacity|duration|encoding of|role|aim|purpose|meant|main|key|strength|weakness)\b/i.test(term)) return;
     if(/\b(name|named|names|for|used|responsible|explanation|in|of|studies|study)\b/i.test(term)) return;
     if(/^(very|mainly|unlimited|limited|about|around|up to|\d)/i.test(d.a) || d.a.length<20) return;
@@ -3691,7 +3720,7 @@ const MODES = {
   which:{icon:"🕵️", name:"Which Study?", c:"#9A6324", hot:"2× XP", desc:"Clues appear one at a time. Name the study as early as you can: 5 points on the first clue, 1 on the last."},
   match:{icon:"🔗", name:"Study Matcher", c:"#9A6324", hot:"2× XP", desc:"Match each study to its aim, procedure, finding or conclusion, against the clock. Pick a round type or play them all mixed."},
   truths:{icon:"🤥", name:"Two Truths and a Lie", c:"#9A6324", desc:"Three statements about a study. Two are true, one is borrowed from a different study. Spot the lie. 6 rounds."},
-  odd:{icon:"🧩", name:"Odd One Out", c:"#9A6324", desc:"Four items, one doesn't belong: a binocular cue among monocular ones, a term from the wrong topic… 8 rounds."},
+  odd:{icon:"🧩", name:"Odd One Out", c:"#9A6324", desc:"Four items, one doesn't belong: a conflict view among consensus ones, a term from the wrong topic… 8 rounds."},
   examiner:{icon:"📝", name:"Be the Examiner", c:"#9A6324", hot:"2× XP", desc:"Read a student's answer and the mark scheme, then give it a mark. 3 points for spot on, 1 for one mark out. 5 answers."},
   synoptic:{icon:"🔗", name:"Synoptic Links", c:"#9A6324", hot:"2× XP", desc:"Year 11: link ideas across topics, ready for the synoptic 12-mark questions. 6 rounds."},
   order:{icon:"🔢", name:"Put it in Order", c:"#9A6324", hot:"2× XP", desc:"Tap the steps in the right order: research design, divorce law, labelling, Marx, PEEL and more. 6 rounds."},
@@ -3729,7 +3758,7 @@ function extrasStub(n, a){ if(EXTRAS_OK && window[n] && !window[n].__stub) retur
 function extrasWait(fn){ if(EXTRAS_OK) return fn(); EXTRAS_Q.push(fn); loadExtras(); }
 function loadExtras(){ if(loadExtras.on) return; loadExtras.on=1;
   const add=(src, last)=>{ const sc=document.createElement("script"); sc.src=src; sc.async=false; if(last){ sc.onload=extrasReady; sc.onerror=()=>{ loadExtras.on=0; setTimeout(loadExtras, 4000); }; } document.body.appendChild(sc); };
-  add("content-extra.js?v=03ee48501d"); add("extras.js?v=2df24dc9c9", true); }
+  add("content-extra.js?v=f0847b6b06"); add("extras.js?v=f3837108fd", true); }
 function extrasReady(){ if(EXTRAS_OK) return; EXTRAS_OK=true; const q=EXTRAS_Q.splice(0); q.forEach(fn=>{ try{ fn(); }catch(e){ console.error(e); } });
   try{ if(tab==="arcade") renderArcade(); if(tab==="trophies") renderTrophies(); renderPlan(); }catch(e){} }
 function bestLabel(...a){ return extrasStub("bestLabel", a); }
@@ -4551,7 +4580,7 @@ function pmCardHTML(){
 /* ---- Santa's Sleigh (December only): drop each present down the chimney with the right answer ---- */
 const SLEIGH_SECS = 60;
 let sl = null, slTick = null;
-function sleighPool(){ return shuffleR(pool().filter(d=>d.wrong && d.wrong.length && (d.opt||d.a).length<=70 && d.wrong[0].length<=70 && d.q.length<=150), Math.random); }
+function sleighPool(){ return shuffleR(pool().filter(d=>d.wrong && d.wrong.length && (d.opt||d.a).length<=70 && d.wrong[0].length<=70 && (d.q+(d.sc||"")).length<=230), Math.random); }
 function sleighStart(){ anPlay("sleigh"); clearInterval(arc.timer); clearInterval(slTick); arc.phase="sleigh"; arc.mode="sleigh";
   sl={items:sleighPool(), i:0, got:0, coal:0, end:Date.now()+SLEIGH_SECS*1000, lock:false, xp:0}; pmNote({game:"sleigh"});
   if(sl.items.length<5){ $("#arcArea").innerHTML=`<div class="empty"><p>Not enough questions yet for the sleigh. Pick more topics above.</p><button class="btn" id="arcMenu">Back</button></div>`; $("#arcMenu").onclick=()=>{ arc.phase="menu"; renderArcade(); }; return; }
@@ -4563,7 +4592,7 @@ function sleighRound(){
   sl.cur={d, opts, correct:flip?1:0};
   $("#arcArea").innerHTML=`<div class="arc-top"><span class="big">🛷 Santa's Sleigh</span><span class="spacer"></span><span class="esc-clock" id="slClock">⏱ ${Math.max(0,Math.ceil((sl.end-Date.now())/1000))}</span><span class="pill">🎁 ${sl.got}</span><button class="btn ghost" id="slQuit" style="padding:7px 14px">End</button></div>
     <div class="sl-sky"><div class="sl-stars"></div><div class="sl-sleigh" aria-hidden="true">🦌🦌🛷</div>
-      <p class="sl-q">${esc(d.q)}</p>
+      ${d.sc?`<p class="sl-sc">${esc(d.sc)}</p>`:""}<p class="sl-q">${esc(d.q)}</p>
       <div class="sl-houses">${opts.map((o,i)=>`<button class="sl-house" data-sl="${i}"><span class="sl-chim"></span><span class="sl-roof"></span><span class="sl-body"><kbd>${i?"→":"←"}</kbd>${esc(o)}</span></button>`).join("")}</div>
       <div class="sl-snow"></div></div>
     <p class="muted" style="text-align:center;margin-top:8px">Tap the house (or press ← / →) whose chimney has the right answer. Wrong house = a lump of coal.</p>`;
@@ -4777,7 +4806,7 @@ function explainListHTML(){ const L=exList().filter(e=>BY_ID[e.id]); if(!L.lengt
   const f=G.exf&&L.some(e=>e.t===G.exf)?G.exf:"", tops=[...new Set(L.map(e=>e.t))], show=L.filter(e=>!f||e.t===f), lim=G.exAll?show.length:12;
   return `<div class="box ex-box"><h3>🧠 My explanations <small>${L.length} saved</small></h3>
     ${tops.length>1?`<div class="seg" role="group" aria-label="Topic" style="margin:0 0 8px"><button data-exf="" aria-pressed="${!f}">All</button>${tops.map(k=>`<button data-exf="${esc(k)}" aria-pressed="${f===k}">${esc((TMAP[k]||{}).name||k)}</button>`).join("")}</div>`:""}
-    <ul class="ex-list">${show.slice(0,lim).map(e=>{ const d=BY_ID[e.id]; return `<li><b>${esc(d.q)}</b><span class="ex-mine">${petOf().icon} “${esc(e.x)}”</span>
+    <ul class="ex-list">${show.slice(0,lim).map(e=>{ const d=BY_ID[e.id]; return `<li>${d.sc?`<div class="muted" style="font-size:14px">${esc(d.sc)}</div>`:""}<b>${esc(d.q)}</b><span class="ex-mine">${petOf().icon} “${esc(e.x)}”</span>
       <details><summary>Show the card's answer</summary><div class="muted">${esc(d.a)}</div></details><button class="ex-del" data-exdel="${e.id}" aria-label="Delete this explanation" title="Delete">✕</button></li>`; }).join("")}</ul>
     ${show.length>lim?`<button class="btn ghost" id="exMore">Show all ${show.length}</button>`:""}</div>`; }
 function explainListWire(){
