@@ -960,7 +960,6 @@ mark.hit{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--i
     <button role="tab" aria-selected="false" data-tab="trophies" data-tp="progress" id="tab-trophies" aria-controls="p-trophies">📈 Progress</button>
     <button role="tab" aria-selected="false" data-tab="trophies" data-tp="weak" id="tab-weak" aria-controls="p-trophies">🎯 Weak spots</button>
     <button role="tab" aria-selected="false" data-tab="trophies" data-tp="badges" id="tab-badges" aria-controls="p-trophies">🏅 Badges</button>
-    <button role="tab" aria-selected="false" data-tab="trophies" data-tp="scrolls" id="tab-scrolls" aria-controls="p-trophies">📜 Secret scrolls</button>
     <button role="tab" aria-selected="false" data-tab="trophies" data-tp="looks" id="tab-looks" aria-controls="p-trophies">🎨 Themes</button>
     <button role="tab" aria-selected="false" data-tab="trophies" data-tp="save" id="tab-save" aria-controls="p-trophies">💾 Save</button>
   </div>
@@ -1940,7 +1939,6 @@ const BADGES = [
   ["festive","🎄","Festive scholar","Revise on Christmas Day",()=>!!G.flags.festive, "Even Santa does revision"],
   ["bossrush","⚔️","Boss rush","Defeat 3 different bosses in one day",()=>!!G.flags.bossrush, "Three in a day? Brave."],
   ["palindrome","🔢","Palindrome","Finish with an XP total that reads the same backwards",()=>!!G.flags.palindrome, "Racecar, kayak, 12321"],
-  ["keeper","📜","Keeper of the Scrolls","Find every secret scroll",()=>!!G.flags.keeper, "Collect them all"],
 ];
 function checkBadges(){
   checkSeals(); if(typeof petCheck==="function") petCheck();
@@ -1979,18 +1977,6 @@ const THEMES = [
   {k:"school", name:"The School Building", lvl:70, sw:["#F4DD1E","#1F3FD6","#6E4B35"]},
   {k:"gold", name:"Gold Standard", lvl:75, sw:["#16140F","#F6F0DE","#E2B53E"]},
   {k:"stan", name:"Celebrity Status", lvl:80, sw:["#FFE9F3","#3D0F2A","#E11D74"]},
-  {k:"wakefield", name:"✦ Scholar Mode", lvl:1, secret:true, sw:["#0D2A1E","#F6F0DC","#E6C35C"]},
-  {k:"retro", name:"👾 Retro Arcade", lvl:1, secret:true, scroll:"konami", sw:["#0A0A12","#39FF14","#FF2BD6"]},
-  {k:"snowdome", name:"🏔️ The Summit", lvl:1, secret:true, scroll:"handover", sw:["#EFEBDD","#4E9C8E","#2B54C8"]},
-  {k:"bullring", name:"🏙️ The City", lvl:1, secret:true, scroll:"weber", sw:["#143A86","#D5DAE2","#C68A4A"]},
-  {k:"inner", name:"🎓 Ivory Tower", lvl:1, secret:true, scroll:"title", sw:["#2E0B18","#F5E9D0","#D4AF37"]},
-  {k:"lineup", name:"📋 Hidden Curriculum", lvl:1, secret:true, scroll:"becker", sw:["#3E434A","#FFFFFF","#F2C230"]},
-  {k:"lanyard", name:"🌱 Grassroots", lvl:1, secret:true, scroll:"martineau", sw:["#A3C63A","#1F2A10","#D9DDCF"]},
-  {k:"greens", name:"🌿 Allotment", lvl:1, secret:true, scroll:"durkheim", sw:["#EEF6E4","#1E3312","#4C9A1C"]},
-  {k:"volts", name:"⚡ Revolution", lvl:1, secret:true, scroll:"marx", sw:["#101014","#FFF7D6","#FFD60A"]},
-  {k:"nap", name:"🛁 Warm Bath", lvl:1, secret:true, scroll:"ring", sw:["#1A1830","#E9E6FA","#A99BFF"]},
-  {k:"pavlov", name:"🔔 School Bell", lvl:1, secret:true, scroll:"pavlov", sw:["#FBF3E4","#3A2A14","#C8902A"]},
-  {k:"fool", name:"🃏 Deception", lvl:1, secret:true, scroll:"april", sw:["#FFF6FB","#2B1A3A","#FF4FA3"]},
 ];
 // scroll themes are found by the scroll, then "sealed" until a piece of revision breaks the seal
 const SEALS = {
@@ -4040,30 +4026,7 @@ function renderEvents(){ const el=$("#evbar"); if(!el) return; const a=activeEve
 
 /* ================= SECRET SCROLLS (easter eggs) =================
    Edit the wording here. "trigger" is a note for the teacher; the code that fires each one is underneath. */
-const SECRET_SCROLLS = [
-  {id:"title", trigger:"Click the site title 5 times quickly", title:"Welcome to the ivory tower",
-   text:"Five clicks on the title? That's the kind of curiosity sociologists are made of. Questioning the things everyone else takes for granted is the whole job. Keep asking why.", hint:"Show the title some love"},
-  {id:"ring", trigger:"Tap the level ring 10 times quickly", title:"Time for a warm bath",
-   text:"Parsons said the family is a warm bath that soothes away the stress of the day. Your brain needs one too: sleep is when the day's learning moves into long-term memory. Revise, then get a proper night's sleep.", hint:"Is this thing on?"},
-  {id:"marx", trigger:"Type 'marx' (not in a text box)", title:"Workers of the world, revise!",
-   text:"You have nothing to lose but your chains… and a few marks in Paper 2. Marx said the proletariat would one day become aware of their position. Consider yourself fully class conscious about the mark scheme.", hint:"A bearded German thinker (keyboard required)"},
-  {id:"durkheim", trigger:"Type 'durkheim'", title:"A society of saints",
-   text:"Durkheim said even in a society of saints there would still be deviance, because standards would be so high. So if you've slipped up on a few questions, relax: it's normal, inevitable and maybe even functional.", hint:"The father of functionalism (keyboard required)"},
-  {id:"weber", trigger:"Type 'weber'", title:"Class, status and power",
-   text:"Weber reminded us that class isn't everything: status and power matter too. Your XP is class, your badges are status, and your power is knowing every key study. Collect all three.", hint:"Class, status, power… (keyboard required)"},
-  {id:"becker", trigger:"Type 'becker'", title:"Don't believe the label",
-   text:"Becker showed how labels can become a master status and a self-fulfilling prophecy. So here's a label worth living up to: you are someone who does their revision. Now prove it.", hint:"Labels stick (keyboard required)"},
-  {id:"martineau", trigger:"Type 'martineau'", title:"The forgotten founder",
-   text:"Harriet Martineau was writing sociology in the 1830s, yet she is rarely listed alongside Marx, Durkheim and Weber. Feminists would ask why. Remember her name: it makes a great synoptic point.", hint:"The first female sociologist (keyboard required)"},
-  {id:"konami", trigger:"Konami code: ↑ ↑ ↓ ↓ ← → ← → B A", title:"The rarest scroll",
-   text:"You found the rarest scroll of all. Honestly? Being this deep in a revision website is exactly the kind of effort that gets grades. Now go and use it.", hint:"Up, up, down, down… (keyboard required)"},
-  {id:"pavlov", trigger:"Answer a Key Terms gap fill with 'bell'", title:"Saved by the bell",
-   text:"The school bell is the hidden curriculum's favourite tool: it teaches punctuality and obedience without a single lesson. Bowles and Gintis would say it's preparing you for the factory whistle.", hint:"Ring a bell? Try the gap fills."},
-  {id:"april", trigger:"Open the site on 1 April", title:"Insider exam tip",
-   text:"Every answer in this year's exam is C. … April Fool. That was deception, which is an ethical issue. Please, PLEASE do not put C for everything.", hint:"Some days, nothing is what it seems"},
-  {id:"handover", trigger:"Reach level 79", title:"Grand Sociologist",
-   text:"You've reached the top of the social hierarchy through pure achieved status. Davis and Moore would call this a functionally important role. One level remains: Keeper of the Fount.", hint:"Climb to the top"},
-];
+const SECRET_SCROLLS = [];   // secret scrolls are a feature of the psychology site only
 function foundScroll(id){
   if(TEACHER) return; const s=SECRET_SCROLLS.find(x=>x.id===id); if(!s) return;
   if(document.querySelector(".scroll-overlay")) return;
@@ -4161,7 +4124,7 @@ const TOUR = [
   ["🗂️","Flashcards","<p>Pick your topics, then answer each card.</p><ul><li><b>Multiple choice</b>: press A–D or tap an answer.</li><li><b>🔤 Gap fill</b> and <b>✍️ Type it</b>: type your answer and it's marked for you. These earn <b>2× XP</b>.</li></ul><p>Cards you get wrong come back until you know them.</p>"],
   ["📝","Quiz","<p>Quick quizzes, 12-mark practice, <b>🧩 Exam skills</b> (2× XP) and full <b>mock papers</b> for Paper 1 and Paper 2.</p><p>Parents can test you too in <b>👪 Parent mode</b>.</p>"],
   ["🕹️","Arcade","<p>Boss battles, Sociodle, Swipe Sort, Which Study?, Study Matcher, Spot the Flaw and more.</p><p>Check the <b>Game of the day</b> for bonus XP.</p>"],
-  ["🐿️","Level up","<p>Every answer earns XP. Climb 80 levels, keep your 🔥 streak, collect badges and unlock themes.</p><p>Your sociology squirrel, <b>Professor Acorn</b>, grows as you revise and gets sleepy if you stay away.</p><p>Psst… there are secret scrolls hidden around the site. 📜</p>"],
+  ["🐿️","Level up","<p>Every answer earns XP. Climb 80 levels, keep your 🔥 streak, collect badges and unlock themes.</p><p>Your sociology squirrel, <b>Professor Acorn</b>, grows as you revise and gets sleepy if you stay away.</p>"],
   ["💾","Keep your progress safe","<p>Your progress is saved in <b>this browser only</b>. Nothing goes online.</p><p>Back it up in the <b>💾 Save</b> tab every week or so, especially before you change phone or clear your browser.</p><p>Good luck!</p>"],
 ];
 // bump WHATS_NEW_V and edit WHATS_NEW when you add features; returning students see it once
