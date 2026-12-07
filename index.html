@@ -1115,7 +1115,7 @@ button.nudge-card{cursor:pointer}button.nudge-card:hover{border-color:var(--ink)
 .pet-z text{animation:petz 2.4s ease-in-out infinite}
 .pet-z text:nth-child(2){animation-delay:.4s}.pet-z text:nth-child(3){animation-delay:.8s}
 .pet-svg.tapdance .pet-body{animation:pettap 1.2s ease-in-out;transform-origin:80px 110px;transform-box:view-box}
-.pet-svg.tapdance.pet-bee .pet-body{animation:petwaggle 1.2s ease-in-out}
+.pet-svg.tapdance.pet-snake .pet-fan{animation:petwaggle 1.2s ease-in-out;transform-origin:88px 94px}
 .pet-svg.tapsnooze .pet-body{animation:petsnooze 1.2s ease-in-out;transform-origin:80px 110px;transform-box:view-box}
 @keyframes pettap{0%{transform:none}20%{transform:translateY(-14px) rotate(-8deg)}40%{transform:translateY(0) rotate(8deg)}60%{transform:translateY(-10px) rotate(-6deg)}80%{transform:translateY(0) rotate(4deg)}100%{transform:none}}
 @keyframes petwaggle{0%,100%{transform:none}10%,30%,50%,70%,90%{transform:translateX(-7px) rotate(-7deg)}20%,40%,60%,80%{transform:translateX(7px) rotate(7deg)}}
@@ -1493,46 +1493,48 @@ body.fx-tickpad{padding-bottom:32px}
 :root[data-skin="school"] .top h1 span:not(.h1t),:root[data-skin="school"] .top .meter *{color:#3A3A20!important}
 :root[data-skin="school"] body{background-image:linear-gradient(270deg,#1F3FD6 0,#1F3FD6 18px,#A7ADB4 18px,#A7ADB4 22px,transparent 22px);background-attachment:fixed}
 @media (max-width:700px){:root[data-skin="school"] body{background-image:linear-gradient(270deg,#1F3FD6 0,#1F3FD6 7px,transparent 7px)}}
-:root[data-skin="petbee"]{--paper:#FFD84A;--card:#FFFCEB;--ink:#241A00;--muted:#4F3E08;--line:#E3AE10;--soft:#FFEFA6;--good:#1A6634;--good-bg:#DDF0DA;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
-:root[data-skin="petbee"] body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66zm0 32L0 82V66l28 16 28-16v16L28 98z' fill='%23FFC21A' fill-opacity='.55' stroke='%23241A00' stroke-opacity='.28' stroke-width='2.5'/%3E%3C/svg%3E")}
-:root[data-skin="petbee"] .h1t{background:repeating-linear-gradient(180deg,#241A00 0 .28em,#8A5A00 .28em .56em);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petbee"] h1::before{content:"🐝 "}
-:root[data-skin="petbee"] .h1t::after{content:" 🌼";color:initial;-webkit-text-fill-color:initial}
-:root[data-skin="petteddy"]{--paper:#F2C38F;--card:#FFF8EF;--ink:#341D0C;--muted:#5E3D20;--line:#D9A16A;--soft:#F8E1C6;--good:#1A6634;--good-bg:#DDF0DA;--warn:#9A3A12;--warn-bg:#FBE2D4;color-scheme:light}
-:root[data-skin="petteddy"] body{background-image:radial-gradient(circle,rgba(232,68,46,.6) 0 7px,transparent 8px),radial-gradient(circle,rgba(31,111,224,.55) 0 7px,transparent 8px),radial-gradient(circle,rgba(245,185,20,.75) 0 7px,transparent 8px),radial-gradient(circle,rgba(28,138,94,.55) 0 7px,transparent 8px);background-size:120px 120px;background-position:0 0,60px 30px,20px 70px,85px 95px}
-:root[data-skin="petteddy"] .h1t{color:#7A3E12;text-shadow:3px 3px 0 #F5B914}
-:root[data-skin="petteddy"] h1::before{content:"🧸 "}
+:root[data-skin="petbee"]{--paper:#F3C36B;--card:#FFF8EA;--ink:#2E1A06;--muted:#5A3D17;--line:#D99A3C;--soft:#FBE6BE;--good:#1A6634;--good-bg:#DDF0DA;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
+:root[data-skin="petbee"] body{background-image:radial-gradient(circle at 88% 6%,#FFE9A8 0 70px,rgba(255,233,168,0) 170px),repeating-linear-gradient(100deg,rgba(150,95,20,.10) 0 3px,transparent 3px 26px);background-attachment:fixed}
+:root[data-skin="petbee"] .h1t{background:linear-gradient(180deg,#8A4B12,#C9781E);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-skin="petbee"] h1::before{content:"🦁 "}
+:root[data-skin="petbee"] .h1t::after{content:" 🌅";color:initial;-webkit-text-fill-color:initial}
+:root[data-skin="petteddy"]{--paper:#DCEFFB;--card:#FFFFFF;--ink:#0F1E2E;--muted:#3A4D60;--line:#A9CDE6;--soft:#EAF5FC;--good:#1A6634;--good-bg:#DDF0DA;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
+:root[data-skin="petteddy"] body{background-image:radial-gradient(circle,#fff 0 2.2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.8) 0 1.6px,transparent 2.4px),linear-gradient(180deg,#CFE7F8,#F4FAFF);background-size:38px 38px,24px 24px,100% 100%;background-position:0 0,12px 19px,0 0;background-attachment:fixed}
+:root[data-skin="petteddy"] .h1t{background:linear-gradient(180deg,#0F1E2E,#2B5D8A);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-skin="petteddy"] h1::before{content:"🐧 "}
+:root[data-skin="petteddy"] .h1t::after{content:" ❄️";color:initial;-webkit-text-fill-color:initial}
 :root[data-skin="petgoat"]{--paper:#1A2027;--card:#242C35;--ink:#F2F5F8;--muted:#B4BCC6;--line:#3A4652;--soft:#2D3640;--good:#7BE0B0;--good-bg:#173A30;--warn:#FFA27A;--warn-bg:#40281E;color-scheme:dark}
 :root[data-skin="petgoat"] body{background-image:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45)),linear-gradient(45deg,rgba(255,255,255,.09) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.09) 75%),linear-gradient(45deg,rgba(255,255,255,.09) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.09) 75%);background-size:100% 100%,44px 44px,44px 44px;background-position:0 0,0 0,22px 22px}
 :root[data-skin="petgoat"] .h1t{background:linear-gradient(180deg,#FFFFFF,#9FE870 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petgoat"] h1::before{content:"🐐 "}
+:root[data-skin="petgoat"] h1::before{content:"🦝 "}
 :root[data-skin="petgoat"] .btn.good{color:#1A2027}
 :root[data-skin="petfinch"]{--paper:#6FD6CB;--card:#FFFFFF;--ink:#0B2A2E;--muted:#2E4F52;--line:#3FB3A7;--soft:#D3F2EE;--good:#106444;--good-bg:#D6F0E3;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
 :root[data-skin="petfinch"] body{background-image:radial-gradient(ellipse 120% 40% at 50% 100%,#F7D383 0 60%,transparent 61%),repeating-radial-gradient(circle at 20% 30%,rgba(255,255,255,.18) 0 2px,transparent 3px 26px)}
 :root[data-skin="petfinch"] .h1t{background:linear-gradient(90deg,#0B2A2E,#C2410C 55%,#0B2A2E);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petfinch"] h1::before{content:"🐦 "}
-:root[data-skin="petfinch"] .h1t::after{content:" 🌴";color:initial;-webkit-text-fill-color:initial}
+:root[data-skin="petfinch"] h1::before{content:"🐠 "}
+:root[data-skin="petfinch"] .h1t::after{content:" 🫧";color:initial;-webkit-text-fill-color:initial}
 :root[data-skin="petowl"]{--paper:#EDE8D8;--card:#FFFFFF;--ink:#26251A;--muted:#55533F;--line:#CFC6A8;--soft:#F1EDE0;--good:#46611A;--good-bg:#E5EFD3;--warn:#9A3A12;--warn-bg:#FAE3D6;color-scheme:light}
 :root[data-skin="petowl"] body{background-image:repeating-linear-gradient(120deg,rgba(120,110,80,.10) 0 2px,transparent 2px 38px),repeating-linear-gradient(35deg,rgba(150,140,110,.08) 0 1px,transparent 1px 23px),repeating-linear-gradient(90deg,rgba(126,143,58,.12) 0 6px,transparent 6px 80px)}
 :root[data-skin="petowl"] .h1t{font-family:Georgia,"Times New Roman",serif;background:linear-gradient(180deg,#B88A1E,#7E8F3A);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.01em}
-:root[data-skin="petowl"] h1::before{content:"🦉 "}
+:root[data-skin="petowl"] h1::before{content:"🐘 "}
 :root[data-skin="petowl"] .h1t::after{content:" 🏛️";color:initial;-webkit-text-fill-color:initial}
-:root[data-skin="petalien"]{--paper:#120B2E;--card:#1E1645;--ink:#F1EEFF;--muted:#B9B2E0;--line:#382C73;--soft:#271D57;--good:#8CF06A;--good-bg:#1D3A1A;--warn:#FFA27A;--warn-bg:#40261E;color-scheme:dark}
-:root[data-skin="petalien"] body{background-image:radial-gradient(circle,#fff 0 1.2px,transparent 1.6px),radial-gradient(circle,rgba(140,240,106,.9) 0 1.5px,transparent 2px),radial-gradient(ellipse 70% 40% at 85% 10%,rgba(255,111,216,.28),transparent 70%),radial-gradient(ellipse 60% 40% at 10% 60%,rgba(94,230,255,.20),transparent 70%);background-size:90px 90px,140px 140px,100% 100%,100% 100%;background-position:0 0,40px 70px,0 0,0 0}
-:root[data-skin="petalien"] .h1t{background:linear-gradient(90deg,#8CF06A,#5EE6FF 60%,#FF6FD8);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petalien"] h1::before{content:"👽 "}
-:root[data-skin="petalien"] .h1t::after{content:" 🛸";color:initial;-webkit-text-fill-color:initial}
-:root[data-skin="petalien"] .btn.good{color:#120B2E}
-:root[data-skin="petrabbit"]{--paper:#E3F8EA;--card:#FFFFFF;--ink:#1F1635;--muted:#4A3F63;--line:#B9E6C8;--soft:#F1E6FA;--good:#13704E;--good-bg:#D6F0E3;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
-:root[data-skin="petrabbit"] body{background-image:radial-gradient(circle,rgba(255,123,176,.45) 0 6px,transparent 7px),radial-gradient(circle,rgba(255,123,176,.45) 0 6px,transparent 7px),radial-gradient(circle,rgba(150,110,220,.30) 0 6px,transparent 7px),radial-gradient(circle,rgba(150,110,220,.30) 0 6px,transparent 7px);background-size:64px 64px;background-position:0 0,18px 0,32px 32px,50px 32px}
-:root[data-skin="petrabbit"] .h1t{background:linear-gradient(90deg,#E8457F,#8A5BD6 50%,#E8457F);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petrabbit"] h1::before{content:"🐇 "}
-:root[data-skin="petrabbit"] .h1t::after{content:" 🐇";color:initial;-webkit-text-fill-color:initial;opacity:.45}
-:root[data-skin="petsnake"]{--paper:#0E2416;--card:#163222;--ink:#ECF8E8;--muted:#AFCBB2;--line:#28503A;--soft:#1C3D2A;--good:#F5D547;--good-bg:#3A3414;--warn:#FFA27A;--warn-bg:#40261E;color-scheme:dark}
-:root[data-skin="petsnake"] body{background-image:radial-gradient(ellipse 18px 12px at 50% 100%,rgba(79,175,94,.22) 0 60%,transparent 62%),radial-gradient(ellipse 18px 12px at 50% 100%,rgba(79,175,94,.22) 0 60%,transparent 62%);background-size:36px 22px;background-position:0 0,18px 11px}
-:root[data-skin="petsnake"] .h1t{background:repeating-linear-gradient(90deg,#F5D547 0 .7em,#7BE08A .7em 1.4em);-webkit-background-clip:text;background-clip:text;color:transparent}
-:root[data-skin="petsnake"] h1::before{content:"🐍 "}
-:root[data-skin="petsnake"] .btn.good{color:#0E2416}
+:root[data-skin="petalien"]{--paper:#BFE8A8;--card:#FFFFFF;--ink:#0E2A14;--muted:#34503A;--line:#86C96B;--soft:#E6F6DC;--good:#13704E;--good-bg:#D6F0E3;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
+:root[data-skin="petalien"] body{background-image:radial-gradient(ellipse 60px 22px at 20% 30%,rgba(34,139,34,.30) 0 60%,transparent 62%),radial-gradient(ellipse 46px 18px at 75% 70%,rgba(46,160,67,.28) 0 60%,transparent 62%),radial-gradient(circle at 50% 50%,rgba(232,57,47,.22) 0 4px,transparent 5px);background-size:180px 140px,180px 140px,90px 70px;background-attachment:fixed}
+:root[data-skin="petalien"] .h1t{background:linear-gradient(90deg,#E8392F,#F5B700 45%,#2B6FD6);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-skin="petalien"] h1::before{content:"🦜 "}
+:root[data-skin="petalien"] .h1t::after{content:" 🌴";color:initial;-webkit-text-fill-color:initial}
+:root[data-skin="petrabbit"]{--paper:#D7EFC8;--card:#FFFFFF;--ink:#13301A;--muted:#3F5A44;--line:#A6D68E;--soft:#ECF8E4;--good:#13704E;--good-bg:#D6F0E3;--warn:#9A3A12;--warn-bg:#FCE2D2;color-scheme:light}
+:root[data-skin="petrabbit"] body{background-image:radial-gradient(ellipse 30px 14px at 30% 40%,rgba(79,163,74,.28) 0 60%,transparent 62%),radial-gradient(ellipse 24px 11px at 80% 80%,rgba(124,201,90,.30) 0 60%,transparent 62%);background-size:120px 90px;background-attachment:fixed}
+:root[data-skin="petrabbit"] .h1t{background:linear-gradient(90deg,#4FA34A,#2BA6A0 35%,#E88A2E 70%,#4FA34A);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:chamShift 9s linear infinite}
+@keyframes chamShift{to{background-position:300% 0}}
+@media (prefers-reduced-motion:reduce){:root[data-skin="petrabbit"] .h1t{animation:none}}
+:root[data-skin="petrabbit"] h1::before{content:"🦎 "}
+:root[data-skin="petrabbit"] .h1t::after{content:" 🍃";color:initial;-webkit-text-fill-color:initial}
+:root[data-skin="petsnake"]{--paper:#0B2E33;--card:#123E44;--ink:#EAF7F5;--muted:#A9CFCB;--line:#22585E;--soft:#164A50;--good:#F5C342;--good-bg:#3A3414;--warn:#FFA27A;--warn-bg:#40261E;color-scheme:dark}
+:root[data-skin="petsnake"] body{background-image:radial-gradient(circle,rgba(27,63,160,.55) 0 5px,rgba(245,195,66,.35) 6px 9px,rgba(30,158,116,.30) 10px 17px,transparent 18px);background-size:64px 64px;background-attachment:fixed}
+:root[data-skin="petsnake"] .h1t{background:linear-gradient(90deg,#1E9E74,#2B6FD6 50%,#F5C342);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-skin="petsnake"] h1::before{content:"🦚 "}
+:root[data-skin="petsnake"] .btn.good{color:#0B2E33}
 /* Year 10 themes */
 :root[data-skin="y10sensory"]{--paper:#EAF7FF;--card:#FFFFFF;--ink:#0B2A3D;--muted:#3F6175;--line:#C6E4F5;--soft:#D9EFFB;--good:#0F7350;--good-bg:#D6F2E6;--warn:#A2421A;--warn-bg:#FCE6DA;color-scheme:light}
 :root[data-skin="y10sensory"] .h1t{background:linear-gradient(90deg,#0B2A3D,#1FA2E0 70%,#0B2A3D);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -2754,7 +2756,7 @@ const dueCount = () => pool().filter(d=>isDue(d.id)).length;
 Object.keys(store.p).forEach(id=>{ if(store.p[id]==="k" && !G.srs[id]) G.srs[id]={b:1, d:addDays(1+Math.floor(Math.random()*14))}; });
 let combo = 0;
 
-const RANKS = [[1,"Fresh Face"],[2,"Curious Observer"],[3,"Pilot Study"],[4,"Norm Follower"],[5,"Value Spotter"],[6,"Socialisation Starter"],[7,"Peer Group Regular"],[8,"Key Term Collector"],[9,"Flashcard Fanatic"],[10,"Junior Sociologist"],[11,"Questionnaire Designer"],[12,"Sampling Frame Builder"],[13,"Snowball Roller"],[14,"Rapport Builder"],[15,"Covert Operative"],[16,"Research Assistant"],[17,"Data Cruncher"],[18,"Triangulation Expert"],[19,"Ethics Officer"],[20,"Fieldwork Veteran"],[21,"Cereal Packet Critic"],[22,"Warm Bath Survivor"],[23,"Symmetrical Thinker"],[24,"Conjugal Role Reverser"],[25,"Family Diversity Champion"],[26,"Triple Shift Hero"],[27,"Hidden Curriculum Hacker"],[28,"Cultural Capitalist"],[29,"Meritocracy Tester"],[30,"Self-fulfilling Prophet"],[31,"Counter-culture Kid"],[32,"League Table Topper"],[33,"Dark Figure Detective"],[34,"Social Control Agent"],[35,"Strain Theory Strategist"],[36,"Labelling Lifter"],[37,"Folk Devil Tamer"],[38,"Moral Panic Buster"],[39,"Status Frustration Free"],[40,"Senior Sociologist"],[41,"Means of Production Owner"],[42,"Class Consciousness Raiser"],[43,"Weberian Wordsmith"],[44,"Charismatic Authority"],[45,"Relative Deprivation Researcher"],[46,"Social Mobility Climber"],[47,"Life Chances Maximiser"],[48,"Six Pillars Scholar"],[49,"Organic Analogy Expert"],[50,"Keeper of the Mark Scheme"],[51,"Perspective Juggler"],[52,"PEEL Perfectionist"],[53,"Twelve-Marker Titan"],[54,"Synoptic Linker"],[55,"Examiner's Nightmare"],[56,"Evaluation Engine"],[57,"Grade 9 Energy"],[58,"Head of Department"],[59,"Published Researcher"],[60,"Professor of Sociology"],[61,"Guardian of the Fount"],[62,"Theory Titan"],[63,"Revision Royalty"],[64,"Walking Revision Guide"],[65,"Founding Figure"],[66,"Durkheim's Disciple"],[67,"Marx's Match"],[68,"Weber's Equal"],[69,"Martineau's Heir"],[70,"Fount Lifeguard"],[71,"Mock Exam Menace"],[72,"Professor Emeritus"],[73,"Social Theorist"],[74,"The Chief Examiner's Rival"],[75,"Study Superstar"],[76,"Hall of Fame Inductee"],[77,"Living Legend"],[78,"Master of Society"],[79,"Grand Sociologist"],[80,"Theory Grandmaster"],[81,"Sociological Imagination"],[82,"Fieldwork Legend"],[83,"Triangulation Titan"],[84,"Representative Sample"],[85,"Value-Free Researcher"],[86,"Macro Thinker"],[87,"Micro Master"],[88,"Structure and Agency"],[89,"Consensus Builder"],[90,"Conflict Resolver"],[91,"Ethics Committee Chair"],[92,"Peer Reviewer"],[93,"Published Author"],[94,"Keynote Speaker"],[95,"Grade 9 Energy"],[96,"Social Theorist Supreme"],[97,"Founding Father (or Mother)"],[98,"Living Legend of Sociology"],[99,"Martineau's Successor"],[100,"Keeper of the Fount"]];
+const RANKS = [[1,"Fresh Face"],[2,"Curious Observer"],[3,"Pilot Study"],[4,"Norm Follower"],[5,"Value Spotter"],[6,"Socialisation Starter"],[7,"Peer Group Regular"],[8,"Key Term Collector"],[9,"Flashcard Fanatic"],[10,"Junior Sociologist"],[11,"Questionnaire Designer"],[12,"Sampling Frame Builder"],[13,"Snowball Roller"],[14,"Rapport Builder"],[15,"Covert Operative"],[16,"Research Assistant"],[17,"Data Cruncher"],[18,"Triangulation Expert"],[19,"Ethics Officer"],[20,"Fieldwork Veteran"],[21,"Cereal Packet Critic"],[22,"Warm Bath Survivor"],[23,"Symmetrical Thinker"],[24,"Conjugal Role Reverser"],[25,"Family Diversity Champion"],[26,"Triple Shift Hero"],[27,"Hidden Curriculum Hacker"],[28,"Cultural Capitalist"],[29,"Meritocracy Tester"],[30,"Self-fulfilling Prophet"],[31,"Counter-culture Kid"],[32,"League Table Topper"],[33,"Dark Figure Detective"],[34,"Social Control Agent"],[35,"Strain Theory Strategist"],[36,"Labelling Lifter"],[37,"Folk Devil Tamer"],[38,"Moral Panic Buster"],[39,"Status Frustration Free"],[40,"Senior Sociologist"],[41,"Means of Production Owner"],[42,"Class Consciousness Raiser"],[43,"Weberian Wordsmith"],[44,"Charismatic Authority"],[45,"Relative Deprivation Researcher"],[46,"Social Mobility Climber"],[47,"Life Chances Maximiser"],[48,"Six Pillars Scholar"],[49,"Organic Analogy Expert"],[50,"Keeper of the Mark Scheme"],[51,"Perspective Juggler"],[52,"PEEL Perfectionist"],[53,"Twelve-Marker Titan"],[54,"Synoptic Linker"],[55,"Examiner's Nightmare"],[56,"Evaluation Engine"],[57,"Grade 9 Energy"],[58,"Head of Department"],[59,"Published Researcher"],[60,"Professor of Sociology"],[61,"Guardian of the Fount"],[62,"Theory Titan"],[63,"Revision Royalty"],[64,"Walking Revision Guide"],[65,"Founding Figure"],[66,"Durkheim's Disciple"],[67,"Marx's Match"],[68,"Weber's Equal"],[69,"Martineau's Heir"],[70,"Fount Lifeguard"],[71,"Mock Exam Menace"],[72,"Professor Emeritus"],[73,"Social Theorist"],[74,"The Chief Examiner's Rival"],[75,"Study Superstar"],[76,"Hall of Fame Inductee"],[77,"Living Legend"],[78,"Master of Society"],[79,"Grand Sociologist"],[80,"Theory Grandmaster"],[81,"Sociological Imagination"],[82,"Fieldwork Legend"],[83,"Triangulation Titan"],[84,"Representative Sample"],[85,"Value-Free Researcher"],[86,"Macro Thinker"],[87,"Micro Master"],[88,"Structure and Agency"],[89,"Consensus Builder"],[90,"Conflict Resolver"],[91,"Ethics Committee Chair"],[92,"Peer Reviewer"],[93,"Published Author"],[94,"Keynote Speaker"],[95,"Top of the Class"],[96,"Social Theorist Supreme"],[97,"Founding Father (or Mother)"],[98,"Living Legend of Sociology"],[99,"Martineau's Successor"],[100,"Keeper of the Fount"]];
 const lvlStart = n => 50*(n-1)*n;           // XP needed to reach level n
 const MAX_LVL = 100;
 function lvlFor(xp){ let n=1; while(n<MAX_LVL && xp>=lvlStart(n+1)) n++; return n; }
@@ -3083,14 +3085,14 @@ const THEMES = [
   {k:"y11formal", name:"Grand Theory", lvl:23, year:"y11", sw:["#F3F0F7","#241A33","#6B3FA0"]},
   {k:"y11class", name:"Class of 2027", lvl:33, year:"y11", sw:["#0F1A33","#F3EEDC","#E2B53E"]},
   // pet themes: unlocked along with each pet
-  {k:"petbee", name:"🐝 The Hive", lvl:0, pet:"bee", sw:["#FFF6D6","#3A2A08","#F2B21B"]},
-  {k:"petteddy", name:"🧸 The Toy Box", lvl:0, pet:"teddy", sw:["#F8EDE0","#3B2414","#B9824F"]},
-  {k:"petgoat", name:"🐐 Scapegoat", lvl:0, pet:"goat", sw:["#1D2329","#EEF1F4","#9AA0AE"]},
-  {k:"petfinch", name:"🐦 Early Bird", lvl:0, pet:"finch", sw:["#E6F6F4","#0E2F33","#E8B04A"]},
-  {k:"petowl", name:"🦉 Martineau's Study", lvl:0, pet:"owl", sw:["#F7F5EF","#2B2A1F","#7E8F3A"]},
-  {k:"petalien", name:"👽 Culture Shock", lvl:0, pet:"alien", sw:["#120B2E","#F1EEFF","#8CF06A"]},
-  {k:"petrabbit", name:"🐇 Replication Rabbit", lvl:0, pet:"rabbit", sw:["#E3F8EA","#1F1635","#FF7BB0"]},
-  {k:"petsnake", name:"🐍 Snakes and Ladders", lvl:0, pet:"snake", sw:["#0E2416","#ECF8E8","#F5D547"]},
+  {k:"petbee", name:"🦁 The Lion's Share", lvl:0, pet:"bee", sw:["#F3C36B","#2E1A06","#A3561C"]},
+  {k:"petteddy", name:"🐧 Penguin Parade", lvl:0, pet:"teddy", sw:["#DCEFFB","#0F1E2E","#2B5D8A"]},
+  {k:"petgoat", name:"🦝 Night Bandit", lvl:0, pet:"goat", sw:["#1D2329","#EEF1F4","#9AA0AE"]},
+  {k:"petfinch", name:"🐠 School of Fish", lvl:0, pet:"finch", sw:["#E6F6F4","#0E2F33","#E8B04A"]},
+  {k:"petowl", name:"🐘 Martineau's Study", lvl:0, pet:"owl", sw:["#F7F5EF","#2B2A1F","#7E8F3A"]},
+  {k:"petalien", name:"🦜 Parrot Jungle", lvl:0, pet:"alien", sw:["#BFE8A8","#0E2A14","#E8392F"]},
+  {k:"petrabbit", name:"🦎 Undercover", lvl:0, pet:"rabbit", sw:["#D7EFC8","#13301A","#4FA34A"]},
+  {k:"petsnake", name:"🦚 Peacock Plumage", lvl:0, pet:"snake", sw:["#0B2E33","#EAF7F5","#F5C342"]},
 ];
 // scroll themes are found by the scroll, then "sealed" until a piece of revision breaks the seal
 const SEALS = {
@@ -3441,7 +3443,7 @@ function fxStart(kind){
 const WM_SAYINGS=["Up the Town! 💙","Gold star ✦","Did you PEEL that?","Name it, explain it, give an example.","Use a named sociologist!","Link it back to the question.","Where's your evaluation?","Correlation isn't causation!","Who's revising?"];
 document.addEventListener("click",e=>{ if(document.documentElement.dataset.skin!=="keeperskin" || !e.target.closest("h1")) return; confetti(140,["#E6C35C","#FFF3C4","#0D2A1E","#F6F0DC"]); toast("✦", WM_SAYINGS[Math.floor(Math.random()*WM_SAYINGS.length)], "✦", true); });
 document.addEventListener("click",e=>{ if(FX.kind==="snowdome" && FX.el && FX.el.shake && e.target.closest(".h1t")) FX.el.shake(); });
-function fxSync(){ const k=document.documentElement.dataset.skin||"", want=(["fount","retro","petalien","adrenaline","mindblown","keeperskin","snowdome"].includes(k) || THEME_FX[k])?k:null; if(want!==FX.kind){ if(want) fxStart(want); else fxStop(); } }
+function fxSync(){ const k=document.documentElement.dataset.skin||"", want=(["fount","retro","adrenaline","mindblown","keeperskin","snowdome"].includes(k) || THEME_FX[k])?k:null; if(want!==FX.kind){ if(want) fxStart(want); else fxStop(); } }
 new MutationObserver(fxSync).observe(document.documentElement,{attributes:true, attributeFilter:["data-skin"]});
 setTimeout(fxSync,0);
 function applySkin(){ if(G.trial && Date.now()>=G.trial.until){ if(G.skin===G.trial.k){ G.skin=G.trial.prev||""; setTimeout(()=>toast("🎨","Your 24-hour theme has ended","Open tomorrow's mystery box for another prize!",true),1500); } delete G.trial; save(); }
@@ -4885,14 +4887,14 @@ document.addEventListener("keydown",e=>{ if(arc.phase!=="psychle" || e.target.ma
 // Professor Acorn is everyone's first pet. The others unlock as you KNOW more of the cards (% of all cards).
 const PETS = {
   rat:   {title:"Sociology Squirrel", noun:"squirrel", icon:"🐿️", def:"Professor Acorn", at:0,   treat:["🌰","Acorns"], pr:["him","he","his"], topic:""},
-  bee:   {title:"Durkheim's Bee", noun:"bee", icon:"🐝", def:"Buzz", at:20, treat:["🌼","Pollen"], pr:["her","she","her"], topic:"Theories", fact:"A hive is the organic analogy in action: every bee has a function, and the hive only works when they all work together."},
-  teddy: {title:"Canalisation Teddy", noun:"teddy", icon:"🧸", def:"Teddy", at:40, treat:["🍯","Honey"], pr:["him","he","his"], topic:"Families", fact:"Canalisation means steering children towards 'gender-appropriate' toys. Teddy refuses to be anyone's 'boys' toy' or 'girls' toy'."},
-  goat:  {title:"The Scapegoat", noun:"goat", icon:"🐐", def:"Hall", at:60, treat:["🌿","Grass"], pr:["him","he","his"], topic:"Crime", fact:"A scapegoat is a group blamed for something that isn't its fault. Hall showed the media scapegoated Black youths for muggings in the 1970s."},
-  finch: {title:"The Early Bird", noun:"bird", icon:"🐦", def:"Punctual Pete", at:80, treat:["🌾","Seeds"], pr:["him","he","his"], topic:"Education", fact:"Being on time is a lesson from the hidden curriculum. Bowles and Gintis say it prepares pupils for the workplace."},
-  owl:   {title:"The Wise Owl", noun:"owl", icon:"🦉", def:"Martineau", at:100, treat:["📚","Books"], pr:["her","she","her"], topic:"", fact:"Named after Harriet Martineau, often called the first female sociologist. Only students who know every single card get to meet her."},
-  alien: {title:"The Culture-Shock Alien", noun:"alien", icon:"👽", def:"Norm", at:null, lvl:100, treat:["✨","Stardust"], pr:["it","it","its"], topic:"Key concepts", fact:"Norm has just landed and is baffled by queueing. Norms and values differ between cultures, and every visitor has to learn them through socialisation."},
-  rabbit:{title:"Replication Rabbit", noun:"rabbit", icon:"🐇", def:"Replica", at:null, streak:50, treat:["🥕","Carrots"], pr:["him","he","his"], topic:"RM", fact:"Research is reliable if repeating it gives the same results. 50 right in a row? That's reliable!"},
-  snake: {title:"Social Mobility Snake", noun:"snake", icon:"🐍", def:"Ladder", at:null, streak:100, treat:["🥚","Eggs"], pr:["him","he","his"], topic:"Stratification", fact:"Social mobility is like snakes and ladders: people can move up or down the class structure. 100 in a row and you're at the top of the board!"},
+  bee: {title:"The Lion's Share", noun:"lion", icon:"🦁", def:"Karl", at:20, treat:["🍖","Meat"], pr:["him","he","his"], topic:"Theories", fact:"Marxists say the bourgeoisie take the lion's share of society's wealth while the proletariat do the work. Karl is named after Marx."},
+  teddy: {title:"Penguin Dad", noun:"penguin", icon:"🐧", def:"Pip", at:40, treat:["🐟","Fish"], pr:["him","he","his"], topic:"Families", fact:"Emperor penguin dads keep the egg warm all winter while the mums go fishing. Joint conjugal roles: Willmott and Young would approve!"},
+  goat: {title:"The Labelled Raccoon", noun:"raccoon", icon:"🦝", def:"Bandit", at:60, treat:["🍎","Apples"], pr:["him","he","his"], topic:"Crime", fact:"Raccoons get called bandits because of their masks, whatever they actually do. Becker would say a label like that can become a master status."},
+  finch: {title:"School of Fish", noun:"fish", icon:"🐠", def:"Finn", at:80, treat:["🦐","Shrimp"], pr:["him","he","his"], topic:"Education", fact:"A group of fish is called a school. Durkheim saw school as society in miniature, where you learn to swim along with everyone else."},
+  owl: {title:"The Elephant in the Room", noun:"elephant", icon:"🐘", def:"Martineau", at:100, treat:["🥜","Peanuts"], pr:["her","she","her"], topic:"", fact:"An elephant never forgets, and nor do you: only students who know every card meet her. Named after Harriet Martineau, often called the first female sociologist."},
+  alien: {title:"The Socialised Parrot", noun:"parrot", icon:"🦜", def:"Polly", at:null, lvl:100, treat:["🌻","Sunflower seeds"], pr:["her","she","her"], topic:"Key concepts", fact:"Parrots learn to talk by copying the people around them. We learn norms and values in a similar way: socialisation through imitation."},
+  rabbit: {title:"The Covert Chameleon", noun:"chameleon", icon:"🦎", def:"Cam", at:null, streak:50, treat:["🦗","Crickets"], pr:["him","he","his"], topic:"RM", fact:"A covert participant observer blends in like a chameleon, so people act naturally. But is it ethical if nobody knows they are being studied?"},
+  snake: {title:"The Status Peacock", noun:"peacock", icon:"🦚", def:"Percy", at:null, streak:100, treat:["🌽","Corn"], pr:["him","he","his"], topic:"Stratification", fact:"Weber said status is about prestige and lifestyle, not just money. Percy shows off his feathers like a status symbol. 100 in a row earns the full fan!"},
 };
 const PET_STAGES = [[0,"Baby"],[100,"Little"],[400,"Teen"],[1000,"Grown-up"],[2500,"Wise"],[6000,"Legendary"]];
 function petInit(){ G.pet=G.pet||{name:"Professor Acorn", born:today(), stage:0, mood:""}; const p=G.pet; p.kind=PETS[p.kind]?p.kind:"rat"; p.names=p.names||{}; p.names.rat = "Professor Acorn"; if(p.kind==="rat") p.name = "Professor Acorn";   // the mascot: his name can't be changed
@@ -4921,9 +4923,9 @@ function petMood(){
   if(away===2) return "sleepy";
   return "asleep";
 }
-function petMsg(m){ const P=petOf(), [him,he]=P.pr, He=he[0].toUpperCase()+he.slice(1), dance=petKind()==="bee"?"do a waggle dance":"dance";
+function petMsg(m){ const P=petOf(), [him,he]=P.pr, He=he[0].toUpperCase()+he.slice(1), dance="dance";
   return {new:`Meet your new ${P.noun}! Answer questions to help ${him} grow.`,
-    ecstatic:`is ${petKind()==="bee"?"doing a waggle dance":"dancing"}! 🎉 You smashed your daily goal.`,
+    ecstatic:`is dancing! 🎉 You smashed your daily goal.`,
     happy:`is happy you're revising today. Hit your goal to make ${him} ${dance}!`,
     waiting:`is waiting for you. Answer a few questions to keep ${him} happy.`,
     sleepy:`is getting sleepy… 😴 ${He} misses you. Revise today to perk ${him} up.`,
@@ -4950,77 +4952,79 @@ const PET_ART = {
       <ellipse cx="60" cy="56" rx="30" ry="26" fill="#CF7B3E"/><ellipse cx="60" cy="65" rx="17" ry="13" fill="#F4DFC2"/>`,
     face:()=>`<ellipse cx="42" cy="60" rx="5" ry="3" fill="#F2A08C" opacity=".75"/><ellipse cx="78" cy="60" rx="5" ry="3" fill="#F2A08C" opacity=".75"/><ellipse cx="60" cy="61" rx="4" ry="3" fill="#3A2418"/>
       <g stroke="#8A5A3A" stroke-width="1.2"><path d="M47 63 l-16 -3"/><path d="M47 66 l-16 3"/><path d="M73 63 l16 -3"/><path d="M73 66 l16 3"/></g>`},
-  bee:{ a:{e:[43,59,62], m:[51,73], hd:[51,44], nk:[66,82], ch:[90,92]},
-    body:()=>`<g class="pet-wing"><ellipse cx="84" cy="50" rx="15" ry="24" fill="#DDF1FF" stroke="#A9CFEA" stroke-width="2" opacity=".9" transform="rotate(-25 84 50)"/><ellipse cx="104" cy="54" rx="13" ry="20" fill="#DDF1FF" stroke="#A9CFEA" stroke-width="2" opacity=".9" transform="rotate(20 104 54)"/></g>
-      <path d="M128 84 l14 4 l-14 6z" fill="#2A2230"/>
-      <ellipse cx="94" cy="88" rx="36" ry="25" fill="#F6C945"/>
-      <path d="M86 64 q-6 24 0 48" stroke="#2A2230" stroke-width="8" fill="none"/><path d="M106 66 q-5 22 0 44" stroke="#2A2230" stroke-width="8" fill="none"/>
-      <path d="M44 48 q-6 -18 -16 -22" stroke="#2A2230" stroke-width="2.5" fill="none"/><circle cx="27" cy="25" r="4" fill="#2A2230"/>
-      <path d="M58 46 q4 -18 14 -24" stroke="#2A2230" stroke-width="2.5" fill="none"/><circle cx="73" cy="21" r="4" fill="#2A2230"/>
-      <circle cx="51" cy="66" r="22" fill="#FBD965"/>`,
-    face:()=>`<ellipse cx="38" cy="71" rx="4" ry="2.6" fill="#F2A65A" opacity=".7"/><ellipse cx="64" cy="71" rx="4" ry="2.6" fill="#F2A65A" opacity=".7"/>`},
-  teddy:{ a:{e:[71,89,46], m:[80,66], hd:[80,22], nk:[80,76], ch:[94,96]},
-    body:()=>`<ellipse cx="80" cy="92" rx="32" ry="26" fill="#B9824F"/><ellipse cx="80" cy="96" rx="19" ry="16" fill="#E2BC8C"/>
-      <path d="M90 84 l10 2 M93 80 l2 10" stroke="#7A4E28" stroke-width="2"/>
-      <ellipse cx="60" cy="114" rx="11" ry="6" fill="#9E6B3D"/><ellipse cx="100" cy="114" rx="11" ry="6" fill="#9E6B3D"/>
-      <circle cx="58" cy="30" r="11" fill="#B9824F"/><circle cx="58" cy="30" r="6" fill="#E2BC8C"/><circle cx="102" cy="30" r="11" fill="#B9824F"/><circle cx="102" cy="30" r="6" fill="#E2BC8C"/>
-      <circle cx="80" cy="50" r="26" fill="#C38F5C"/><ellipse cx="80" cy="60" rx="11" ry="8" fill="#E2BC8C"/><ellipse cx="80" cy="56" rx="4" ry="3" fill="#3B2414"/>`,
-    face:(m)=>m==="happy"||m==="ecstatic"?`<path d="M64 37 l12 3" stroke="#3B2414" stroke-width="2.4" stroke-linecap="round"/>`:""},
-  goat:{ a:{e:[43,58,54], m:[51,70], hd:[51,30], nk:[60,78], ch:[96,84]},
-    body:()=>`<path d="M14 120 l18 -14 h96 l20 14z" fill="#9AA0AE"/>
-      <rect x="66" y="94" width="8" height="18" rx="3" fill="#E9E1D4"/><rect x="82" y="96" width="8" height="16" rx="3" fill="#E9E1D4"/><rect x="104" y="96" width="8" height="16" rx="3" fill="#E9E1D4"/><rect x="118" y="94" width="8" height="18" rx="3" fill="#E9E1D4"/>
-      <rect x="66" y="108" width="8" height="5" fill="#4A3A2A"/><rect x="82" y="108" width="8" height="5" fill="#4A3A2A"/><rect x="104" y="108" width="8" height="5" fill="#4A3A2A"/><rect x="118" y="108" width="8" height="5" fill="#4A3A2A"/>
-      <ellipse cx="96" cy="84" rx="36" ry="20" fill="#F2ECE2"/><path d="M130 76 q8 -4 6 6" stroke="#F2ECE2" stroke-width="6" stroke-linecap="round" fill="none"/>
-      <path d="M44 38 q-10 -22 4 -26" stroke="#8A6D4B" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M58 38 q6 -22 -6 -28" stroke="#8A6D4B" stroke-width="6" fill="none" stroke-linecap="round"/>
-      <ellipse cx="28" cy="50" rx="11" ry="5" fill="#E2D8C8" transform="rotate(-20 28 50)"/><ellipse cx="74" cy="50" rx="11" ry="5" fill="#E2D8C8" transform="rotate(20 74 50)"/>
-      <ellipse cx="51" cy="58" rx="20" ry="22" fill="#F7F2EA"/><path d="M45 78 l6 14 l6 -14z" fill="#E2D8C8"/>`,
-    face:()=>`<ellipse cx="47" cy="66" rx="2" ry="1.4" fill="#8A6D4B"/><ellipse cx="55" cy="66" rx="2" ry="1.4" fill="#8A6D4B"/>`},
-  finch:{ a:{e:[50,63,48], m:[0,0], hd:[57,30], nk:[66,74], ch:[94,92]}, noMouth:true,
-    body:()=>`<path d="M118 82 l28 -10 l-6 16z" fill="#6E4524"/>
-      <path d="M80 104 v10 m-5 0 h10 M96 104 v10 m-5 0 h10" stroke="#C98B4E" stroke-width="3" stroke-linecap="round"/>
-      <ellipse cx="88" cy="84" rx="34" ry="26" fill="#C98B4E"/><ellipse cx="80" cy="90" rx="20" ry="17" fill="#F2D3A2"/>
-      <ellipse cx="102" cy="80" rx="20" ry="12" fill="#8C5A2E" transform="rotate(-18 102 80)"/>
-      <circle cx="57" cy="52" r="22" fill="#B87A42"/>
-      <path d="M40 54 q-12 4 -16 8 q8 4 18 2z" fill="#E8B04A"/><path d="M26 62 l14 0" stroke="#B9862E" stroke-width="1.5"/>`,
-    face:()=>`<ellipse cx="46" cy="58" rx="4" ry="2.6" fill="#F2A07A" opacity=".7"/><ellipse cx="68" cy="58" rx="4" ry="2.6" fill="#F2A07A" opacity=".7"/>`},
-  owl:{ a:{e:[66,94,60], m:[0,0], hd:[80,26], nk:[80,96], ch:[100,100]}, noMouth:true,
-    body:()=>`<ellipse cx="66" cy="114" rx="9" ry="4" fill="#E8A13A"/><ellipse cx="94" cy="114" rx="9" ry="4" fill="#E8A13A"/>
-      <path d="M50 40 l2 -24 l16 18z" fill="#6E5039"/><path d="M110 40 l-2 -24 l-16 18z" fill="#6E5039"/>
-      <ellipse cx="80" cy="74" rx="36" ry="40" fill="#8B6A4F"/>
-      <ellipse cx="46" cy="82" rx="10" ry="24" fill="#6E5039"/><ellipse cx="114" cy="82" rx="10" ry="24" fill="#6E5039"/>
-      <ellipse cx="80" cy="90" rx="22" ry="22" fill="#E9D8BF"/>
-      <path d="M72 84 l4 4 l4 -4 M80 84 l4 4 l4 -4 M68 94 l4 4 l4 -4 M76 94 l4 4 l4 -4 M84 94 l4 4 l4 -4" stroke="#B89A78" stroke-width="2" fill="none"/>
-      <circle cx="66" cy="60" r="14" fill="#F5EBD6"/><circle cx="94" cy="60" r="14" fill="#F5EBD6"/>
-      <path d="M76 68 l4 8 l4 -8z" fill="#E8A13A"/>`,
-    face:()=>""},
-  alien:{ a:{e:[68,92,56], m:[80,72], hd:[80,26], nk:[80,82], ch:[92,98]},
-    body:()=>`<rect x="104" y="58" width="8" height="40" rx="3" fill="#8A5A34"/><rect x="50" y="94" width="66" height="8" rx="3" fill="#A86F42"/>
-      <rect x="54" y="100" width="6" height="18" fill="#8A5A34"/><rect x="106" y="100" width="6" height="18" fill="#8A5A34"/>
-      <path d="M70 104 q-4 8 -10 10 M90 104 q4 8 10 10" stroke="#7FC94A" stroke-width="6" stroke-linecap="round" fill="none"/>
-      <ellipse cx="80" cy="90" rx="20" ry="16" fill="#9BE15D"/>
-      <path d="M62 86 q-12 2 -16 -8 M98 86 q12 2 16 -8" stroke="#9BE15D" stroke-width="6" stroke-linecap="round" fill="none"/>
-      <path d="M68 34 l-10 -18" stroke="#7FC94A" stroke-width="3"/><circle cx="57" cy="14" r="5" fill="#FF6FD8"/>
-      <path d="M92 34 l10 -18" stroke="#7FC94A" stroke-width="3"/><circle cx="103" cy="14" r="5" fill="#FF6FD8"/>
-      <ellipse cx="80" cy="56" rx="32" ry="27" fill="#9BE15D"/>`,
-    face:()=>`<ellipse cx="62" cy="68" rx="4" ry="2.6" fill="#F6A6D8" opacity=".8"/><ellipse cx="98" cy="68" rx="4" ry="2.6" fill="#F6A6D8" opacity=".8"/>`,
-    eyes:(m)=>m==="sleepy"||m==="asleep"?null:`<ellipse cx="68" cy="56" rx="7" ry="9" fill="#1B1340"/><ellipse cx="92" cy="56" rx="7" ry="9" fill="#1B1340"/><circle cx="70" cy="52" r="2.4" fill="#fff"/><circle cx="94" cy="52" r="2.4" fill="#fff"/>`},
-  rabbit:{ a:{e:[63,77,58], m:[70,70], hd:[70,40], nk:[72,82], ch:[98,96]},
-    body:()=>`<g opacity=".28" transform="translate(52 6)"><ellipse cx="86" cy="92" rx="24" ry="19" fill="#C9B8E8"/><circle cx="72" cy="66" r="17" fill="#C9B8E8"/><ellipse cx="65" cy="40" rx="5" ry="16" fill="#C9B8E8"/><ellipse cx="79" cy="38" rx="5" ry="16" fill="#C9B8E8"/></g>
-      <circle cx="116" cy="98" r="9" fill="#FFFFFF" stroke="#E4DDEB" stroke-width="2"/>
-      <ellipse cx="88" cy="92" rx="30" ry="23" fill="#F1EEF4"/>
-      <ellipse cx="72" cy="112" rx="12" ry="5" fill="#E4DDEB"/><ellipse cx="102" cy="112" rx="12" ry="5" fill="#E4DDEB"/>
-      <ellipse cx="60" cy="26" rx="7" ry="22" fill="#F1EEF4" transform="rotate(-8 60 26)"/><ellipse cx="60" cy="27" rx="3.5" ry="16" fill="#F7B8CB" transform="rotate(-8 60 27)"/>
-      <ellipse cx="81" cy="24" rx="7" ry="22" fill="#F1EEF4" transform="rotate(8 81 24)"/><ellipse cx="81" cy="25" rx="3.5" ry="16" fill="#F7B8CB" transform="rotate(8 81 25)"/>
-      <circle cx="70" cy="60" r="22" fill="#FAF8FC"/>`,
-    face:()=>`<ellipse cx="56" cy="66" rx="4" ry="2.6" fill="#F7B8CB" opacity=".9"/><ellipse cx="84" cy="66" rx="4" ry="2.6" fill="#F7B8CB" opacity=".9"/><path d="M67 64 l3 3 l3 -3z" fill="#E88AA2"/>
-      <g stroke="#B9AFC6" stroke-width="1.3"><path d="M60 67 l-16 -2"/><path d="M60 70 l-16 3"/><path d="M80 67 l16 -2"/><path d="M80 70 l16 3"/></g>`},
-  snake:{ a:{e:[116,130,54], m:[123,65], hd:[123,38], nk:[112,74], ch:[58,100]},
-    body:()=>`<path d="M18 104 C 36 84, 64 120, 90 102 S 132 92, 118 72" stroke="#4FAF5E" stroke-width="20" stroke-linecap="round" fill="none"/>
-      <path d="M18 104 C 36 84, 64 120, 90 102 S 132 92, 118 72" stroke="#F5D547" stroke-width="20" stroke-dasharray="5 15" fill="none"/>
-      <path d="M18 104 C 36 84, 64 120, 90 102 S 132 92, 118 72" stroke="#8FD99A" stroke-width="5" stroke-linecap="round" fill="none" opacity=".6" transform="translate(0 4)"/>
-      <path d="M142 64 l10 -3 m-10 3 l10 4" stroke="#E0533D" stroke-width="2.5" stroke-linecap="round"/>
-      <ellipse cx="123" cy="58" rx="21" ry="17" fill="#5BBF6A"/>`,
-    face:()=>`<ellipse cx="110" cy="64" rx="4" ry="2.6" fill="#F7B8CB" opacity=".8"/><ellipse cx="136" cy="64" rx="4" ry="2.6" fill="#F7B8CB" opacity=".8"/>`},
+  bee:{ a:{e:[56,72,56], m:[64,76], hd:[64,26], nk:[64,86], ch:[98,96]},
+    body:()=>`<path d="M118 104 C140 104 150 86 146 72" stroke="#E0A04A" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="146" cy="70" r="7" fill="#A3561C"/>
+      <ellipse cx="94" cy="92" rx="34" ry="24" fill="#E0A04A"/><ellipse cx="74" cy="112" rx="11" ry="6" fill="#C8873A"/><ellipse cx="108" cy="112" rx="11" ry="6" fill="#C8873A"/>
+      <g fill="#A3561C"><circle cx="94.0" cy="58.0" r="11"/><circle cx="91.0" cy="70.1" r="11"/><circle cx="82.7" cy="79.9" r="11"/><circle cx="70.7" cy="85.3" r="11"/><circle cx="57.3" cy="85.3" r="11"/><circle cx="45.3" cy="79.9" r="11"/><circle cx="37.0" cy="70.1" r="11"/><circle cx="34.0" cy="58.0" r="11"/><circle cx="37.0" cy="45.9" r="11"/><circle cx="45.3" cy="36.1" r="11"/><circle cx="57.3" cy="30.7" r="11"/><circle cx="70.7" cy="30.7" r="11"/><circle cx="82.7" cy="36.1" r="11"/><circle cx="91.0" cy="45.9" r="11"/></g><circle cx="64" cy="58" r="30" fill="#A3561C"/>
+      <circle cx="46" cy="40" r="8" fill="#F0B65C"/><circle cx="46" cy="40" r="4" fill="#D98B3A"/><circle cx="82" cy="40" r="8" fill="#F0B65C"/><circle cx="82" cy="40" r="4" fill="#D98B3A"/>
+      <circle cx="64" cy="60" r="22" fill="#F0B65C"/><ellipse cx="64" cy="71" rx="12" ry="8" fill="#FBE3B8"/>`,
+    face:()=>`<path d="M60 66 h8 l-4 5z" fill="#5A2E12"/><ellipse cx="48" cy="66" rx="4" ry="2.6" fill="#F2A07A" opacity=".7"/><ellipse cx="80" cy="66" rx="4" ry="2.6" fill="#F2A07A" opacity=".7"/>
+      <g fill="#B5763A"><circle cx="58" cy="73" r="1"/><circle cx="55" cy="71" r="1"/><circle cx="70" cy="73" r="1"/><circle cx="73" cy="71" r="1"/></g>`},
+  teddy:{ a:{e:[71,89,52], m:[0,0], hd:[80,40], nk:[80,72], ch:[102,98]}, noMouth:true,
+    body:()=>`<ellipse cx="68" cy="116" rx="11" ry="4" fill="#F59E2A"/><ellipse cx="92" cy="116" rx="11" ry="4" fill="#F59E2A"/>
+      <ellipse cx="50" cy="84" rx="8" ry="22" fill="#1F2A3A" transform="rotate(16 50 84)"/><ellipse cx="110" cy="84" rx="8" ry="22" fill="#1F2A3A" transform="rotate(-16 110 84)"/>
+      <ellipse cx="80" cy="78" rx="30" ry="38" fill="#1F2A3A"/><ellipse cx="80" cy="88" rx="20" ry="27" fill="#FFFFFF"/>
+      <ellipse cx="60" cy="66" rx="6" ry="4" fill="#F7C948"/><ellipse cx="100" cy="66" rx="6" ry="4" fill="#F7C948"/>
+      <circle cx="71" cy="52" r="8" fill="#FFFFFF"/><circle cx="89" cy="52" r="8" fill="#FFFFFF"/>`,
+    face:()=>`<path d="M75 59 l5 8 l5 -8z" fill="#F59E2A"/><ellipse cx="64" cy="62" rx="3.5" ry="2.2" fill="#F7A6B8" opacity=".8"/><ellipse cx="96" cy="62" rx="3.5" ry="2.2" fill="#F7A6B8" opacity=".8"/>`},
+  goat:{ a:{e:[52,68,55], m:[60,73], hd:[60,32], nk:[60,84], ch:[100,94]},
+    body:()=>`<path d="M114 102 C140 98 150 72 138 50" stroke="#8E949C" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M114 102 C140 98 150 72 138 50" stroke="#3A3F46" stroke-width="16" stroke-dasharray="7 8" fill="none"/>
+      <ellipse cx="90" cy="90" rx="32" ry="24" fill="#8E949C"/><ellipse cx="86" cy="95" rx="18" ry="15" fill="#C9CDD2"/>
+      <ellipse cx="72" cy="112" rx="10" ry="5" fill="#4A4F57"/><ellipse cx="104" cy="112" rx="10" ry="5" fill="#4A4F57"/>
+      <path d="M38 44 L42 22 L56 38 Z" fill="#8E949C"/><path d="M42 38 L44 28 L51 37 Z" fill="#E6E6E6"/><path d="M64 38 L78 22 L82 44 Z" fill="#8E949C"/><path d="M69 37 L76 28 L77 38 Z" fill="#E6E6E6"/>
+      <circle cx="60" cy="58" r="24" fill="#A7ADB5"/><ellipse cx="60" cy="68" rx="15" ry="10" fill="#F2F2F2"/>
+      <path d="M38 52 q22 -10 44 0 q-2 10 -12 9 q-10 -3 -20 0 q-10 1 -12 -9z" fill="#2B2F36"/>
+      <path d="M44 46 q8 -4 14 0 M62 46 q8 -4 14 0" stroke="#F2F2F2" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <circle cx="52" cy="55" r="6" fill="#FFFFFF"/><circle cx="68" cy="55" r="6" fill="#FFFFFF"/>`,
+    face:()=>`<ellipse cx="60" cy="66" rx="4" ry="3" fill="#2B2F36"/><ellipse cx="45" cy="68" rx="3.5" ry="2.2" fill="#F2A08C" opacity=".7"/><ellipse cx="75" cy="68" rx="3.5" ry="2.2" fill="#F2A08C" opacity=".7"/>`},
+  finch:{ a:{e:[50,64,62], m:[46,76], hd:[58,42], nk:[44,88], ch:[92,88]},
+    body:()=>`<g fill="none" stroke="#7FC8E8" stroke-width="2"><circle cx="30" cy="34" r="5"/><circle cx="40" cy="22" r="3.5"/><circle cx="26" cy="16" r="2.5"/></g>
+      <path d="M108 70 L138 46 Q132 70 138 94 Z" fill="#F26B1D"/>
+      <path d="M58 48 Q78 28 100 50 Z" fill="#F26B1D"/><path d="M66 92 Q80 108 94 90 Z" fill="#F26B1D"/>
+      <ellipse cx="74" cy="70" rx="40" ry="26" fill="#FF8A3D"/>
+      <path d="M64 46 q-8 24 0 48" stroke="#FFFFFF" stroke-width="9" fill="none"/>
+      <path d="M90 47 q-6 23 0 46" stroke="#FFFFFF" stroke-width="8" fill="none"/>
+      <path d="M100 58 q12 6 4 20" stroke="#F26B1D" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M86 116 q4 -10 0 -18 M92 116 q-4 -12 2 -20" stroke="#3FA36B" stroke-width="3" fill="none"/><ellipse cx="96" cy="117" rx="26" ry="3" fill="#E9D4A0"/>`,
+    face:()=>`<ellipse cx="42" cy="70" rx="3.5" ry="2.2" fill="#F7A6B8" opacity=".8"/>`},
+  owl:{ a:{e:[58,74,52], m:[0,0], hd:[66,32], nk:[66,82], ch:[104,92]}, noMouth:true,
+    body:()=>`<path d="M124 90 q10 4 8 14" stroke="#8A939E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="70" y="94" width="14" height="22" rx="5" fill="#8A939E"/><rect x="104" y="94" width="14" height="22" rx="5" fill="#8A939E"/>
+      <ellipse cx="96" cy="86" rx="34" ry="26" fill="#9AA3AE"/>
+      <ellipse cx="40" cy="58" rx="17" ry="24" fill="#8A939E"/><ellipse cx="42" cy="58" rx="10" ry="16" fill="#E9B8C4"/>
+      <ellipse cx="92" cy="58" rx="17" ry="24" fill="#8A939E"/><ellipse cx="90" cy="58" rx="10" ry="16" fill="#E9B8C4"/>
+      <circle cx="66" cy="56" r="24" fill="#A7B0BA"/>
+      <path d="M66 64 C66 86 58 98 46 96" stroke="#A7B0BA" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M58 72 q-4 8 -10 8 M74 72 q4 8 10 8" stroke="#FFFDF5" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+    face:()=>`<ellipse cx="52" cy="62" rx="3.5" ry="2.2" fill="#F2A0B0" opacity=".8"/><ellipse cx="80" cy="62" rx="3.5" ry="2.2" fill="#F2A0B0" opacity=".8"/>
+      <path d="M62 82 h8 M61 88 h8" stroke="#8A939E" stroke-width="1.5"/>`},
+  alien:{ a:{e:[72,88,46], m:[0,0], hd:[80,28], nk:[80,66], ch:[102,92]}, noMouth:true,
+    body:()=>`<rect x="36" y="104" width="88" height="7" rx="3" fill="#8A5A34"/>
+      <path d="M78 100 l-6 18 h14z" fill="#2B6FD6"/><path d="M84 100 l4 18 h10z" fill="#F5B700"/>
+      <ellipse cx="80" cy="80" rx="23" ry="28" fill="#E8392F"/>
+      <ellipse cx="96" cy="84" rx="11" ry="22" fill="#2B6FD6" transform="rotate(-10 96 84)"/><ellipse cx="94" cy="72" rx="9" ry="9" fill="#F5B700" transform="rotate(-10 94 72)"/>
+      <path d="M72 104 v4 M88 104 v4" stroke="#6B6F78" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="80" cy="48" r="20" fill="#E8392F"/>
+      <ellipse cx="72" cy="46" rx="7" ry="8" fill="#FFF4EC"/><ellipse cx="88" cy="46" rx="7" ry="8" fill="#FFF4EC"/>`,
+    face:()=>`<path d="M80 52 q12 0 10 14 q-4 -6 -10 -6z" fill="#F2E6C8"/><path d="M80 58 q6 2 6 6 q-4 -2 -6 -2z" fill="#3A3A3A"/>`},
+  rabbit:{ a:{e:[50,64,70], m:[46,82], hd:[58,58], nk:[72,88], ch:[100,88]},
+    body:()=>`<path d="M14 108 L152 100" stroke="#8A5A34" stroke-width="7" stroke-linecap="round"/><path d="M130 101 q10 -10 14 -2" stroke="#4FA34A" stroke-width="3" fill="#7CC95A"/>
+      <path d="M114 86 C142 86 146 108 130 108 C120 109 120 98 128 98" stroke="#7CC95A" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <path d="M74 92 l-4 12 M100 94 l2 10" stroke="#5DAA45" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="88" cy="82" rx="32" ry="19" fill="#7CC95A"/>
+      <path d="M70 68 q8 8 0 26 M86 64 q8 10 0 34 M102 66 q8 10 0 30" stroke="#5DAA45" stroke-width="3" fill="none"/>
+      <path d="M42 64 q14 -16 32 0 z" fill="#5DAA45"/>
+      <ellipse cx="56" cy="76" rx="22" ry="15" fill="#8ED66A"/>
+      <circle cx="50" cy="70" r="8" fill="#8ED66A" stroke="#5DAA45" stroke-width="2"/><circle cx="64" cy="70" r="8" fill="#8ED66A" stroke="#5DAA45" stroke-width="2"/>`,
+    face:()=>`<ellipse cx="40" cy="80" rx="3" ry="2" fill="#F7A6B8" opacity=".8"/>`},
+  snake:{ a:{e:[73,83,50], m:[0,0], hd:[78,30], nk:[80,66], ch:[104,104]}, noMouth:true,
+    body:(st)=>`<g class="pet-fan"><ellipse cx="48.6" cy="87.1" rx="10" ry="27" fill="#1E9E74" transform="rotate(-80 48.6 87.1)"/><circle cx="32.9" cy="84.3" r="7" fill="#F5C342"/><circle cx="32.9" cy="84.3" r="4" fill="#1B3FA0"/><ellipse cx="53.4" cy="74.0" rx="10" ry="27" fill="#1E9E74" transform="rotate(-60 53.4 74.0)"/><circle cx="39.5" cy="66.0" r="7" fill="#F5C342"/><circle cx="39.5" cy="66.0" r="4" fill="#1B3FA0"/><ellipse cx="62.3" cy="63.4" rx="10" ry="27" fill="#1E9E74" transform="rotate(-40 62.3 63.4)"/><circle cx="52.0" cy="51.1" r="7" fill="#F5C342"/><circle cx="52.0" cy="51.1" r="4" fill="#1B3FA0"/><ellipse cx="74.3" cy="56.4" rx="10" ry="27" fill="#1E9E74" transform="rotate(-20 74.3 56.4)"/><circle cx="68.8" cy="41.4" r="7" fill="#F5C342"/><circle cx="68.8" cy="41.4" r="4" fill="#1B3FA0"/><ellipse cx="88.0" cy="54.0" rx="10" ry="27" fill="#1E9E74" transform="rotate(0 88.0 54.0)"/><circle cx="88.0" cy="38.0" r="7" fill="#F5C342"/><circle cx="88.0" cy="38.0" r="4" fill="#1B3FA0"/><ellipse cx="101.7" cy="56.4" rx="10" ry="27" fill="#1E9E74" transform="rotate(20 101.7 56.4)"/><circle cx="107.2" cy="41.4" r="7" fill="#F5C342"/><circle cx="107.2" cy="41.4" r="4" fill="#1B3FA0"/><ellipse cx="113.7" cy="63.4" rx="10" ry="27" fill="#1E9E74" transform="rotate(40 113.7 63.4)"/><circle cx="124.0" cy="51.1" r="7" fill="#F5C342"/><circle cx="124.0" cy="51.1" r="4" fill="#1B3FA0"/><ellipse cx="122.6" cy="74.0" rx="10" ry="27" fill="#1E9E74" transform="rotate(60 122.6 74.0)"/><circle cx="136.5" cy="66.0" r="7" fill="#F5C342"/><circle cx="136.5" cy="66.0" r="4" fill="#1B3FA0"/><ellipse cx="127.4" cy="87.1" rx="10" ry="27" fill="#1E9E74" transform="rotate(80 127.4 87.1)"/><circle cx="143.1" cy="84.3" r="7" fill="#F5C342"/><circle cx="143.1" cy="84.3" r="4" fill="#1B3FA0"/></g>
+      <path d="M84 110 v8 M94 110 v8" stroke="#C98B4E" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="89" cy="94" rx="17" ry="20" fill="#1A5FB4"/>
+      <ellipse cx="80" cy="72" rx="9" ry="18" fill="#2470D6"/>
+      <path d="M72 36 l-3 -10 M78 34 v-11 M84 36 l3 -10" stroke="#2470D6" stroke-width="2"/><circle cx="69" cy="25" r="2.6" fill="#1E9E74"/><circle cx="78" cy="22" r="2.6" fill="#1E9E74"/><circle cx="87" cy="25" r="2.6" fill="#1E9E74"/>
+      <circle cx="78" cy="50" r="14" fill="#2470D6"/><ellipse cx="73" cy="50" rx="5" ry="6" fill="#FFFFFF"/><ellipse cx="83" cy="50" rx="5" ry="6" fill="#FFFFFF"/>`,
+    face:()=>`<path d="M74 56 l4 7 l4 -7z" fill="#E8B04A"/>`},
 };
 function petSVG(stage, mood, px, kind){
   kind = kind || petKind(); const A=PET_ART[kind]||PET_ART.rat, a=A.a;
@@ -5079,7 +5083,7 @@ function cleanName(raw){
   if(words.some(w=>NAME_BLOCK[1].some(b=>squash(b)===w)) || NAME_BLOCK[1].some(b=>squash(b)===flat)) return null;
   return n;
 }
-const PET_SAYS = {rat:"Chitter chitter! 🌰", bee:"Buzz! Every bee has a function! 🌼", teddy:"I'm a toy for everyone! 🧸", goat:"Baa! It wasn't me! 🐐", finch:"Tweet! I'm never late! 🌾", owl:"Hoot! Question everything. 🦉", alien:"Why is everyone standing in a line? 👽", rabbit:"Same result again! So reliable! 🥕", snake:"Up the ladder, down the snake! 🐍"};
+const PET_SAYS = {rat:"Chitter chitter! 🌰", bee:"Roar! Who's taking the lion's share? 🦁", teddy:"Waddle waddle! I do my share of the chores! 🐧", goat:"I'm not a bandit, it's just a label! 🦝", finch:"Blub blub! Swimming with my school! 🐠", owl:"I never forget a card! 🐘", alien:"Squawk! I learn by copying! 🦜", rabbit:"You can't see me… I'm undercover! 🦎", snake:"Admire my status! 🦚"};
 function petTapDance(){
   const art=$("#petArt"); if(!art) return; const svg=art.querySelector(".pet-svg"), m=petMood(), asleep=m==="sleepy"||m==="asleep";
   if(svg){ svg.classList.remove("tapdance","tapsnooze"); void svg.getBoundingClientRect(); svg.classList.add(asleep?"tapsnooze":"tapdance"); setTimeout(()=>svg.classList.remove("tapdance","tapsnooze"),1300); }
@@ -5111,10 +5115,10 @@ function petCheck(){
   Object.keys(p.got).forEach(k=>{ if(k!==petKind() && petUnlocked(k)) p.stages[k]=Math.max(p.stages[k]||0, petStage(k)); });
   if(st>(p.stages[petKind()]||0)){ p.stages[petKind()]=st; if(petKind()==="rat") p.stage=st; save(); setTimeout(()=>{ toast(P.icon,`${p.name} grew into a ${petStageName(st).toLowerCase()}!`,st>=5?`${He}'s wearing a graduation cap. Legendary.`:st>=4?"Look, glasses! So wise.":st>=3?`${He}'s earned a gold star badge.`:`Keep revising to help ${him} grow.`,true); confetti(100); },600); }
   if((p.mood==="sleepy"||p.mood==="asleep") && (m==="happy"||m==="ecstatic")) setTimeout(()=>toast(P.icon,`${p.name} woke up!`,`${He}'s so happy to see you revising again.`,true),400);
-  if(p.mood!=="ecstatic" && m==="ecstatic" && p.mood) setTimeout(()=>toast(P.icon,`${p.name} is ${petKind()==="bee"?"doing a waggle dance":"dancing"}!`,`Daily goal smashed. ${P.treat[0].repeat(3)}`,true),800);
+  if(p.mood!=="ecstatic" && m==="ecstatic" && p.mood) setTimeout(()=>toast(P.icon,`${p.name} is dancing!`,`Daily goal smashed. ${P.treat[0].repeat(3)}`,true),800);
   if(p.mood!==m){ p.mood=m; save(); }
   let newN=0; if(!DEMO) Object.keys(PETS).forEach(k=>{ if(!p.got[k] && petUnlocked(k)){ const i=newN++; p.got[k]=1; track("pet_unlocked", k); p.start[k]=G.st.cards||0; p.stages[k]=0; save();
-    setTimeout(()=>{ toast(PETS[k].icon,`New pet: ${PETS[k].title}!`,`${PETS[k].lvl?`You reached level ${PETS[k].lvl}!`:PETS[k].streak?`${PETS[k].streak} right in a row!`:PETS[k].done?`You completed ${TMAP[PETS[k].done].name}!`:`You know ${PETS[k].at}% of the cards.`} ${PETS[k].pr[1][0].toUpperCase()+PETS[k].pr[1].slice(1)} starts as a baby: switch pets in the 🐿️ Acorn tab, and try ${PETS[k].noun==="owl"?"his":"its"} new theme: ${(THEMES.find(t=>t.pet===k)||{}).name||""}.`,true); confetti(160); sfx("lvl"); },1500+i*900); } });
+    setTimeout(()=>{ toast(PETS[k].icon,`New pet: ${PETS[k].title}!`,`${PETS[k].lvl?`You reached level ${PETS[k].lvl}!`:PETS[k].streak?`${PETS[k].streak} right in a row!`:PETS[k].done?`You completed ${TMAP[PETS[k].done].name}!`:`You know ${PETS[k].at}% of the cards.`} ${PETS[k].pr[1][0].toUpperCase()+PETS[k].pr[1].slice(1)} starts as a baby: switch pets in the 🐿️ Acorn tab, and try ${PETS[k].pr[2]} new theme: ${(THEMES.find(t=>t.pet===k)||{}).name||""}.`,true); confetti(160); sfx("lvl"); },1500+i*900); } });
   petHud();
 }
 
