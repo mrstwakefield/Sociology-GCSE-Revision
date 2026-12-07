@@ -920,6 +920,7 @@ mark.hit{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--i
 .hublink:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .topics-head{flex-wrap:wrap;gap:10px}
 .yrseg{margin-right:auto}
+.yrnote{margin:-4px 0 12px;font-size:14px}
 </style>
 </head>
 <body>
@@ -970,6 +971,7 @@ mark.hit{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--i
       <div class="seg yrseg" role="group" aria-label="Year group"><button data-yr="10" aria-pressed="false">Year 10</button><button data-yr="11" aria-pressed="false">Year 11</button><button data-yr="0" aria-pressed="true">Whole course</button></div>
       <div><button class="linkbtn" id="mockTopics">🎯 Mock topics</button><button class="linkbtn" id="allTopics">Select all</button><button class="linkbtn" id="noTopics">Clear</button></div>
     </div>
+    <p class="yrnote muted" id="yrNote" hidden></p>
     <div class="chips" id="chips"></div>
   </section>
 
@@ -1226,9 +1228,9 @@ const TOPICS = [
   {key:"Theories", name:"Theories", c:"#7B5BE0", yr:10},
   {key:"RM", name:"Research methods", c:"#2596B0", yr:10},
   {key:"Families", name:"Families", c:"#D6478F", yr:10},
-  {key:"Family roles", name:"Families: divorce & roles", c:"#A8327A", yr:11},
-  {key:"Education", name:"Education", c:"#6E9E1E", yr:11},
-  {key:"Crime", name:"Crime & deviance", c:"#E0533D", yr:11},
+  {key:"Family roles", name:"Families: divorce & roles", c:"#A8327A", yr:11, y10from:"2027-01-20"},
+  {key:"Education", name:"Education", c:"#6E9E1E", yr:11, y10from:"2027-03-14"},
+  {key:"Crime", name:"Crime & deviance", c:"#E0533D", yr:11, y10from:"2027-05-25"},
   {key:"Stratification", name:"Social stratification", c:"#D98E0F", yr:11},
   {key:"Exam skills", name:"Exam skills", c:"#9A6324"}
 ];
@@ -1245,9 +1247,13 @@ const KEY = DEMO ? "fount-soc-demo-never-saved" : "fount-soc-gcse-v1";
 let store = {p:{}, sel:TOPICS.map(t=>t.key), all:TOPICS.map(t=>t.key)};
 try{ const s = JSON.parse(localStorage.getItem(KEY)||"null"); if(s && s.p){ store.p = s.p; if(Array.isArray(s.sel)){ const seen=new Set(Array.isArray(s.all)?s.all:s.sel.concat([])); store.sel = [...new Set(s.sel.map(k=>k.startsWith("Issues and Debates")?"Issues and Debates part I":k))].filter(k=>TMAP[k]).concat(TOPICS.map(t=>t.key).filter(k=>!seen.has(k))); } } }catch(e){}
 // Year group: 10 or 11 shows that year's topics; 0 shows the whole course. Exam skills (no yr) always shows.
-const inYear = k => { const y=store.yr||0, t=TMAP[k]; return !y || !t || !t.yr || t.yr===y; };
+// y10from: the date a Year 11 topic also opens to Year 10 (edit the dates in TOPICS)
+const _ymdNow = (d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'))(new Date());
+const inYear = k => { const y=store.yr||0, t=TMAP[k]; return !y || !t || !t.yr || t.yr===y || (y===10 && !!t.y10from && _ymdNow>=t.y10from); };
 try{ const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s && [0,10,11].includes(s.yr)) store.yr=s.yr; }catch(e){}
+try{ const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s && Array.isArray(s.unl)) store.unl=s.unl; }catch(e){}
 if(store.yr) store.sel=store.sel.filter(inYear);
+if(store.yr===10){ store.unl=store.unl||[]; TOPICS.filter(t=>t.y10from && inYear(t.key) && !store.unl.includes(t.key)).forEach(t=>{ store.unl.push(t.key); if(!store.sel.includes(t.key)) store.sel.push(t.key); }); }
 function save(){ if(TEACHER || DEMO_ASK) return; try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
 const status = id => store.p[id] || "";
 function topicPct(id){ const t=BY_ID[id].t, it=DATA.filter(x=>x.t===t); return it.filter(x=>status(x.id)==="k").length/it.length; }
@@ -1291,7 +1297,9 @@ $("#chips").addEventListener("click", e=>{
   save(); renderChips(); topicsChanged();
 });
 $("#allTopics").onclick=()=>{store.sel=TOPICS.map(t=>t.key).filter(inYear);save();renderChips();topicsChanged();};
-function yrRender(){ document.querySelectorAll("[data-yr]").forEach(b=>b.setAttribute("aria-pressed", +b.dataset.yr===(store.yr||0))); }
+function yrRender(){ document.querySelectorAll("[data-yr]").forEach(b=>b.setAttribute("aria-pressed", +b.dataset.yr===(store.yr||0)));
+  const n=$("#yrNote"), soon=store.yr===10 ? TOPICS.filter(t=>t.y10from && !inYear(t.key)).sort((a,b)=>a.y10from<b.y10from?-1:1) : [];
+  n.hidden=!soon.length; n.textContent = soon.length ? "Coming soon for Year 10: "+soon.map(t=>t.name+" (from "+new Date(t.y10from+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"})+")").join(", ")+"." : ""; }
 document.querySelectorAll("[data-yr]").forEach(b=>b.onclick=()=>{ store.yr=+b.dataset.yr; store.sel=TOPICS.map(t=>t.key).filter(inYear); save(); yrRender(); renderChips(); topicsChanged(); if(typeof renderExt==="function" && !$("#extArea").hidden && ext.phase==="list") renderExt(); });
 yrRender();
 $("#noTopics").onclick=()=>{store.sel=[];save();renderChips();topicsChanged();};
