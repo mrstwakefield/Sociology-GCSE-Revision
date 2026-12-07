@@ -967,7 +967,7 @@ mark.hit{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--i
   <section class="topics" aria-labelledby="topicsTitle">
     <div class="topics-head">
       <h2 id="topicsTitle">Topics to revise</h2>
-      <div class="seg yrseg" role="group" aria-label="Year group"><button data-yr="10" aria-pressed="false">Year 10</button><button data-yr="11" aria-pressed="false">Year 11</button><button data-yr="0" aria-pressed="true">Whole course</button></div>
+      <div class="seg yrseg" role="group" aria-label="Year group"><button data-yr="10" aria-pressed="false">Year 10</button><button data-yr="11" aria-pressed="false">Year 11</button></div>
       <div><button class="linkbtn" id="mockTopics">🎯 Mock topics</button><button class="linkbtn" id="allTopics">Select all</button><button class="linkbtn" id="noTopics">Clear</button></div>
     </div>
     <p class="yrnote muted" id="yrNote" hidden></p>
@@ -1227,9 +1227,9 @@ const TOPICS = [
   {key:"Theories", name:"Theories", c:"#7B5BE0", yr:10},
   {key:"RM", name:"Research methods", c:"#2596B0", yr:10},
   {key:"Families", name:"Families", c:"#D6478F", yr:10},
-  {key:"Family roles", name:"Families: divorce & roles", c:"#A8327A", yr:11, y10from:"2027-01-20"},
-  {key:"Education", name:"Education", c:"#6E9E1E", yr:11, y10from:"2027-03-14"},
-  {key:"Crime", name:"Crime & deviance", c:"#E0533D", yr:11, y10from:"2027-05-25"},
+  {key:"Family roles", name:"Families: divorce & roles", c:"#A8327A", yr:10, y10from:"2027-01-20"},
+  {key:"Education", name:"Education", c:"#6E9E1E", yr:10, y10from:"2027-03-14"},
+  {key:"Crime", name:"Crime & deviance", c:"#E0533D", yr:10, y10from:"2027-05-25"},
   {key:"Stratification", name:"Social stratification", c:"#D98E0F", yr:11},
   {key:"Exam skills", name:"Exam skills", c:"#9A6324"}
 ];
@@ -1246,9 +1246,9 @@ const KEY = DEMO ? "fount-soc-demo-never-saved" : "fount-soc-gcse-v1";
 let store = {p:{}, sel:TOPICS.map(t=>t.key), all:TOPICS.map(t=>t.key)};
 try{ const s = JSON.parse(localStorage.getItem(KEY)||"null"); if(s && s.p){ store.p = s.p; if(Array.isArray(s.sel)){ const seen=new Set(Array.isArray(s.all)?s.all:s.sel.concat([])); store.sel = [...new Set(s.sel.map(k=>k.startsWith("Issues and Debates")?"Issues and Debates part I":k))].filter(k=>TMAP[k]).concat(TOPICS.map(t=>t.key).filter(k=>!seen.has(k))); } } }catch(e){}
 // Year group: 10 or 11 shows that year's topics; 0 shows the whole course. Exam skills (no yr) always shows.
-// y10from: the date a Year 11 topic also opens to Year 10 (edit the dates in TOPICS)
+// Year 10 sees yr:10 topics, each from its y10from date (edit the dates in TOPICS). Year 11 sees the whole course.
 const _ymdNow = (d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'))(new Date());
-const inYear = k => { const y=store.yr||0, t=TMAP[k]; return !y || !t || !t.yr || t.yr===y || (y===10 && !!t.y10from && _ymdNow>=t.y10from); };
+const inYear = k => { const y=store.yr||0, t=TMAP[k]; if(y!==10 || !t || !t.yr) return true; return t.yr===10 && (!t.y10from || _ymdNow>=t.y10from); };
 try{ const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s && [0,10,11].includes(s.yr)) store.yr=s.yr; }catch(e){}
 try{ const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s && Array.isArray(s.unl)) store.unl=s.unl; }catch(e){}
 if(store.yr) store.sel=store.sel.filter(inYear);
@@ -1298,7 +1298,7 @@ $("#chips").addEventListener("click", e=>{
 $("#allTopics").onclick=()=>{store.sel=TOPICS.map(t=>t.key).filter(inYear);save();renderChips();topicsChanged();};
 function yrRender(){ document.querySelectorAll("[data-yr]").forEach(b=>b.setAttribute("aria-pressed", +b.dataset.yr===(store.yr||0)));
   const n=$("#yrNote"), soon=store.yr===10 ? TOPICS.filter(t=>t.y10from && !inYear(t.key)).sort((a,b)=>a.y10from<b.y10from?-1:1) : [];
-  n.hidden=!soon.length; n.textContent = soon.length ? "Coming soon for Year 10: "+soon.map(t=>t.name+" (from "+new Date(t.y10from+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"})+")").join(", ")+"." : ""; }
+  n.textContent = !store.yr ? "Pick your year group to see your topics." : soon.length ? "Coming soon for Year 10: "+soon.map(t=>t.name+" (from "+new Date(t.y10from+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"})+")").join(", ")+"." : ""; n.hidden=!n.textContent; }
 document.querySelectorAll("[data-yr]").forEach(b=>b.onclick=()=>{ store.yr=+b.dataset.yr; store.sel=TOPICS.map(t=>t.key).filter(inYear); save(); yrRender(); renderChips(); topicsChanged(); if(typeof renderExt==="function" && !$("#extArea").hidden && ext.phase==="list") renderExt(); });
 yrRender();
 $("#noTopics").onclick=()=>{store.sel=[];save();renderChips();topicsChanged();};
