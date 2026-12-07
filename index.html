@@ -522,6 +522,24 @@ body[data-starter="2"] #tab-pet{animation:stPulse 1.4s ease-in-out infinite;bord
 @media (max-width:560px){.esc-match label{grid-template-columns:1fr}.esc-door{width:36px;height:36px;font-size:20px}}
 @media (prefers-reduced-motion:reduce){.esc-door.now{animation:none}}
 .den-coin{font-weight:700;color:var(--ink)}.den-box h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.den-close{margin-left:auto;padding:5px 12px;font-size:13px}
+/* fish den: underwater */
+.den-room.uw .den-floor{background:linear-gradient(180deg,#FFF0C2,#F2D58E)!important}
+.den-water{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,rgba(40,160,235,.45),rgba(20,110,200,.5) 64%,rgba(20,110,200,.12) 70%,rgba(20,110,200,.08))}
+.den-water::before{content:"";position:absolute;inset:-30%;background:repeating-radial-gradient(ellipse 70px 26px at 30% 20%,rgba(255,255,255,.18) 0 5px,transparent 6px 28px);animation:dwCaustic 10s linear infinite}
+.den-sea{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}
+.dw-b{position:absolute;bottom:-14px;width:10px;height:10px;border:2px solid rgba(255,255,255,.8);border-radius:50%;animation:dwRise 6s linear infinite}
+.dw-b.b1{left:12%}.dw-b.b2{left:31%;width:7px;height:7px;animation-delay:-2s}.dw-b.b3{left:57%;animation-delay:-4s}.dw-b.b4{left:79%;width:13px;height:13px;animation-delay:-1s}.dw-b.b5{left:45%;width:6px;height:6px;animation-delay:-3s;animation-duration:5s}
+.dw-weed{position:absolute;bottom:-6px;font-size:44px;line-height:1;transform-origin:50% 100%;animation:dwSway 4s ease-in-out infinite alternate}
+.dw-weed.w1{left:1%}.dw-weed.w2{right:2%;animation-delay:-2s}.dw-weed.w3{left:36%;font-size:28px;animation-delay:-1s}
+.dw-fish{position:absolute;top:16%;left:-40px;font-size:20px;animation:dwSwim 18s linear infinite}.dw-fish i{display:inline-block;transform:scaleX(-1);font-style:normal}
+.dw-fish.f2{top:34%;font-size:15px;animation-duration:24s;animation-delay:-11s}
+.den-room.uw .den-pet svg{animation:dwFloat 3s ease-in-out infinite}
+@keyframes dwCaustic{to{transform:translate(50px,24px)}}
+@keyframes dwRise{0%{transform:translate(0,0);opacity:0}10%{opacity:1}100%{transform:translate(12px,-300px);opacity:0}}
+@keyframes dwSway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes dwSwim{to{left:105%}}
+@keyframes dwFloat{0%,100%{translate:0 -24px}50%{translate:0 -34px}}
+@media (prefers-reduced-motion:reduce){.den-water::before,.dw-b,.dw-weed,.dw-fish,.den-room.uw .den-pet svg{animation:none;translate:0 -28px}.dw-b{display:none}}
 .den-room{position:relative;height:270px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
 .den-bowl{cursor:pointer}.den-cheese{position:absolute;left:50%;top:-6px;transform:translateX(-50%);font-size:15px;font-style:normal;animation:denTw 1.6s ease-in-out infinite}
 .den-heart{position:absolute;left:calc(35% + var(--i)*14%);top:0;font-size:16px;pointer-events:none;animation:denHeart 1.6s ease-out forwards;animation-delay:calc(var(--i)*.2s);opacity:0}
@@ -4275,7 +4293,7 @@ function denHTML(){
   const slot=s=>{ const it=item(s); return `<button class="den-slot ds-${s} ${it?"has":""} ${it&&dark&&DEN_GLOW.includes(it.id)?"lit":""}" data-den="${s}" ${it?`data-item="${it.id}"`:""} aria-label="${DEN_SLOTS[s]}: ${it?esc(it.name)+". Tap for a fact, or to change it":"empty, tap to decorate"}">${it?denItemHTML(it):'<span class="den-plus">＋</span>'}</button>`; };
   const nSets=DEN_SETS.filter(denSetDone).length, nGuests=(den.guests||[]).length;
   return `<div class="box den-box"><h3 style="margin:0 0 8px">🏠 ${esc(G.pet.name)}'${/s$/i.test(G.pet.name)?"":"s"} den <small><span class="den-coin">🪙 <b id="denCoins">${G.coins}</b> coins</span> · tap ＋ to decorate, or tap anything for a fact</small><button class="btn ghost den-close" id="denClose">✕ Leave the den</button></h3>
-    <div class="den-room rt-${rt||"classic"} tm-${w.tm} ${denDusty()?"dusty":"happy"}">
+    <div class="den-room rt-${rt||"classic"} tm-${w.tm} ${denDusty()?"dusty":"happy"}${petKind()==="finch"?" uw":""}">
       <div class="den-wall"></div><div class="den-floor"></div>
       <div class="den-window" style="--sky:${w.sky}"><span>${w.out}</span>${w.snow?'<i class="den-snow"></i>':""}${w.stars?'<i class="den-wstars"></i>':""}${denWeatherHTML(w)}</div>
       ${denDecorHTML()}
@@ -4285,6 +4303,7 @@ function denHTML(){
       ${petBday()?'<span class="den-cake" data-fact="bday">🎂</span><span class="den-balloons" aria-hidden="true">🎈🎈</span>':""}
       ${(()=>{ const a=denChoose(false); DEN_ACT=a; denActAt=denActAt||Date.now(); return denPetHTML(a); })()}
       ${webs?'<button class="den-web wl" aria-label="Cobweb: answer a question to clear it">🕸️</button>':""}${webs>1?'<button class="den-web wr" aria-label="Cobweb: answer a question to clear it">🕸️</button>':""}
+      ${petKind()==="finch"?'<div class="den-water" aria-hidden="true"></div><div class="den-sea" aria-hidden="true"><i class="dw-b b1"></i><i class="dw-b b2"></i><i class="dw-b b3"></i><i class="dw-b b4"></i><i class="dw-b b5"></i><span class="dw-weed w1">🌿</span><span class="dw-weed w3">🪸</span><span class="dw-weed w2">🌿</span><span class="dw-fish"><i>🐟</i></span><span class="dw-fish f2"><i>🐡</i></span></div>':""}
       <div class="den-shade" aria-hidden="true"></div>
     </div>
     <div class="den-tools"><button class="btn ghost" id="denStyle">🎨 Room style</button><button class="btn ghost" id="denSetsB">📦 Sets ${nSets}/${DEN_SETS.length}</button><button class="btn ghost" id="denSnap">📸 Photo</button><span class="den-tummy" id="denTummy"></span></div>
