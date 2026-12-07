@@ -1,6 +1,6 @@
 // Service worker: lets the site install as an app and work offline.
 // Pages load fresh from the network when online (so updates appear straight away) and fall back to the cached copy offline.
-const CACHE = "fount-soc-v1";
+const CACHE = "fount-soc-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-32.png", "./icons/icon.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 // only clear this site's old caches (other sites on the same github.io domain share cache storage)
