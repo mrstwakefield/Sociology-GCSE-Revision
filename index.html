@@ -2,6 +2,16 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){ var errs=[]; function show(){ if(window.__fountOK || document.getElementById("bootErr")) return;
+  var d=document.createElement("div"); d.id="bootErr"; d.setAttribute("role","alert");
+  d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483647;background:#fff;color:#1a1a1a;border:3px solid #C2410C;border-radius:14px;padding:14px 16px;font:15px/1.45 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:720px;margin:0 auto";
+  d.innerHTML='<b>Sorry, the site didn\'t load properly in this browser.</b><br>Try reloading. If that doesn\'t work, send this message to your teacher:<pre style="white-space:pre-wrap;background:#f4f4f4;padding:8px;border-radius:8px;font-size:12px;margin:8px 0;max-height:140px;overflow:auto"></pre><button type="button" style="font:inherit;font-weight:700;padding:6px 14px;border-radius:10px;border:2px solid #1a1a1a;background:#FFD23F;cursor:pointer">Reload</button>';
+  d.querySelector("pre").textContent=(errs.join("\n")||"The page script didn't finish starting.")+"\n"+navigator.userAgent;
+  d.querySelector("button").onclick=function(){ location.reload(); }; document.body.appendChild(d); }
+  window.addEventListener("error",function(e){ if(window.__fountOK) return; errs.push((e.message||"Error")+(e.filename?" ("+String(e.filename).split("/").pop()+":"+e.lineno+")":"")); });
+  window.addEventListener("load",function(){ setTimeout(show,1500); }); })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fount of Knowledge (GCSE Sociology)</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -6399,6 +6409,7 @@ if(!TEACHER && !DEMO_ASK){ G.topicsBack=G.topicsBack||{}; Object.entries(SCHEDUL
   if(G.xp>0) setTimeout(()=>toast("🔓",`${TMAP[k].name} is in your games now!`,`From ${niceDate(stageFromDate(YR,k))} it counts towards your topic stages, so get revising!`,true),2500+i*1500); }); }
 if(!TEACHER){ petCheck(); nudgeCheck(); welcomeCheck(); }
 requestAnimationFrame(()=>setTimeout(loadExtras, 30));
+window.__fountOK=1;
 </script>
 </body>
 </html>
